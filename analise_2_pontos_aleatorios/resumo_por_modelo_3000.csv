@@ -1,0 +1,3 @@
+﻿modelo,n,pct_validos,vies_medio,ano_mediano,lulc11_pico_n,lulc11_pico_pct,auc,top1,top2,top3
+C4a,156,5.236656596173212,37.47435897435897,2021,52,33.333333333333336,0.8972253837825834,Distance_to_wetlands,elevation,clay_000_030cm
+C4b,52,1.7455521987244043,-15.307692307692308,1993,11,21.153846153846153,0.9218346611886851,elevation,Distance_to_wetlands,Distance_to_water

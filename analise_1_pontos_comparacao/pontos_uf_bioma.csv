@@ -1,0 +1,921 @@
+﻿pid,uf,uf_nome,bioma
+ID01_1_Agricola,PR,Paraná,Mata Atlântica
+ID01_1_Mata,PR,Paraná,Mata Atlântica
+ID01_2_Agricola,PR,Paraná,Mata Atlântica
+ID01_3_Agricola,PR,Paraná,Mata Atlântica
+ID01_4_Agricola,PR,Paraná,Mata Atlântica
+ID01_5_Agricola,PR,Paraná,Mata Atlântica
+ID01_6_Agricola,PR,Paraná,Mata Atlântica
+ID01_7_Agricola,PR,Paraná,Mata Atlântica
+ID01_8_Agricola,PR,Paraná,Mata Atlântica
+ID01_9_Agricola,PR,Paraná,Mata Atlântica
+ID01_10_Agricola,PR,Paraná,Mata Atlântica
+ID01_11_Agricola,PR,Paraná,Mata Atlântica
+ID01_12_Agricola,PR,Paraná,Mata Atlântica
+ID01_13_Agricola,PR,Paraná,Mata Atlântica
+ID01_14_Agricola,PR,Paraná,Mata Atlântica
+ID01_15_Agricola,PR,Paraná,Mata Atlântica
+ID01_16_Agricola,PR,Paraná,Mata Atlântica
+ID01_17_Agricola,PR,Paraná,Mata Atlântica
+ID01_18_Agricola,PR,Paraná,Mata Atlântica
+ID01_19_Agricola,PR,Paraná,Mata Atlântica
+ID01_20_Agricola,PR,Paraná,Mata Atlântica
+ID02_1_Agricola,RS,Rio Grande do Sul,Pampa
+ID02_1_Mata,RS,Rio Grande do Sul,Pampa
+ID02_2_Agricola,RS,Rio Grande do Sul,Pampa
+ID02_3_Agricola,RS,Rio Grande do Sul,Pampa
+ID02_4_Agricola,RS,Rio Grande do Sul,Pampa
+ID02_5_Agricola,RS,Rio Grande do Sul,Pampa
+ID02_6_Agricola,RS,Rio Grande do Sul,Pampa
+ID02_7_Agricola,RS,Rio Grande do Sul,Pampa
+ID02_8_Agricola,RS,Rio Grande do Sul,Pampa
+ID02_9_Agricola,RS,Rio Grande do Sul,Pampa
+ID02_10_Agricola,RS,Rio Grande do Sul,Pampa
+ID02_11_Agricola,RS,Rio Grande do Sul,Pampa
+ID02_12_Agricola,RS,Rio Grande do Sul,Pampa
+ID02_13_Agricola,RS,Rio Grande do Sul,Pampa
+ID02_14_Agricola,RS,Rio Grande do Sul,Pampa
+ID02_15_Agricola,RS,Rio Grande do Sul,Pampa
+ID02_16_Agricola,RS,Rio Grande do Sul,Pampa
+ID02_17_Agricola,RS,Rio Grande do Sul,Pampa
+ID02_18_Agricola,RS,Rio Grande do Sul,Pampa
+ID02_19_Agricola,RS,Rio Grande do Sul,Pampa
+ID02_20_Agricola,RS,Rio Grande do Sul,Pampa
+ID03_1_Agricola,PR,Paraná,Mata Atlântica
+ID03_1_Mata,PR,Paraná,Mata Atlântica
+ID03_2_Agricola,PR,Paraná,Mata Atlântica
+ID03_3_Agricola,PR,Paraná,Mata Atlântica
+ID03_4_Agricola,PR,Paraná,Mata Atlântica
+ID03_5_Agricola,PR,Paraná,Mata Atlântica
+ID03_6_Agricola,PR,Paraná,Mata Atlântica
+ID03_7_Agricola,PR,Paraná,Mata Atlântica
+ID03_8_Agricola,PR,Paraná,Mata Atlântica
+ID03_9_Agricola,PR,Paraná,Mata Atlântica
+ID03_10_Agricola,PR,Paraná,Mata Atlântica
+ID03_11_Agricola,PR,Paraná,Mata Atlântica
+ID03_12_Agricola,PR,Paraná,Mata Atlântica
+ID03_13_Agricola,PR,Paraná,Mata Atlântica
+ID03_14_Agricola,PR,Paraná,Mata Atlântica
+ID03_15_Agricola,PR,Paraná,Mata Atlântica
+ID03_16_Agricola,PR,Paraná,Mata Atlântica
+ID03_17_Agricola,PR,Paraná,Mata Atlântica
+ID03_18_Agricola,PR,Paraná,Mata Atlântica
+ID03_19_Agricola,PR,Paraná,Mata Atlântica
+ID03_20_Agricola,PR,Paraná,Mata Atlântica
+ID04_1_Agricola,PR,Paraná,Mata Atlântica
+ID04_1_Mata,PR,Paraná,Mata Atlântica
+ID04_2_Agricola,PR,Paraná,Mata Atlântica
+ID04_3_Agricola,PR,Paraná,Mata Atlântica
+ID04_4_Agricola,PR,Paraná,Mata Atlântica
+ID04_5_Agricola,PR,Paraná,Mata Atlântica
+ID04_6_Agricola,PR,Paraná,Mata Atlântica
+ID04_7_Agricola,PR,Paraná,Mata Atlântica
+ID04_8_Agricola,PR,Paraná,Mata Atlântica
+ID04_9_Agricola,PR,Paraná,Mata Atlântica
+ID04_10_Agricola,PR,Paraná,Mata Atlântica
+ID04_11_Agricola,PR,Paraná,Mata Atlântica
+ID04_12_Agricola,PR,Paraná,Mata Atlântica
+ID04_13_Agricola,PR,Paraná,Mata Atlântica
+ID04_14_Agricola,PR,Paraná,Mata Atlântica
+ID04_15_Agricola,PR,Paraná,Mata Atlântica
+ID04_16_Agricola,PR,Paraná,Mata Atlântica
+ID04_17_Agricola,PR,Paraná,Mata Atlântica
+ID04_18_Agricola,PR,Paraná,Mata Atlântica
+ID04_19_Agricola,PR,Paraná,Mata Atlântica
+ID04_20_Agricola,PR,Paraná,Mata Atlântica
+ID05_1_Agricola,PR,Paraná,Mata Atlântica
+ID05_1_Mata,PR,Paraná,Mata Atlântica
+ID05_2_Agricola,PR,Paraná,Mata Atlântica
+ID05_3_Agricola,PR,Paraná,Mata Atlântica
+ID05_4_Agricola,PR,Paraná,Mata Atlântica
+ID05_5_Agricola,PR,Paraná,Mata Atlântica
+ID05_6_Agricola,PR,Paraná,Mata Atlântica
+ID05_7_Agricola,PR,Paraná,Mata Atlântica
+ID05_8_Agricola,PR,Paraná,Mata Atlântica
+ID05_9_Agricola,PR,Paraná,Mata Atlântica
+ID05_10_Agricola,PR,Paraná,Mata Atlântica
+ID05_11_Agricola,PR,Paraná,Mata Atlântica
+ID05_12_Agricola,PR,Paraná,Mata Atlântica
+ID05_13_Agricola,PR,Paraná,Mata Atlântica
+ID05_14_Agricola,PR,Paraná,Mata Atlântica
+ID05_15_Agricola,PR,Paraná,Mata Atlântica
+ID05_16_Agricola,PR,Paraná,Mata Atlântica
+ID05_17_Agricola,PR,Paraná,Mata Atlântica
+ID05_18_Agricola,PR,Paraná,Mata Atlântica
+ID05_19_Agricola,PR,Paraná,Mata Atlântica
+ID05_20_Agricola,PR,Paraná,Mata Atlântica
+ID06_1_Agricola,PR,Paraná,Mata Atlântica
+ID06_1_Mata,PR,Paraná,Mata Atlântica
+ID06_2_Agricola,PR,Paraná,Mata Atlântica
+ID06_3_Agricola,PR,Paraná,Mata Atlântica
+ID06_4_Agricola,PR,Paraná,Mata Atlântica
+ID06_5_Agricola,PR,Paraná,Mata Atlântica
+ID06_6_Agricola,PR,Paraná,Mata Atlântica
+ID06_7_Agricola,PR,Paraná,Mata Atlântica
+ID06_8_Agricola,PR,Paraná,Mata Atlântica
+ID06_9_Agricola,PR,Paraná,Mata Atlântica
+ID06_10_Agricola,PR,Paraná,Mata Atlântica
+ID06_11_Agricola,PR,Paraná,Mata Atlântica
+ID06_12_Agricola,PR,Paraná,Mata Atlântica
+ID06_13_Agricola,PR,Paraná,Mata Atlântica
+ID06_14_Agricola,PR,Paraná,Mata Atlântica
+ID06_15_Agricola,PR,Paraná,Mata Atlântica
+ID06_16_Agricola,PR,Paraná,Mata Atlântica
+ID06_17_Agricola,PR,Paraná,Mata Atlântica
+ID06_18_Agricola,PR,Paraná,Mata Atlântica
+ID06_19_Agricola,PR,Paraná,Mata Atlântica
+ID06_20_Agricola,PR,Paraná,Mata Atlântica
+ID07_1_Agricola,PR,Paraná,Mata Atlântica
+ID07_1_Mata,PR,Paraná,Mata Atlântica
+ID07_2_Agricola,PR,Paraná,Mata Atlântica
+ID07_3_Agricola,PR,Paraná,Mata Atlântica
+ID07_4_Agricola,PR,Paraná,Mata Atlântica
+ID07_5_Agricola,PR,Paraná,Mata Atlântica
+ID07_6_Agricola,PR,Paraná,Mata Atlântica
+ID07_7_Agricola,PR,Paraná,Mata Atlântica
+ID07_8_Agricola,PR,Paraná,Mata Atlântica
+ID07_9_Agricola,PR,Paraná,Mata Atlântica
+ID07_10_Agricola,PR,Paraná,Mata Atlântica
+ID07_11_Agricola,PR,Paraná,Mata Atlântica
+ID07_12_Agricola,PR,Paraná,Mata Atlântica
+ID07_13_Agricola,PR,Paraná,Mata Atlântica
+ID07_14_Agricola,PR,Paraná,Mata Atlântica
+ID07_15_Agricola,PR,Paraná,Mata Atlântica
+ID07_16_Agricola,PR,Paraná,Mata Atlântica
+ID07_17_Agricola,PR,Paraná,Mata Atlântica
+ID07_18_Agricola,PR,Paraná,Mata Atlântica
+ID07_19_Agricola,PR,Paraná,Mata Atlântica
+ID07_20_Agricola,PR,Paraná,Mata Atlântica
+ID08_1_Agricola,PR,Paraná,Mata Atlântica
+ID08_1_Mata,PR,Paraná,Mata Atlântica
+ID08_2_Agricola,PR,Paraná,Mata Atlântica
+ID08_3_Agricola,PR,Paraná,Mata Atlântica
+ID08_4_Agricola,PR,Paraná,Mata Atlântica
+ID08_5_Agricola,PR,Paraná,Mata Atlântica
+ID08_6_Agricola,PR,Paraná,Mata Atlântica
+ID08_7_Agricola,PR,Paraná,Mata Atlântica
+ID08_8_Agricola,PR,Paraná,Mata Atlântica
+ID08_9_Agricola,PR,Paraná,Mata Atlântica
+ID08_10_Agricola,PR,Paraná,Mata Atlântica
+ID08_11_Agricola,PR,Paraná,Mata Atlântica
+ID08_12_Agricola,PR,Paraná,Mata Atlântica
+ID08_13_Agricola,PR,Paraná,Mata Atlântica
+ID08_14_Agricola,PR,Paraná,Mata Atlântica
+ID08_15_Agricola,PR,Paraná,Mata Atlântica
+ID08_16_Agricola,PR,Paraná,Mata Atlântica
+ID08_17_Agricola,PR,Paraná,Mata Atlântica
+ID08_18_Agricola,PR,Paraná,Mata Atlântica
+ID08_19_Agricola,PR,Paraná,Mata Atlântica
+ID08_20_Agricola,PR,Paraná,Mata Atlântica
+ID09_1_Agricola,PR,Paraná,Mata Atlântica
+ID09_1_Mata,PR,Paraná,Mata Atlântica
+ID09_2_Agricola,PR,Paraná,Mata Atlântica
+ID09_3_Agricola,PR,Paraná,Mata Atlântica
+ID09_4_Agricola,PR,Paraná,Mata Atlântica
+ID09_5_Agricola,PR,Paraná,Mata Atlântica
+ID09_6_Agricola,PR,Paraná,Mata Atlântica
+ID09_7_Agricola,PR,Paraná,Mata Atlântica
+ID09_8_Agricola,PR,Paraná,Mata Atlântica
+ID09_9_Agricola,PR,Paraná,Mata Atlântica
+ID09_10_Agricola,PR,Paraná,Mata Atlântica
+ID09_11_Agricola,PR,Paraná,Mata Atlântica
+ID09_12_Agricola,PR,Paraná,Mata Atlântica
+ID09_13_Agricola,PR,Paraná,Mata Atlântica
+ID09_14_Agricola,PR,Paraná,Mata Atlântica
+ID09_15_Agricola,PR,Paraná,Mata Atlântica
+ID09_16_Agricola,PR,Paraná,Mata Atlântica
+ID09_17_Agricola,PR,Paraná,Mata Atlântica
+ID09_18_Agricola,PR,Paraná,Mata Atlântica
+ID09_19_Agricola,PR,Paraná,Mata Atlântica
+ID09_20_Agricola,PR,Paraná,Mata Atlântica
+ID10_1_Agricola,PR,Paraná,Mata Atlântica
+ID10_1_Mata,PR,Paraná,Mata Atlântica
+ID10_2_Agricola,PR,Paraná,Mata Atlântica
+ID10_3_Agricola,PR,Paraná,Mata Atlântica
+ID10_4_Agricola,PR,Paraná,Mata Atlântica
+ID10_5_Agricola,PR,Paraná,Mata Atlântica
+ID10_6_Agricola,PR,Paraná,Mata Atlântica
+ID10_7_Agricola,PR,Paraná,Mata Atlântica
+ID10_8_Agricola,PR,Paraná,Mata Atlântica
+ID10_9_Agricola,PR,Paraná,Mata Atlântica
+ID10_10_Agricola,PR,Paraná,Mata Atlântica
+ID10_11_Agricola,PR,Paraná,Mata Atlântica
+ID10_12_Agricola,PR,Paraná,Mata Atlântica
+ID10_13_Agricola,PR,Paraná,Mata Atlântica
+ID10_14_Agricola,PR,Paraná,Mata Atlântica
+ID10_15_Agricola,PR,Paraná,Mata Atlântica
+ID10_16_Agricola,PR,Paraná,Mata Atlântica
+ID10_17_Agricola,PR,Paraná,Mata Atlântica
+ID10_18_Agricola,PR,Paraná,Mata Atlântica
+ID10_19_Agricola,PR,Paraná,Mata Atlântica
+ID10_20_Agricola,PR,Paraná,Mata Atlântica
+ID11_1_Agricola,PR,Paraná,Mata Atlântica
+ID11_1_Mata,PR,Paraná,Mata Atlântica
+ID11_2_Agricola,PR,Paraná,Mata Atlântica
+ID11_3_Agricola,PR,Paraná,Mata Atlântica
+ID11_4_Agricola,PR,Paraná,Mata Atlântica
+ID11_5_Agricola,PR,Paraná,Mata Atlântica
+ID11_6_Agricola,PR,Paraná,Mata Atlântica
+ID11_7_Agricola,PR,Paraná,Mata Atlântica
+ID11_8_Agricola,PR,Paraná,Mata Atlântica
+ID11_9_Agricola,PR,Paraná,Mata Atlântica
+ID11_10_Agricola,PR,Paraná,Mata Atlântica
+ID11_11_Agricola,PR,Paraná,Mata Atlântica
+ID11_12_Agricola,PR,Paraná,Mata Atlântica
+ID11_13_Agricola,PR,Paraná,Mata Atlântica
+ID11_14_Agricola,PR,Paraná,Mata Atlântica
+ID11_15_Agricola,PR,Paraná,Mata Atlântica
+ID11_16_Agricola,PR,Paraná,Mata Atlântica
+ID11_17_Agricola,PR,Paraná,Mata Atlântica
+ID11_18_Agricola,PR,Paraná,Mata Atlântica
+ID11_19_Agricola,PR,Paraná,Mata Atlântica
+ID11_20_Agricola,PR,Paraná,Mata Atlântica
+ID12_1_Agricola,PR,Paraná,Mata Atlântica
+ID12_1_Mata,PR,Paraná,Mata Atlântica
+ID12_2_Agricola,PR,Paraná,Mata Atlântica
+ID12_3_Agricola,PR,Paraná,Mata Atlântica
+ID12_4_Agricola,PR,Paraná,Mata Atlântica
+ID12_5_Agricola,PR,Paraná,Mata Atlântica
+ID12_6_Agricola,PR,Paraná,Mata Atlântica
+ID12_7_Agricola,PR,Paraná,Mata Atlântica
+ID12_8_Agricola,PR,Paraná,Mata Atlântica
+ID12_9_Agricola,PR,Paraná,Mata Atlântica
+ID12_10_Agricola,PR,Paraná,Mata Atlântica
+ID12_11_Agricola,PR,Paraná,Mata Atlântica
+ID12_12_Agricola,PR,Paraná,Mata Atlântica
+ID12_13_Agricola,PR,Paraná,Mata Atlântica
+ID12_14_Agricola,PR,Paraná,Mata Atlântica
+ID12_15_Agricola,PR,Paraná,Mata Atlântica
+ID12_16_Agricola,PR,Paraná,Mata Atlântica
+ID12_17_Agricola,PR,Paraná,Mata Atlântica
+ID12_18_Agricola,PR,Paraná,Mata Atlântica
+ID12_19_Agricola,PR,Paraná,Mata Atlântica
+ID12_20_Agricola,PR,Paraná,Mata Atlântica
+ID13_1_Agricola,PR,Paraná,Mata Atlântica
+ID13_1_Mata,PR,Paraná,Mata Atlântica
+ID13_2_Agricola,PR,Paraná,Mata Atlântica
+ID13_3_Agricola,PR,Paraná,Mata Atlântica
+ID13_4_Agricola,PR,Paraná,Mata Atlântica
+ID13_5_Agricola,PR,Paraná,Mata Atlântica
+ID13_6_Agricola,PR,Paraná,Mata Atlântica
+ID13_7_Agricola,PR,Paraná,Mata Atlântica
+ID13_8_Agricola,PR,Paraná,Mata Atlântica
+ID13_9_Agricola,PR,Paraná,Mata Atlântica
+ID13_10_Agricola,PR,Paraná,Mata Atlântica
+ID13_11_Agricola,PR,Paraná,Mata Atlântica
+ID13_12_Agricola,PR,Paraná,Mata Atlântica
+ID13_13_Agricola,PR,Paraná,Mata Atlântica
+ID13_14_Agricola,PR,Paraná,Mata Atlântica
+ID13_15_Agricola,PR,Paraná,Mata Atlântica
+ID13_16_Agricola,PR,Paraná,Mata Atlântica
+ID13_17_Agricola,PR,Paraná,Mata Atlântica
+ID13_18_Agricola,PR,Paraná,Mata Atlântica
+ID13_19_Agricola,PR,Paraná,Mata Atlântica
+ID13_20_Agricola,PR,Paraná,Mata Atlântica
+ID14_1_Agricola,PR,Paraná,Mata Atlântica
+ID14_1_Mata,PR,Paraná,Mata Atlântica
+ID14_2_Agricola,PR,Paraná,Mata Atlântica
+ID14_3_Agricola,PR,Paraná,Mata Atlântica
+ID14_4_Agricola,PR,Paraná,Mata Atlântica
+ID14_5_Agricola,PR,Paraná,Mata Atlântica
+ID14_6_Agricola,PR,Paraná,Mata Atlântica
+ID14_7_Agricola,PR,Paraná,Mata Atlântica
+ID14_8_Agricola,PR,Paraná,Mata Atlântica
+ID14_9_Agricola,PR,Paraná,Mata Atlântica
+ID14_10_Agricola,PR,Paraná,Mata Atlântica
+ID14_11_Agricola,PR,Paraná,Mata Atlântica
+ID14_12_Agricola,PR,Paraná,Mata Atlântica
+ID14_13_Agricola,PR,Paraná,Mata Atlântica
+ID14_14_Agricola,PR,Paraná,Mata Atlântica
+ID14_15_Agricola,PR,Paraná,Mata Atlântica
+ID14_16_Agricola,PR,Paraná,Mata Atlântica
+ID14_17_Agricola,PR,Paraná,Mata Atlântica
+ID14_18_Agricola,PR,Paraná,Mata Atlântica
+ID14_19_Agricola,PR,Paraná,Mata Atlântica
+ID14_20_Agricola,PR,Paraná,Mata Atlântica
+ID15_1_Agricola,PR,Paraná,Mata Atlântica
+ID15_1_Mata,PR,Paraná,Mata Atlântica
+ID15_2_Agricola,PR,Paraná,Mata Atlântica
+ID15_3_Agricola,PR,Paraná,Mata Atlântica
+ID15_4_Agricola,PR,Paraná,Mata Atlântica
+ID15_5_Agricola,PR,Paraná,Mata Atlântica
+ID15_6_Agricola,PR,Paraná,Mata Atlântica
+ID15_7_Agricola,PR,Paraná,Mata Atlântica
+ID15_8_Agricola,PR,Paraná,Mata Atlântica
+ID15_9_Agricola,PR,Paraná,Mata Atlântica
+ID15_10_Agricola,PR,Paraná,Mata Atlântica
+ID15_11_Agricola,PR,Paraná,Mata Atlântica
+ID15_12_Agricola,PR,Paraná,Mata Atlântica
+ID15_13_Agricola,PR,Paraná,Mata Atlântica
+ID15_14_Agricola,PR,Paraná,Mata Atlântica
+ID15_15_Agricola,PR,Paraná,Mata Atlântica
+ID15_16_Agricola,PR,Paraná,Mata Atlântica
+ID15_17_Agricola,PR,Paraná,Mata Atlântica
+ID15_18_Agricola,PR,Paraná,Mata Atlântica
+ID15_19_Agricola,PR,Paraná,Mata Atlântica
+ID15_20_Agricola,PR,Paraná,Mata Atlântica
+ID16_1_Agricola,PR,Paraná,Mata Atlântica
+ID16_1_Mata,PR,Paraná,Mata Atlântica
+ID16_2_Agricola,PR,Paraná,Mata Atlântica
+ID16_3_Agricola,PR,Paraná,Mata Atlântica
+ID16_4_Agricola,PR,Paraná,Mata Atlântica
+ID16_5_Agricola,PR,Paraná,Mata Atlântica
+ID16_6_Agricola,PR,Paraná,Mata Atlântica
+ID16_7_Agricola,PR,Paraná,Mata Atlântica
+ID16_8_Agricola,PR,Paraná,Mata Atlântica
+ID16_9_Agricola,PR,Paraná,Mata Atlântica
+ID16_10_Agricola,PR,Paraná,Mata Atlântica
+ID16_11_Agricola,PR,Paraná,Mata Atlântica
+ID16_12_Agricola,PR,Paraná,Mata Atlântica
+ID16_13_Agricola,PR,Paraná,Mata Atlântica
+ID16_14_Agricola,PR,Paraná,Mata Atlântica
+ID16_15_Agricola,PR,Paraná,Mata Atlântica
+ID16_16_Agricola,PR,Paraná,Mata Atlântica
+ID16_17_Agricola,PR,Paraná,Mata Atlântica
+ID16_18_Agricola,PR,Paraná,Mata Atlântica
+ID16_19_Agricola,PR,Paraná,Mata Atlântica
+ID16_20_Agricola,PR,Paraná,Mata Atlântica
+ID17_1_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID17_1_Mata,MS,Mato Grosso do Sul,Cerrado
+ID17_2_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID17_3_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID17_4_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID17_5_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID17_6_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID17_7_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID17_8_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID17_9_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID17_10_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID17_11_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID17_12_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID17_13_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID17_14_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID17_15_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID17_16_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID17_17_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID17_18_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID17_19_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID17_20_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID18_1_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID18_1_Mata,MS,Mato Grosso do Sul,Cerrado
+ID18_2_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID18_3_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID18_4_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID18_5_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID18_6_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID18_7_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID18_8_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID18_9_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID18_10_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID18_11_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID18_12_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID18_13_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID18_14_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID18_15_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID18_16_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID18_17_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID18_18_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID18_19_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID18_20_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID19_1_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID19_1_Mata,MS,Mato Grosso do Sul,Cerrado
+ID19_2_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID19_3_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID19_4_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID19_5_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID19_6_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID19_7_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID19_8_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID19_9_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID19_10_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID19_11_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID19_12_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID19_13_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID19_14_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID19_15_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID19_16_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID19_17_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID19_18_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID19_19_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID19_20_Agricola,MS,Mato Grosso do Sul,Cerrado
+ID20_1_Agricola,GO,Goiás,Cerrado
+ID20_1_Mata,GO,Goiás,Cerrado
+ID20_2_Agricola,GO,Goiás,Cerrado
+ID20_3_Agricola,GO,Goiás,Cerrado
+ID20_4_Agricola,GO,Goiás,Cerrado
+ID20_5_Agricola,GO,Goiás,Cerrado
+ID20_6_Agricola,GO,Goiás,Cerrado
+ID20_7_Agricola,GO,Goiás,Cerrado
+ID20_8_Agricola,GO,Goiás,Cerrado
+ID20_9_Agricola,GO,Goiás,Cerrado
+ID20_10_Agricola,GO,Goiás,Cerrado
+ID20_11_Agricola,GO,Goiás,Cerrado
+ID20_12_Agricola,GO,Goiás,Cerrado
+ID20_13_Agricola,GO,Goiás,Cerrado
+ID20_14_Agricola,GO,Goiás,Cerrado
+ID20_15_Agricola,GO,Goiás,Cerrado
+ID20_16_Agricola,GO,Goiás,Cerrado
+ID20_17_Agricola,GO,Goiás,Cerrado
+ID20_18_Agricola,GO,Goiás,Cerrado
+ID20_19_Agricola,GO,Goiás,Cerrado
+ID20_20_Agricola,GO,Goiás,Cerrado
+ID21_1_Agricola,GO,Goiás,Cerrado
+ID21_1_Mata,GO,Goiás,Cerrado
+ID21_2_Agricola,GO,Goiás,Cerrado
+ID21_3_Agricola,GO,Goiás,Cerrado
+ID21_4_Agricola,GO,Goiás,Cerrado
+ID21_5_Agricola,GO,Goiás,Cerrado
+ID21_6_Agricola,GO,Goiás,Cerrado
+ID21_7_Agricola,GO,Goiás,Cerrado
+ID21_8_Agricola,GO,Goiás,Cerrado
+ID21_9_Agricola,GO,Goiás,Cerrado
+ID21_10_Agricola,GO,Goiás,Cerrado
+ID21_11_Agricola,GO,Goiás,Cerrado
+ID21_12_Agricola,GO,Goiás,Cerrado
+ID21_13_Agricola,GO,Goiás,Cerrado
+ID21_14_Agricola,GO,Goiás,Cerrado
+ID21_15_Agricola,GO,Goiás,Cerrado
+ID21_16_Agricola,GO,Goiás,Cerrado
+ID21_17_Agricola,GO,Goiás,Cerrado
+ID21_18_Agricola,GO,Goiás,Cerrado
+ID21_19_Agricola,GO,Goiás,Cerrado
+ID21_20_Agricola,GO,Goiás,Cerrado
+ID22_1_Agricola,GO,Goiás,Cerrado
+ID22_1_Mata,GO,Goiás,Cerrado
+ID22_2_Agricola,GO,Goiás,Cerrado
+ID22_3_Agricola,GO,Goiás,Cerrado
+ID22_4_Agricola,GO,Goiás,Cerrado
+ID22_5_Agricola,GO,Goiás,Cerrado
+ID22_6_Agricola,GO,Goiás,Cerrado
+ID22_7_Agricola,GO,Goiás,Cerrado
+ID22_8_Agricola,GO,Goiás,Cerrado
+ID22_9_Agricola,GO,Goiás,Cerrado
+ID22_10_Agricola,GO,Goiás,Cerrado
+ID22_11_Agricola,GO,Goiás,Cerrado
+ID22_12_Agricola,GO,Goiás,Cerrado
+ID22_13_Agricola,GO,Goiás,Cerrado
+ID22_14_Agricola,GO,Goiás,Cerrado
+ID22_15_Agricola,GO,Goiás,Cerrado
+ID22_16_Agricola,GO,Goiás,Cerrado
+ID22_17_Agricola,GO,Goiás,Cerrado
+ID22_18_Agricola,GO,Goiás,Cerrado
+ID22_19_Agricola,GO,Goiás,Cerrado
+ID22_20_Agricola,GO,Goiás,Cerrado
+ID23_1_Agricola,MG,Minas Gerais,Cerrado
+ID23_1_Mata,MG,Minas Gerais,Cerrado
+ID23_2_Agricola,MG,Minas Gerais,Cerrado
+ID23_3_Agricola,MG,Minas Gerais,Cerrado
+ID23_4_Agricola,MG,Minas Gerais,Cerrado
+ID23_5_Agricola,MG,Minas Gerais,Cerrado
+ID23_6_Agricola,MG,Minas Gerais,Cerrado
+ID23_7_Agricola,MG,Minas Gerais,Cerrado
+ID23_8_Agricola,MG,Minas Gerais,Cerrado
+ID23_9_Agricola,MG,Minas Gerais,Cerrado
+ID23_10_Agricola,MG,Minas Gerais,Cerrado
+ID23_11_Agricola,MG,Minas Gerais,Cerrado
+ID23_12_Agricola,MG,Minas Gerais,Cerrado
+ID23_13_Agricola,MG,Minas Gerais,Cerrado
+ID23_14_Agricola,MG,Minas Gerais,Cerrado
+ID23_15_Agricola,MG,Minas Gerais,Cerrado
+ID23_16_Agricola,MG,Minas Gerais,Cerrado
+ID23_17_Agricola,MG,Minas Gerais,Cerrado
+ID23_18_Agricola,MG,Minas Gerais,Cerrado
+ID23_19_Agricola,MG,Minas Gerais,Cerrado
+ID23_20_Agricola,MG,Minas Gerais,Cerrado
+ID24_1_Agricola,MT,Mato Grosso,Cerrado
+ID24_1_Mata,MT,Mato Grosso,Cerrado
+ID24_2_Agricola,MT,Mato Grosso,Cerrado
+ID24_3_Agricola,MT,Mato Grosso,Cerrado
+ID24_4_Agricola,MT,Mato Grosso,Cerrado
+ID24_5_Agricola,MT,Mato Grosso,Cerrado
+ID24_6_Agricola,MT,Mato Grosso,Cerrado
+ID24_7_Agricola,MT,Mato Grosso,Cerrado
+ID24_8_Agricola,MT,Mato Grosso,Cerrado
+ID24_9_Agricola,MT,Mato Grosso,Cerrado
+ID24_10_Agricola,MT,Mato Grosso,Cerrado
+ID24_11_Agricola,MT,Mato Grosso,Cerrado
+ID24_12_Agricola,MT,Mato Grosso,Cerrado
+ID24_13_Agricola,MT,Mato Grosso,Cerrado
+ID24_14_Agricola,MT,Mato Grosso,Cerrado
+ID24_15_Agricola,MT,Mato Grosso,Cerrado
+ID24_16_Agricola,MT,Mato Grosso,Cerrado
+ID24_17_Agricola,MT,Mato Grosso,Cerrado
+ID24_18_Agricola,MT,Mato Grosso,Cerrado
+ID24_19_Agricola,MT,Mato Grosso,Cerrado
+ID24_20_Agricola,MT,Mato Grosso,Cerrado
+ID25_1_Agricola,MT,Mato Grosso,Cerrado
+ID25_1_Mata,MT,Mato Grosso,Cerrado
+ID25_2_Agricola,MT,Mato Grosso,Cerrado
+ID25_3_Agricola,MT,Mato Grosso,Cerrado
+ID25_4_Agricola,MT,Mato Grosso,Cerrado
+ID25_5_Agricola,MT,Mato Grosso,Cerrado
+ID25_6_Agricola,MT,Mato Grosso,Cerrado
+ID25_7_Agricola,MT,Mato Grosso,Cerrado
+ID25_8_Agricola,MT,Mato Grosso,Cerrado
+ID25_9_Agricola,MT,Mato Grosso,Cerrado
+ID25_10_Agricola,MT,Mato Grosso,Cerrado
+ID25_11_Agricola,MT,Mato Grosso,Cerrado
+ID25_12_Agricola,MT,Mato Grosso,Cerrado
+ID25_13_Agricola,MT,Mato Grosso,Cerrado
+ID25_14_Agricola,MT,Mato Grosso,Cerrado
+ID25_15_Agricola,MT,Mato Grosso,Cerrado
+ID25_16_Agricola,MT,Mato Grosso,Cerrado
+ID25_17_Agricola,MT,Mato Grosso,Cerrado
+ID25_18_Agricola,MT,Mato Grosso,Cerrado
+ID25_19_Agricola,MT,Mato Grosso,Cerrado
+ID25_20_Agricola,MT,Mato Grosso,Cerrado
+ID26_1_Agricola,MT,Mato Grosso,Cerrado
+ID26_1_Mata,MT,Mato Grosso,Cerrado
+ID26_2_Agricola,MT,Mato Grosso,Cerrado
+ID26_3_Agricola,MT,Mato Grosso,Cerrado
+ID26_4_Agricola,MT,Mato Grosso,Cerrado
+ID26_5_Agricola,MT,Mato Grosso,Cerrado
+ID26_6_Agricola,MT,Mato Grosso,Cerrado
+ID26_7_Agricola,MT,Mato Grosso,Cerrado
+ID26_8_Agricola,MT,Mato Grosso,Cerrado
+ID26_9_Agricola,MT,Mato Grosso,Cerrado
+ID26_10_Agricola,MT,Mato Grosso,Cerrado
+ID26_11_Agricola,MT,Mato Grosso,Cerrado
+ID26_12_Agricola,MT,Mato Grosso,Cerrado
+ID26_13_Agricola,MT,Mato Grosso,Cerrado
+ID26_14_Agricola,MT,Mato Grosso,Cerrado
+ID26_15_Agricola,MT,Mato Grosso,Cerrado
+ID26_16_Agricola,MT,Mato Grosso,Cerrado
+ID26_17_Agricola,MT,Mato Grosso,Cerrado
+ID26_18_Agricola,MT,Mato Grosso,Cerrado
+ID26_19_Agricola,MT,Mato Grosso,Cerrado
+ID26_20_Agricola,MT,Mato Grosso,Cerrado
+ID27_1_Agricola,MT,Mato Grosso,Cerrado
+ID27_1_Mata,MT,Mato Grosso,Cerrado
+ID27_2_Agricola,MT,Mato Grosso,Cerrado
+ID27_3_Agricola,MT,Mato Grosso,Cerrado
+ID27_4_Agricola,MT,Mato Grosso,Cerrado
+ID27_5_Agricola,MT,Mato Grosso,Cerrado
+ID27_6_Agricola,MT,Mato Grosso,Cerrado
+ID27_7_Agricola,MT,Mato Grosso,Cerrado
+ID27_8_Agricola,MT,Mato Grosso,Cerrado
+ID27_9_Agricola,MT,Mato Grosso,Cerrado
+ID27_10_Agricola,MT,Mato Grosso,Cerrado
+ID27_11_Agricola,MT,Mato Grosso,Cerrado
+ID27_12_Agricola,MT,Mato Grosso,Cerrado
+ID27_13_Agricola,MT,Mato Grosso,Cerrado
+ID27_14_Agricola,MT,Mato Grosso,Cerrado
+ID27_15_Agricola,MT,Mato Grosso,Cerrado
+ID27_16_Agricola,MT,Mato Grosso,Cerrado
+ID27_17_Agricola,MT,Mato Grosso,Cerrado
+ID27_18_Agricola,MT,Mato Grosso,Cerrado
+ID27_19_Agricola,MT,Mato Grosso,Cerrado
+ID27_20_Agricola,MT,Mato Grosso,Cerrado
+ID28_1_Agricola,MT,Mato Grosso,Cerrado
+ID28_1_Mata,MT,Mato Grosso,Cerrado
+ID28_2_Agricola,MT,Mato Grosso,Cerrado
+ID28_3_Agricola,MT,Mato Grosso,Cerrado
+ID28_4_Agricola,MT,Mato Grosso,Cerrado
+ID28_5_Agricola,MT,Mato Grosso,Cerrado
+ID28_6_Agricola,MT,Mato Grosso,Cerrado
+ID28_7_Agricola,MT,Mato Grosso,Cerrado
+ID28_8_Agricola,MT,Mato Grosso,Cerrado
+ID28_9_Agricola,MT,Mato Grosso,Cerrado
+ID28_10_Agricola,MT,Mato Grosso,Cerrado
+ID28_11_Agricola,MT,Mato Grosso,Cerrado
+ID28_12_Agricola,MT,Mato Grosso,Cerrado
+ID28_13_Agricola,MT,Mato Grosso,Cerrado
+ID28_14_Agricola,MT,Mato Grosso,Cerrado
+ID28_15_Agricola,MT,Mato Grosso,Cerrado
+ID28_16_Agricola,MT,Mato Grosso,Cerrado
+ID28_17_Agricola,MT,Mato Grosso,Cerrado
+ID28_18_Agricola,MT,Mato Grosso,Cerrado
+ID28_19_Agricola,MT,Mato Grosso,Cerrado
+ID28_20_Agricola,MT,Mato Grosso,Cerrado
+ID29_1_Agricola,MT,Mato Grosso,Cerrado
+ID29_1_Mata,MT,Mato Grosso,Cerrado
+ID29_2_Agricola,MT,Mato Grosso,Cerrado
+ID29_3_Agricola,MT,Mato Grosso,Cerrado
+ID29_4_Agricola,MT,Mato Grosso,Cerrado
+ID29_5_Agricola,MT,Mato Grosso,Cerrado
+ID29_6_Agricola,MT,Mato Grosso,Cerrado
+ID29_7_Agricola,MT,Mato Grosso,Cerrado
+ID29_8_Agricola,MT,Mato Grosso,Cerrado
+ID29_9_Agricola,MT,Mato Grosso,Cerrado
+ID29_10_Agricola,MT,Mato Grosso,Cerrado
+ID29_11_Agricola,MT,Mato Grosso,Cerrado
+ID29_12_Agricola,MT,Mato Grosso,Cerrado
+ID29_13_Agricola,MT,Mato Grosso,Cerrado
+ID29_14_Agricola,MT,Mato Grosso,Cerrado
+ID29_15_Agricola,MT,Mato Grosso,Cerrado
+ID29_16_Agricola,MT,Mato Grosso,Cerrado
+ID29_17_Agricola,MT,Mato Grosso,Cerrado
+ID29_18_Agricola,MT,Mato Grosso,Cerrado
+ID29_19_Agricola,MT,Mato Grosso,Cerrado
+ID29_20_Agricola,MT,Mato Grosso,Cerrado
+ID30_1_Agricola,MT,Mato Grosso,Cerrado
+ID30_1_Mata,MT,Mato Grosso,Cerrado
+ID30_2_Agricola,MT,Mato Grosso,Cerrado
+ID30_3_Agricola,MT,Mato Grosso,Cerrado
+ID30_4_Agricola,MT,Mato Grosso,Cerrado
+ID30_5_Agricola,MT,Mato Grosso,Cerrado
+ID30_6_Agricola,MT,Mato Grosso,Cerrado
+ID30_7_Agricola,MT,Mato Grosso,Cerrado
+ID30_8_Agricola,MT,Mato Grosso,Cerrado
+ID30_9_Agricola,MT,Mato Grosso,Cerrado
+ID30_10_Agricola,MT,Mato Grosso,Cerrado
+ID30_11_Agricola,MT,Mato Grosso,Cerrado
+ID30_12_Agricola,MT,Mato Grosso,Cerrado
+ID30_13_Agricola,MT,Mato Grosso,Cerrado
+ID30_14_Agricola,MT,Mato Grosso,Cerrado
+ID30_15_Agricola,MT,Mato Grosso,Cerrado
+ID30_16_Agricola,MT,Mato Grosso,Cerrado
+ID30_17_Agricola,MT,Mato Grosso,Cerrado
+ID30_18_Agricola,MT,Mato Grosso,Cerrado
+ID30_19_Agricola,MT,Mato Grosso,Cerrado
+ID30_20_Agricola,MT,Mato Grosso,Cerrado
+ID31_1_Agricola,MT,Mato Grosso,Cerrado
+ID31_1_Mata,MT,Mato Grosso,Cerrado
+ID31_2_Agricola,MT,Mato Grosso,Cerrado
+ID31_3_Agricola,MT,Mato Grosso,Cerrado
+ID31_4_Agricola,MT,Mato Grosso,Cerrado
+ID31_5_Agricola,MT,Mato Grosso,Cerrado
+ID31_6_Agricola,MT,Mato Grosso,Cerrado
+ID31_7_Agricola,MT,Mato Grosso,Cerrado
+ID31_8_Agricola,MT,Mato Grosso,Cerrado
+ID31_9_Agricola,MT,Mato Grosso,Cerrado
+ID31_10_Agricola,MT,Mato Grosso,Cerrado
+ID31_11_Agricola,MT,Mato Grosso,Cerrado
+ID31_12_Agricola,MT,Mato Grosso,Cerrado
+ID31_13_Agricola,MT,Mato Grosso,Cerrado
+ID31_14_Agricola,MT,Mato Grosso,Cerrado
+ID31_15_Agricola,MT,Mato Grosso,Cerrado
+ID31_16_Agricola,MT,Mato Grosso,Cerrado
+ID31_17_Agricola,MT,Mato Grosso,Cerrado
+ID31_18_Agricola,MT,Mato Grosso,Cerrado
+ID31_19_Agricola,MT,Mato Grosso,Cerrado
+ID31_20_Agricola,MT,Mato Grosso,Cerrado
+ID32_1_Agricola,MT,Mato Grosso,Cerrado
+ID32_1_Mata,MT,Mato Grosso,Cerrado
+ID32_2_Agricola,MT,Mato Grosso,Cerrado
+ID32_3_Agricola,MT,Mato Grosso,Cerrado
+ID32_4_Agricola,MT,Mato Grosso,Cerrado
+ID32_5_Agricola,MT,Mato Grosso,Cerrado
+ID32_6_Agricola,MT,Mato Grosso,Cerrado
+ID32_7_Agricola,MT,Mato Grosso,Cerrado
+ID32_8_Agricola,MT,Mato Grosso,Cerrado
+ID32_9_Agricola,MT,Mato Grosso,Cerrado
+ID32_10_Agricola,MT,Mato Grosso,Cerrado
+ID32_11_Agricola,MT,Mato Grosso,Cerrado
+ID32_12_Agricola,MT,Mato Grosso,Cerrado
+ID32_13_Agricola,MT,Mato Grosso,Cerrado
+ID32_14_Agricola,MT,Mato Grosso,Cerrado
+ID32_15_Agricola,MT,Mato Grosso,Cerrado
+ID32_16_Agricola,MT,Mato Grosso,Cerrado
+ID32_17_Agricola,MT,Mato Grosso,Cerrado
+ID32_18_Agricola,MT,Mato Grosso,Cerrado
+ID32_19_Agricola,MT,Mato Grosso,Cerrado
+ID32_20_Agricola,MT,Mato Grosso,Cerrado
+ID33_1_Agricola,MT,Mato Grosso,Amazônia
+ID33_1_Mata,MT,Mato Grosso,Amazônia
+ID33_2_Agricola,MT,Mato Grosso,Amazônia
+ID33_3_Agricola,MT,Mato Grosso,Amazônia
+ID33_4_Agricola,MT,Mato Grosso,Amazônia
+ID33_5_Agricola,MT,Mato Grosso,Amazônia
+ID33_6_Agricola,MT,Mato Grosso,Amazônia
+ID33_7_Agricola,MT,Mato Grosso,Amazônia
+ID33_8_Agricola,MT,Mato Grosso,Amazônia
+ID33_9_Agricola,MT,Mato Grosso,Amazônia
+ID33_10_Agricola,MT,Mato Grosso,Amazônia
+ID33_11_Agricola,MT,Mato Grosso,Amazônia
+ID33_12_Agricola,MT,Mato Grosso,Amazônia
+ID33_13_Agricola,MT,Mato Grosso,Amazônia
+ID33_14_Agricola,MT,Mato Grosso,Amazônia
+ID33_15_Agricola,MT,Mato Grosso,Amazônia
+ID33_16_Agricola,MT,Mato Grosso,Amazônia
+ID33_17_Agricola,MT,Mato Grosso,Amazônia
+ID33_18_Agricola,MT,Mato Grosso,Amazônia
+ID33_19_Agricola,MT,Mato Grosso,Amazônia
+ID33_20_Agricola,MT,Mato Grosso,Amazônia
+ID34_1_Agricola,MT,Mato Grosso,Cerrado
+ID34_1_Mata,MT,Mato Grosso,Cerrado
+ID34_2_Agricola,MT,Mato Grosso,Cerrado
+ID34_3_Agricola,MT,Mato Grosso,Cerrado
+ID34_4_Agricola,MT,Mato Grosso,Cerrado
+ID34_5_Agricola,MT,Mato Grosso,Cerrado
+ID34_6_Agricola,MT,Mato Grosso,Cerrado
+ID34_7_Agricola,MT,Mato Grosso,Cerrado
+ID34_8_Agricola,MT,Mato Grosso,Cerrado
+ID34_9_Agricola,MT,Mato Grosso,Cerrado
+ID34_10_Agricola,MT,Mato Grosso,Cerrado
+ID34_11_Agricola,MT,Mato Grosso,Cerrado
+ID34_12_Agricola,MT,Mato Grosso,Cerrado
+ID34_13_Agricola,MT,Mato Grosso,Cerrado
+ID34_14_Agricola,MT,Mato Grosso,Cerrado
+ID34_15_Agricola,MT,Mato Grosso,Cerrado
+ID34_16_Agricola,MT,Mato Grosso,Cerrado
+ID34_17_Agricola,MT,Mato Grosso,Cerrado
+ID34_18_Agricola,MT,Mato Grosso,Cerrado
+ID34_19_Agricola,MT,Mato Grosso,Cerrado
+ID34_20_Agricola,MT,Mato Grosso,Cerrado
+ID35_1_Agricola,MT,Mato Grosso,Cerrado
+ID35_1_Mata,MT,Mato Grosso,Cerrado
+ID35_2_Agricola,MT,Mato Grosso,Cerrado
+ID35_3_Agricola,MT,Mato Grosso,Cerrado
+ID35_4_Agricola,MT,Mato Grosso,Cerrado
+ID35_5_Agricola,MT,Mato Grosso,Cerrado
+ID35_6_Agricola,MT,Mato Grosso,Cerrado
+ID35_7_Agricola,MT,Mato Grosso,Cerrado
+ID35_8_Agricola,MT,Mato Grosso,Cerrado
+ID35_9_Agricola,MT,Mato Grosso,Cerrado
+ID35_10_Agricola,MT,Mato Grosso,Cerrado
+ID35_11_Agricola,MT,Mato Grosso,Cerrado
+ID35_12_Agricola,MT,Mato Grosso,Cerrado
+ID35_13_Agricola,MT,Mato Grosso,Cerrado
+ID35_14_Agricola,MT,Mato Grosso,Cerrado
+ID35_15_Agricola,MT,Mato Grosso,Cerrado
+ID35_16_Agricola,MT,Mato Grosso,Cerrado
+ID35_17_Agricola,MT,Mato Grosso,Cerrado
+ID35_18_Agricola,MT,Mato Grosso,Cerrado
+ID35_19_Agricola,MT,Mato Grosso,Cerrado
+ID35_20_Agricola,MT,Mato Grosso,Cerrado
+ID36_1_Agricola,MT,Mato Grosso,Cerrado
+ID36_1_Mata,MT,Mato Grosso,Cerrado
+ID36_2_Agricola,MT,Mato Grosso,Cerrado
+ID36_3_Agricola,MT,Mato Grosso,Cerrado
+ID36_4_Agricola,MT,Mato Grosso,Cerrado
+ID36_5_Agricola,MT,Mato Grosso,Cerrado
+ID36_6_Agricola,MT,Mato Grosso,Cerrado
+ID36_7_Agricola,MT,Mato Grosso,Cerrado
+ID36_8_Agricola,MT,Mato Grosso,Cerrado
+ID36_9_Agricola,MT,Mato Grosso,Cerrado
+ID36_10_Agricola,MT,Mato Grosso,Cerrado
+ID36_11_Agricola,MT,Mato Grosso,Cerrado
+ID36_12_Agricola,MT,Mato Grosso,Cerrado
+ID36_13_Agricola,MT,Mato Grosso,Cerrado
+ID36_14_Agricola,MT,Mato Grosso,Cerrado
+ID36_15_Agricola,MT,Mato Grosso,Cerrado
+ID36_16_Agricola,MT,Mato Grosso,Cerrado
+ID36_17_Agricola,MT,Mato Grosso,Cerrado
+ID36_18_Agricola,MT,Mato Grosso,Cerrado
+ID36_19_Agricola,MT,Mato Grosso,Cerrado
+ID36_20_Agricola,MT,Mato Grosso,Cerrado
+ID37_1_Agricola,TO,Tocantins,Cerrado
+ID37_1_Mata,TO,Tocantins,Cerrado
+ID37_2_Agricola,TO,Tocantins,Cerrado
+ID37_3_Agricola,TO,Tocantins,Cerrado
+ID37_4_Agricola,TO,Tocantins,Cerrado
+ID37_5_Agricola,TO,Tocantins,Cerrado
+ID37_6_Agricola,TO,Tocantins,Cerrado
+ID37_7_Agricola,TO,Tocantins,Cerrado
+ID37_8_Agricola,TO,Tocantins,Cerrado
+ID37_9_Agricola,TO,Tocantins,Cerrado
+ID37_10_Agricola,TO,Tocantins,Cerrado
+ID37_11_Agricola,TO,Tocantins,Cerrado
+ID37_12_Agricola,TO,Tocantins,Cerrado
+ID37_13_Agricola,TO,Tocantins,Cerrado
+ID37_14_Agricola,TO,Tocantins,Cerrado
+ID37_15_Agricola,TO,Tocantins,Cerrado
+ID37_16_Agricola,TO,Tocantins,Cerrado
+ID37_17_Agricola,TO,Tocantins,Cerrado
+ID37_18_Agricola,TO,Tocantins,Cerrado
+ID37_19_Agricola,TO,Tocantins,Cerrado
+ID37_20_Agricola,TO,Tocantins,Cerrado
+ID38_1_Agricola,PI,Piauí,Cerrado
+ID38_1_Mata,PI,Piauí,Cerrado
+ID38_2_Agricola,PI,Piauí,Cerrado
+ID38_3_Agricola,PI,Piauí,Cerrado
+ID38_4_Agricola,PI,Piauí,Cerrado
+ID38_5_Agricola,PI,Piauí,Cerrado
+ID38_6_Agricola,PI,Piauí,Cerrado
+ID38_7_Agricola,PI,Piauí,Cerrado
+ID38_8_Agricola,PI,Piauí,Cerrado
+ID38_9_Agricola,PI,Piauí,Cerrado
+ID38_10_Agricola,PI,Piauí,Cerrado
+ID38_11_Agricola,PI,Piauí,Cerrado
+ID38_12_Agricola,PI,Piauí,Cerrado
+ID38_13_Agricola,PI,Piauí,Cerrado
+ID38_14_Agricola,PI,Piauí,Cerrado
+ID38_15_Agricola,PI,Piauí,Cerrado
+ID38_16_Agricola,PI,Piauí,Cerrado
+ID38_17_Agricola,PI,Piauí,Cerrado
+ID38_18_Agricola,PI,Piauí,Cerrado
+ID38_19_Agricola,PI,Piauí,Cerrado
+ID38_20_Agricola,PI,Piauí,Cerrado
+ID39_1_Agricola,PI,Piauí,Cerrado
+ID39_1_Mata,PI,Piauí,Cerrado
+ID39_2_Agricola,PI,Piauí,Cerrado
+ID39_3_Agricola,PI,Piauí,Cerrado
+ID39_4_Agricola,PI,Piauí,Cerrado
+ID39_5_Agricola,PI,Piauí,Cerrado
+ID39_6_Agricola,PI,Piauí,Cerrado
+ID39_7_Agricola,PI,Piauí,Cerrado
+ID39_8_Agricola,PI,Piauí,Cerrado
+ID39_9_Agricola,PI,Piauí,Cerrado
+ID39_10_Agricola,PI,Piauí,Cerrado
+ID39_11_Agricola,PI,Piauí,Cerrado
+ID39_12_Agricola,PI,Piauí,Cerrado
+ID39_13_Agricola,PI,Piauí,Cerrado
+ID39_14_Agricola,PI,Piauí,Cerrado
+ID39_15_Agricola,PI,Piauí,Cerrado
+ID39_16_Agricola,PI,Piauí,Cerrado
+ID39_17_Agricola,PI,Piauí,Cerrado
+ID39_18_Agricola,PI,Piauí,Cerrado
+ID39_19_Agricola,PI,Piauí,Cerrado
+ID39_20_Agricola,PI,Piauí,Cerrado
+ID40_1_Agricola,PI,Piauí,Cerrado
+ID40_1_Mata,PI,Piauí,Cerrado
+ID40_2_Agricola,PI,Piauí,Cerrado
+ID40_3_Agricola,PI,Piauí,Cerrado
+ID40_4_Agricola,PI,Piauí,Cerrado
+ID40_5_Agricola,PI,Piauí,Cerrado
+ID40_6_Agricola,PI,Piauí,Cerrado
+ID40_7_Agricola,PI,Piauí,Cerrado
+ID40_8_Agricola,PI,Piauí,Cerrado
+ID40_9_Agricola,PI,Piauí,Cerrado
+ID40_10_Agricola,PI,Piauí,Cerrado
+ID40_11_Agricola,PI,Piauí,Cerrado
+ID40_12_Agricola,PI,Piauí,Cerrado
+ID40_13_Agricola,PI,Piauí,Cerrado
+ID40_14_Agricola,PI,Piauí,Cerrado
+ID40_15_Agricola,PI,Piauí,Cerrado
+ID40_16_Agricola,PI,Piauí,Cerrado
+ID40_17_Agricola,PI,Piauí,Cerrado
+ID40_18_Agricola,PI,Piauí,Cerrado
+ID40_19_Agricola,PI,Piauí,Cerrado
+ID40_20_Agricola,PI,Piauí,Cerrado
+ID41_1_Agricola,PI,Piauí,Cerrado
+ID41_2_Agricola,PI,Piauí,Cerrado
+ID41_3_Agricola,PI,Piauí,Cerrado
+ID41_4_Agricola,PI,Piauí,Cerrado
+ID41_5_Agricola,PI,Piauí,Cerrado
+ID41_6_Agricola,PI,Piauí,Cerrado
+ID41_7_Agricola,PI,Piauí,Cerrado
+ID41_8_Agricola,PI,Piauí,Cerrado
+ID41_9_Agricola,PI,Piauí,Cerrado
+ID41_10_Agricola,PI,Piauí,Cerrado
+ID41_11_Agricola,PI,Piauí,Cerrado
+ID41_12_Agricola,PI,Piauí,Cerrado
+ID41_13_Agricola,PI,Piauí,Cerrado
+ID41_14_Agricola,PI,Piauí,Cerrado
+ID41_15_Agricola,PI,Piauí,Cerrado
+ID41_16_Agricola,PI,Piauí,Cerrado
+ID41_17_Agricola,PI,Piauí,Cerrado
+ID41_18_Agricola,PI,Piauí,Cerrado
+ID41_19_Agricola,PI,Piauí,Cerrado
+ID41_20_Agricola,PI,Piauí,Cerrado
+ID42_1_Agricola,MA,Maranhão,Cerrado
+ID42_2_Agricola,MA,Maranhão,Cerrado
+ID42_3_Agricola,MA,Maranhão,Cerrado
+ID42_4_Agricola,MA,Maranhão,Cerrado
+ID42_5_Agricola,MA,Maranhão,Cerrado
+ID42_6_Agricola,MA,Maranhão,Cerrado
+ID42_7_Agricola,MA,Maranhão,Cerrado
+ID42_8_Agricola,MA,Maranhão,Cerrado
+ID42_9_Agricola,MA,Maranhão,Cerrado
+ID42_10_Agricola,MA,Maranhão,Cerrado
+ID42_11_Agricola,MA,Maranhão,Cerrado
+ID42_12_Agricola,MA,Maranhão,Cerrado
+ID42_13_Agricola,MA,Maranhão,Cerrado
+ID42_14_Agricola,MA,Maranhão,Cerrado
+ID42_15_Agricola,MA,Maranhão,Cerrado
+ID42_16_Agricola,MA,Maranhão,Cerrado
+ID42_17_Agricola,MA,Maranhão,Cerrado
+ID42_18_Agricola,MA,Maranhão,Cerrado
+ID42_19_Agricola,MA,Maranhão,Cerrado
+ID42_20_Agricola,MA,Maranhão,Cerrado
+ID43_1_Agricola,MA,Maranhão,Cerrado
+ID43_2_Agricola,MA,Maranhão,Cerrado
+ID43_3_Agricola,MA,Maranhão,Cerrado
+ID43_4_Agricola,MA,Maranhão,Cerrado
+ID43_5_Agricola,MA,Maranhão,Cerrado
+ID43_6_Agricola,MA,Maranhão,Cerrado
+ID43_7_Agricola,MA,Maranhão,Cerrado
+ID43_8_Agricola,MA,Maranhão,Cerrado
+ID43_9_Agricola,MA,Maranhão,Cerrado
+ID43_10_Agricola,MA,Maranhão,Cerrado
+ID43_11_Agricola,MA,Maranhão,Cerrado
+ID43_12_Agricola,MA,Maranhão,Cerrado
+ID43_13_Agricola,MA,Maranhão,Cerrado
+ID43_14_Agricola,MA,Maranhão,Cerrado
+ID43_15_Agricola,MA,Maranhão,Cerrado
+ID43_16_Agricola,MA,Maranhão,Cerrado
+ID43_17_Agricola,MA,Maranhão,Cerrado
+ID43_18_Agricola,MA,Maranhão,Cerrado
+ID43_19_Agricola,MA,Maranhão,Cerrado
+ID43_20_Agricola,MA,Maranhão,Cerrado
+ID44_1_Agricola,MA,Maranhão,Cerrado
+ID44_2_Agricola,MA,Maranhão,Cerrado
+ID44_3_Agricola,MA,Maranhão,Cerrado
+ID44_4_Agricola,MA,Maranhão,Cerrado
+ID44_5_Agricola,MA,Maranhão,Cerrado
+ID44_6_Agricola,MA,Maranhão,Cerrado
+ID44_7_Agricola,MA,Maranhão,Cerrado
+ID44_8_Agricola,MA,Maranhão,Cerrado
+ID44_9_Agricola,MA,Maranhão,Cerrado
+ID44_10_Agricola,MA,Maranhão,Cerrado
+ID44_11_Agricola,MA,Maranhão,Cerrado
+ID44_12_Agricola,MA,Maranhão,Cerrado
+ID44_13_Agricola,MA,Maranhão,Cerrado
+ID44_14_Agricola,MA,Maranhão,Cerrado
+ID44_15_Agricola,MA,Maranhão,Cerrado
+ID44_16_Agricola,MA,Maranhão,Cerrado
+ID44_17_Agricola,MA,Maranhão,Cerrado
+ID44_18_Agricola,MA,Maranhão,Cerrado
+ID44_19_Agricola,MA,Maranhão,Cerrado
+ID44_20_Agricola,MA,Maranhão,Cerrado

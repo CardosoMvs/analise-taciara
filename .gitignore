@@ -1,0 +1,10 @@
+# Geodados grandes — ficam só na máquina local
+comum/BR_Municipios_2025/
+comum/2025_Biomas-e-Sistema-Costeiro-Marinho-do-Brasil-1-250000_shp/
+comum/2025_Biomas-e-Sistema-Costeiro-Marinho-do-Brasil-1-250000_shp.zip
+
+# Temporários
+.~lock*
+__pycache__/
+*.pyc
+.DS_Store

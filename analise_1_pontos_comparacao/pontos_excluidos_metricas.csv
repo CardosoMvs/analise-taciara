@@ -1,0 +1,23 @@
+﻿pid,motivo,codigo_fazenda,fazenda,ponto,amostra,uf,bioma,longitude,latitude,libbs,nc,wb,Col3,C4a,C4b
+ID01_20_Agricola,nc_outlier,ID01,Fazenda Passo da Liberdade,20,Agricola,PR,Mata Atlântica,-52.188133,-25.995094,117.745108,202.738287,147.011388,77,73,71
+ID18_13_Agricola,predicao_zero_urbano,ID18,Fazenda Victor,13,Agricola,MS,Cerrado,-54.603122,-19.379034,56.17688,59.819741,48.637109,0,0,0
+ID32_1_Agricola,predicao_zero_urbano,ID32,Fazenda Rotta,1,Agricola,MT,Cerrado,-55.930664,-13.074187,33.230138,19.745939,20.579911,0,0,0
+ID32_2_Agricola,predicao_zero_urbano,ID32,Fazenda Rotta,2,Agricola,MT,Cerrado,-55.930669,-13.074176,42.576552,28.185613,25.686976,0,0,0
+ID32_3_Agricola,predicao_zero_urbano,ID32,Fazenda Rotta,3,Agricola,MT,Cerrado,-55.930699,-13.074194,45.319121,28.036852,29.147999,0,0,0
+ID32_4_Agricola,predicao_zero_urbano,ID32,Fazenda Rotta,4,Agricola,MT,Cerrado,-55.930672,-13.074198,53.920897,32.783522,35.823223,0,0,0
+ID32_5_Agricola,predicao_zero_urbano,ID32,Fazenda Rotta,5,Agricola,MT,Cerrado,-55.930674,-13.074197,48.307456,31.35812,32.443752,0,0,0
+ID32_6_Agricola,predicao_zero_urbano,ID32,Fazenda Rotta,6,Agricola,MT,Cerrado,-55.930707,-13.074224,44.707067,22.823998,36.014178,0,0,0
+ID32_7_Agricola,predicao_zero_urbano,ID32,Fazenda Rotta,7,Agricola,MT,Cerrado,-55.930687,-13.07422,46.514044,30.979436,38.63995,0,0,0
+ID32_8_Agricola,predicao_zero_urbano,ID32,Fazenda Rotta,8,Agricola,MT,Cerrado,-55.930682,-13.074181,51.583085,35.769745,36.629067,0,0,0
+ID32_9_Agricola,predicao_zero_urbano,ID32,Fazenda Rotta,9,Agricola,MT,Cerrado,-55.930697,-13.074229,46.941258,32.758784,28.277004,0,0,0
+ID32_10_Agricola,predicao_zero_urbano,ID32,Fazenda Rotta,10,Agricola,MT,Cerrado,-55.930683,-13.07419,56.980166,67.780167,45.704309,0,0,0
+ID32_11_Agricola,predicao_zero_urbano,ID32,Fazenda Rotta,11,Agricola,MT,Cerrado,-55.930682,-13.074207,33.984727,24.769451,20.907007,0,0,0
+ID32_12_Agricola,predicao_zero_urbano,ID32,Fazenda Rotta,12,Agricola,MT,Cerrado,-55.930699,-13.074189,47.97469,25.181434,26.261673,0,0,0
+ID32_13_Agricola,predicao_zero_urbano,ID32,Fazenda Rotta,13,Agricola,MT,Cerrado,-55.930685,-13.074218,50.443641,28.087495,32.08647,0,0,0
+ID32_14_Agricola,predicao_zero_urbano,ID32,Fazenda Rotta,14,Agricola,MT,Cerrado,-55.930673,-13.074198,43.111446,26.420329,26.513332,0,0,0
+ID32_15_Agricola,predicao_zero_urbano,ID32,Fazenda Rotta,15,Agricola,MT,Cerrado,-55.930676,-13.074176,50.521024,34.209202,33.428319,0,0,0
+ID32_16_Agricola,predicao_zero_urbano,ID32,Fazenda Rotta,16,Agricola,MT,Cerrado,-55.930676,-13.074176,48.24147,44.855327,39.450129,0,0,0
+ID32_17_Agricola,predicao_zero_urbano,ID32,Fazenda Rotta,17,Agricola,MT,Cerrado,-55.930674,-13.074184,54.589209,36.526446,40.979708,0,0,0
+ID32_18_Agricola,predicao_zero_urbano,ID32,Fazenda Rotta,18,Agricola,MT,Cerrado,-55.930685,-13.074188,47.171182,30.896106,27.928617,0,0,0
+ID32_19_Agricola,predicao_zero_urbano,ID32,Fazenda Rotta,19,Agricola,MT,Cerrado,-55.930708,-13.074215,45.606803,28.886056,18.812293,0,0,0
+ID32_20_Agricola,predicao_zero_urbano,ID32,Fazenda Rotta,20,Agricola,MT,Cerrado,-55.930712,-13.074234,38.394239,23.01006,24.685009,0,0,0

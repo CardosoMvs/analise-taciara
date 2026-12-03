@@ -1,0 +1,921 @@
+﻿pid,libbs,nc,wb,Col3,C4a,C4b,codigo_fazenda,fazenda,ponto,amostra,regra_0_30,flag_estoque,flag_coord,uf,bioma,uso,excluir_metrica
+ID01_1_Agricola,98.860335,135.010801,112.466937,75,74,71,ID01,Fazenda Passo da Liberdade,1,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID01_1_Mata,107.448209,141.966532,101.734485,82,78,74,ID01,Fazenda Passo da Liberdade,1,Mata,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Mata,False
+ID01_2_Agricola,97.467121,119.676051,93.05283,77,74,71,ID01,Fazenda Passo da Liberdade,2,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID01_3_Agricola,77.28197,102.981329,76.503701,76,74,71,ID01,Fazenda Passo da Liberdade,3,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID01_4_Agricola,90.333722,115.854134,84.578806,75,74,71,ID01,Fazenda Passo da Liberdade,4,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID01_5_Agricola,81.54839,105.522158,78.571897,77,74,71,ID01,Fazenda Passo da Liberdade,5,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID01_6_Agricola,82.177121,106.053216,83.763791,75,74,70,ID01,Fazenda Passo da Liberdade,6,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID01_7_Agricola,124.981183,137.841146,94.102049,78,81,73,ID01,Fazenda Passo da Liberdade,7,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID01_8_Agricola,99.196047,134.249209,104.221058,79,73,71,ID01,Fazenda Passo da Liberdade,8,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID01_9_Agricola,68.939196,80.462648,60.213179,77,73,70,ID01,Fazenda Passo da Liberdade,9,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID01_10_Agricola,74.675878,99.028942,77.365579,75,74,71,ID01,Fazenda Passo da Liberdade,10,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID01_11_Agricola,89.671804,124.357288,94.561228,76,74,72,ID01,Fazenda Passo da Liberdade,11,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID01_12_Agricola,85.195585,105.038352,82.157775,75,73,70,ID01,Fazenda Passo da Liberdade,12,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID01_13_Agricola,103.589547,134.833578,91.335578,75,74,71,ID01,Fazenda Passo da Liberdade,13,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID01_14_Agricola,73.340201,97.437435,73.545719,76,74,71,ID01,Fazenda Passo da Liberdade,14,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID01_15_Agricola,95.498098,127.317159,91.546934,77,74,70,ID01,Fazenda Passo da Liberdade,15,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID01_16_Agricola,95.785391,135.290923,94.927015,69,73,69,ID01,Fazenda Passo da Liberdade,16,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID01_17_Agricola,85.564651,109.650101,72.703854,76,74,71,ID01,Fazenda Passo da Liberdade,17,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID01_18_Agricola,112.170417,151.004635,108.203075,77,75,70,ID01,Fazenda Passo da Liberdade,18,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID01_19_Agricola,77.154946,108.138367,77.62163,75,74,71,ID01,Fazenda Passo da Liberdade,19,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID01_20_Agricola,117.745108,202.738287,147.011388,77,73,71,ID01,Fazenda Passo da Liberdade,20,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,True
+ID02_1_Agricola,61.8526,77.9803,62.1233,64,63,62,ID02,Fazenda Kruger,1,Agricola,soma_0_10_10_20_20_30,completo,ok,RS,Pampa,Agricultura,False
+ID02_1_Mata,67.6946,70.6118,55.9977,65,69,69,ID02,Fazenda Kruger,1,Mata,soma_0_10_10_20_20_30,completo,ok,RS,Pampa,Mata,False
+ID02_2_Agricola,51.5605,64.856,48.322,65,67,65,ID02,Fazenda Kruger,2,Agricola,soma_0_10_10_20_20_30,completo,ok,RS,Pampa,Agricultura,False
+ID02_3_Agricola,61.163,70.0588,55.1828,65,65,64,ID02,Fazenda Kruger,3,Agricola,soma_0_10_10_20_20_30,completo,ok,RS,Pampa,Agricultura,False
+ID02_4_Agricola,68.585,74.8146,56.7304,65,65,64,ID02,Fazenda Kruger,4,Agricola,soma_0_10_10_20_20_30,completo,ok,RS,Pampa,Agricultura,False
+ID02_5_Agricola,58.0046,70.7349,56.8809,65,66,64,ID02,Fazenda Kruger,5,Agricola,soma_0_10_10_20_20_30,completo,ok,RS,Pampa,Agricultura,False
+ID02_6_Agricola,53.4586,60.5916,47.4552,64,62,62,ID02,Fazenda Kruger,6,Agricola,soma_0_10_10_20_20_30,completo,ok,RS,Pampa,Agricultura,False
+ID02_7_Agricola,63.5406,73.9874,57.1712,64,63,63,ID02,Fazenda Kruger,7,Agricola,soma_0_10_10_20_20_30,completo,ok,RS,Pampa,Agricultura,False
+ID02_8_Agricola,63.8814,68.4506,54.9467,66,63,63,ID02,Fazenda Kruger,8,Agricola,soma_0_10_10_20_20_30,completo,ok,RS,Pampa,Agricultura,False
+ID02_9_Agricola,53.08,62.1984,49.452,65,67,65,ID02,Fazenda Kruger,9,Agricola,soma_0_10_10_20_20_30,completo,ok,RS,Pampa,Agricultura,False
+ID02_10_Agricola,63.2451,71.3036,54.322,65,67,65,ID02,Fazenda Kruger,10,Agricola,soma_0_10_10_20_20_30,completo,ok,RS,Pampa,Agricultura,False
+ID02_11_Agricola,58.9825,83.8545,64.8025,65,67,66,ID02,Fazenda Kruger,11,Agricola,soma_0_10_10_20_20_30,completo,ok,RS,Pampa,Agricultura,False
+ID02_12_Agricola,65.0179,74.7524,60.8386,64,65,64,ID02,Fazenda Kruger,12,Agricola,soma_0_10_10_20_20_30,completo,ok,RS,Pampa,Agricultura,False
+ID02_13_Agricola,65.6065,70.08,53.4348,64,67,65,ID02,Fazenda Kruger,13,Agricola,soma_0_10_10_20_20_30,completo,ok,RS,Pampa,Agricultura,False
+ID02_14_Agricola,64.8685,78.6275,63.2243,65,63,62,ID02,Fazenda Kruger,14,Agricola,soma_0_10_10_20_20_30,completo,ok,RS,Pampa,Agricultura,False
+ID02_15_Agricola,67.839,79.975,59.5163,64,62,62,ID02,Fazenda Kruger,15,Agricola,soma_0_10_10_20_20_30,completo,ok,RS,Pampa,Agricultura,False
+ID02_16_Agricola,61.4043,76.5107,60.9721,65,67,66,ID02,Fazenda Kruger,16,Agricola,soma_0_10_10_20_20_30,completo,ok,RS,Pampa,Agricultura,False
+ID02_17_Agricola,58.8878,73.3934,61.1148,64,62,63,ID02,Fazenda Kruger,17,Agricola,soma_0_10_10_20_20_30,completo,ok,RS,Pampa,Agricultura,False
+ID02_18_Agricola,46.1901,57.5426,45.3384,64,62,63,ID02,Fazenda Kruger,18,Agricola,soma_0_10_10_20_20_30,completo,ok,RS,Pampa,Agricultura,False
+ID02_19_Agricola,75.6099,86.4521,67.4145,65,67,67,ID02,Fazenda Kruger,19,Agricola,soma_0_10_10_20_20_30,completo,ok,RS,Pampa,Agricultura,False
+ID02_20_Agricola,72.0619,80.7416,64.0481,65,67,65,ID02,Fazenda Kruger,20,Agricola,soma_0_10_10_20_20_30,completo,ok,RS,Pampa,Agricultura,False
+ID03_1_Agricola,67.0838,88.4804,69.78,55,52,50,ID03,Fazenda Santa Maria,1,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID03_1_Mata,64.196,88.1389,71.3532,53,62,58,ID03,Fazenda Santa Maria,1,Mata,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Mata,False
+ID03_2_Agricola,60.7113,71.9004,56.9084,55,56,52,ID03,Fazenda Santa Maria,2,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID03_3_Agricola,73.6357,94.9542,76.1681,55,56,52,ID03,Fazenda Santa Maria,3,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID03_4_Agricola,73.3367,95.4371,74.8391,56,56,52,ID03,Fazenda Santa Maria,4,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID03_5_Agricola,70.7824,97.712,80.4976,54,52,50,ID03,Fazenda Santa Maria,5,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID03_6_Agricola,68.316,72.5614,58.4886,55,54,50,ID03,Fazenda Santa Maria,6,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID03_7_Agricola,67.9343,69.7673,57.9999,56,56,52,ID03,Fazenda Santa Maria,7,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID03_8_Agricola,67.1297,80.149,63.0894,53,52,49,ID03,Fazenda Santa Maria,8,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID03_9_Agricola,48.7219,55.6618,45.8894,56,56,52,ID03,Fazenda Santa Maria,9,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID03_10_Agricola,59.1044,78.4161,64.5712,56,56,51,ID03,Fazenda Santa Maria,10,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID03_11_Agricola,53.8392,72.6275,59.5413,56,56,51,ID03,Fazenda Santa Maria,11,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID03_12_Agricola,71.3925,92.3493,79.0357,56,56,52,ID03,Fazenda Santa Maria,12,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID03_13_Agricola,64.8498,86.6188,72.1029,55,56,52,ID03,Fazenda Santa Maria,13,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID03_14_Agricola,65.3653,94.9272,79.6806,56,56,51,ID03,Fazenda Santa Maria,14,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID03_15_Agricola,64.4995,84.2149,75.2367,56,56,52,ID03,Fazenda Santa Maria,15,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID03_16_Agricola,54.4632,70.717,60.4842,56,56,52,ID03,Fazenda Santa Maria,16,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID03_17_Agricola,67.4144,89.1776,76.2188,54,53,50,ID03,Fazenda Santa Maria,17,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID03_18_Agricola,67.3553,84.2472,70.297,54,52,50,ID03,Fazenda Santa Maria,18,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID03_19_Agricola,60.3584,84.7738,72.9886,54,52,50,ID03,Fazenda Santa Maria,19,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID03_20_Agricola,61.8088,80.0135,68.6317,56,56,51,ID03,Fazenda Santa Maria,20,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID04_1_Agricola,37.8836,17.4376,14.59,55,55,52,ID04,Fazenda Jovelino,1,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID04_1_Mata,56.2926,83.206,56.8298,56,58,54,ID04,Fazenda Jovelino,1,Mata,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Mata,False
+ID04_2_Agricola,51.2948,28.4248,22.0088,55,55,52,ID04,Fazenda Jovelino,2,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID04_3_Agricola,50.9446,41.3432,36.0279,55,55,52,ID04,Fazenda Jovelino,3,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID04_4_Agricola,48.6199,31.3202,26.7192,55,56,53,ID04,Fazenda Jovelino,4,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID04_5_Agricola,43.2755,26.4882,22.4104,54,59,53,ID04,Fazenda Jovelino,5,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID04_6_Agricola,55.9863,60.6778,46.893,55,56,53,ID04,Fazenda Jovelino,6,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID04_7_Agricola,54.2671,34.7621,29.4231,56,59,53,ID04,Fazenda Jovelino,7,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID04_8_Agricola,58.6399,34.4129,30.2042,54,56,53,ID04,Fazenda Jovelino,8,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID04_9_Agricola,49.2397,45.8525,34.5013,55,59,52,ID04,Fazenda Jovelino,9,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID04_10_Agricola,41.445,45.5183,34.7803,55,56,53,ID04,Fazenda Jovelino,10,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID04_11_Agricola,53.8176,44.8776,36.66,56,55,52,ID04,Fazenda Jovelino,11,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID04_12_Agricola,51.478,25.316,18.3926,56,55,52,ID04,Fazenda Jovelino,12,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID04_13_Agricola,43.9444,42.2365,30.287,56,55,52,ID04,Fazenda Jovelino,13,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID04_14_Agricola,63.9022,38.2679,30.1283,54,59,53,ID04,Fazenda Jovelino,14,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID04_15_Agricola,54.2492,44.9684,37.1128,53,56,53,ID04,Fazenda Jovelino,15,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID04_16_Agricola,56.4371,32.9016,28.9086,54,55,52,ID04,Fazenda Jovelino,16,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID04_17_Agricola,46.5912,44.836,33.3536,56,59,53,ID04,Fazenda Jovelino,17,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID04_18_Agricola,52.3709,33.4331,25.866,56,55,52,ID04,Fazenda Jovelino,18,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID04_19_Agricola,65.0092,42.5831,37.7514,56,55,52,ID04,Fazenda Jovelino,19,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID04_20_Agricola,53.4312,45.4491,37.9617,54,56,53,ID04,Fazenda Jovelino,20,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID05_1_Agricola,51.643011,59.708059,47.256625,54,59,54,ID05,Fazenda Graziela,1,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID05_1_Mata,46.57347,58.737,41.075714,55,56,53,ID05,Fazenda Graziela,1,Mata,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Mata,False
+ID05_2_Agricola,52.034426,58.786587,44.460077,56,55,52,ID05,Fazenda Graziela,2,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID05_3_Agricola,58.217672,58.903105,45.901045,55,56,53,ID05,Fazenda Graziela,3,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID05_4_Agricola,61.152529,59.909742,45.200268,56,55,52,ID05,Fazenda Graziela,4,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID05_5_Agricola,63.912609,69.882664,52.168566,57,59,54,ID05,Fazenda Graziela,5,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID05_6_Agricola,66.650952,65.019031,52.018138,56,59,53,ID05,Fazenda Graziela,6,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID05_7_Agricola,50.890535,44.204416,35.678743,54,59,53,ID05,Fazenda Graziela,7,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID05_8_Agricola,74.243312,64.855705,54.937096,56,55,52,ID05,Fazenda Graziela,8,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID05_9_Agricola,53.778196,56.385123,43.525875,56,55,52,ID05,Fazenda Graziela,9,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID05_10_Agricola,51.14414,58.315678,41.451618,56,56,53,ID05,Fazenda Graziela,10,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID05_11_Agricola,58.115718,66.64745,48.884599,55,56,53,ID05,Fazenda Graziela,11,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID05_12_Agricola,35.635605,32.924778,26.187515,56,59,53,ID05,Fazenda Graziela,12,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID05_13_Agricola,50.44303,59.115518,46.591426,56,59,53,ID05,Fazenda Graziela,13,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID05_14_Agricola,65.792076,62.07061,48.204836,56,56,53,ID05,Fazenda Graziela,14,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID05_15_Agricola,71.112109,75.519731,56.616492,55,56,53,ID05,Fazenda Graziela,15,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID05_16_Agricola,57.264457,57.216038,46.520103,54,59,53,ID05,Fazenda Graziela,16,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID05_17_Agricola,45.224061,57.326719,43.735341,56,56,53,ID05,Fazenda Graziela,17,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID05_18_Agricola,54.57848,62.025136,47.908204,56,55,52,ID05,Fazenda Graziela,18,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID05_19_Agricola,60.830825,66.870147,49.84404,56,56,52,ID05,Fazenda Graziela,19,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID05_20_Agricola,62.246054,72.285962,54.504378,56,56,53,ID05,Fazenda Graziela,20,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID06_1_Agricola,51.377315,68.746519,49.744727,56,59,54,ID06,Fazenda Marrequinha,1,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID06_1_Mata,41.372179,77.926643,59.170274,57,58,56,ID06,Fazenda Marrequinha,1,Mata,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Mata,False
+ID06_2_Agricola,66.138259,45.862106,35.351683,54,55,53,ID06,Fazenda Marrequinha,2,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID06_3_Agricola,56.329613,53.286022,39.853641,56,59,54,ID06,Fazenda Marrequinha,3,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID06_4_Agricola,73.021166,65.206114,48.873621,56,59,53,ID06,Fazenda Marrequinha,4,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID06_5_Agricola,47.842469,44.873203,31.879544,54,56,54,ID06,Fazenda Marrequinha,5,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID06_6_Agricola,68.340262,74.142708,57.438147,56,56,53,ID06,Fazenda Marrequinha,6,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID06_7_Agricola,69.056882,60.140633,46.821379,55,55,52,ID06,Fazenda Marrequinha,7,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID06_8_Agricola,59.952348,45.42672,28.45032,56,56,53,ID06,Fazenda Marrequinha,8,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID06_9_Agricola,37.11402,53.975347,38.733099,56,55,53,ID06,Fazenda Marrequinha,9,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID06_10_Agricola,42.845977,62.362427,46.781465,54,56,54,ID06,Fazenda Marrequinha,10,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID06_11_Agricola,40.438399,53.929929,42.013062,57,56,54,ID06,Fazenda Marrequinha,11,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID06_12_Agricola,49.740781,57.768967,45.029802,55,56,53,ID06,Fazenda Marrequinha,12,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID06_13_Agricola,41.367987,65.973599,48.251061,55,55,53,ID06,Fazenda Marrequinha,13,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID06_14_Agricola,44.930851,50.895177,39.106446,55,59,53,ID06,Fazenda Marrequinha,14,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID06_15_Agricola,44.565064,41.175143,30.060449,54,59,53,ID06,Fazenda Marrequinha,15,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID06_16_Agricola,46.204878,58.225478,44.863753,54,59,54,ID06,Fazenda Marrequinha,16,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID06_17_Agricola,54.629649,46.124105,36.307343,54,55,52,ID06,Fazenda Marrequinha,17,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID06_18_Agricola,39.097218,38.325397,30.972915,54,59,53,ID06,Fazenda Marrequinha,18,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID06_19_Agricola,50.724402,51.630976,40.615122,54,55,52,ID06,Fazenda Marrequinha,19,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID06_20_Agricola,56.496274,69.429617,53.138818,53,59,53,ID06,Fazenda Marrequinha,20,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID07_1_Agricola,64.3446,71.9639,56.3437,57,59,55,ID07,Rio Sertão,1,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID07_1_Mata,64.1387,104.6563,73.0472,57,66,62,ID07,Rio Sertão,1,Mata,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Mata,False
+ID07_2_Agricola,49.5313,53.4826,47.5717,57,58,54,ID07,Rio Sertão,2,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID07_3_Agricola,59.6218,65.4488,54.1267,57,57,54,ID07,Rio Sertão,3,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID07_4_Agricola,71.3673,87.1437,69.3535,57,58,55,ID07,Rio Sertão,4,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID07_5_Agricola,67.4271,84.9893,67.0454,57,57,54,ID07,Rio Sertão,5,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID07_6_Agricola,65.612,74.9483,58.4316,55,58,54,ID07,Rio Sertão,6,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID07_7_Agricola,54.4069,65.745,52.7334,56,58,54,ID07,Rio Sertão,7,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID07_8_Agricola,60.9723,68.8477,60.9948,57,58,54,ID07,Rio Sertão,8,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID07_9_Agricola,58.9153,68.7948,57.274,57,58,55,ID07,Rio Sertão,9,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID07_10_Agricola,64.7738,74.6449,60.8789,57,58,55,ID07,Rio Sertão,10,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID07_11_Agricola,55.1338,67.8661,58.2534,57,58,54,ID07,Rio Sertão,11,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID07_12_Agricola,57.8599,68.8306,56.0256,56,57,54,ID07,Rio Sertão,12,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID07_13_Agricola,50.1689,67.7561,59.7891,57,58,54,ID07,Rio Sertão,13,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID07_14_Agricola,62.4812,80.5386,66.8648,57,58,54,ID07,Rio Sertão,14,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID07_15_Agricola,52.3955,62.2931,51.7906,55,57,53,ID07,Rio Sertão,15,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID07_16_Agricola,58.7564,69.5197,58.8953,56,58,54,ID07,Rio Sertão,16,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID07_17_Agricola,62.1834,88.8686,76.1808,57,57,54,ID07,Rio Sertão,17,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID07_18_Agricola,59.5331,72.4755,64.4354,57,58,54,ID07,Rio Sertão,18,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID07_19_Agricola,51.2863,69.7873,61.2184,57,58,54,ID07,Rio Sertão,19,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID07_20_Agricola,57.2859,64.8722,53.1949,57,58,54,ID07,Rio Sertão,20,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID08_1_Agricola,70.34062,29.620965,28.648906,33,32,33,ID08,Fazenda Santa Isabel,1,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID08_1_Mata,57.806467,32.688073,38.028619,35,33,33,ID08,Fazenda Santa Isabel,1,Mata,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Mata,False
+ID08_2_Agricola,70.179741,25.550834,22.899379,32,32,33,ID08,Fazenda Santa Isabel,2,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID08_3_Agricola,82.126856,36.111739,35.572287,42,32,33,ID08,Fazenda Santa Isabel,3,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID08_4_Agricola,80.160612,30.715769,31.381079,43,33,33,ID08,Fazenda Santa Isabel,4,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID08_5_Agricola,66.680415,27.552101,30.593914,50,33,33,ID08,Fazenda Santa Isabel,5,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID08_6_Agricola,71.415968,31.437337,36.763819,40,33,33,ID08,Fazenda Santa Isabel,6,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID08_7_Agricola,74.420758,25.657457,29.899809,33,32,33,ID08,Fazenda Santa Isabel,7,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID08_8_Agricola,73.915327,32.170801,31.765545,49,33,34,ID08,Fazenda Santa Isabel,8,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID08_9_Agricola,59.874887,29.017917,30.825172,40,33,34,ID08,Fazenda Santa Isabel,9,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID08_10_Agricola,53.930348,23.014229,25.638668,50,33,34,ID08,Fazenda Santa Isabel,10,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID08_11_Agricola,60.859844,24.28003,27.155072,33,32,33,ID08,Fazenda Santa Isabel,11,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID08_12_Agricola,52.071171,24.992259,25.123008,46,33,34,ID08,Fazenda Santa Isabel,12,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID08_13_Agricola,64.19173,33.369226,34.221766,50,33,34,ID08,Fazenda Santa Isabel,13,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID08_14_Agricola,78.143447,50.397001,39.729362,50,33,34,ID08,Fazenda Santa Isabel,14,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID08_15_Agricola,56.429596,25.928073,29.311881,40,33,33,ID08,Fazenda Santa Isabel,15,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID08_16_Agricola,64.711836,36.404035,38.389514,50,33,34,ID08,Fazenda Santa Isabel,16,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID08_17_Agricola,54.168721,27.725766,36.093617,49,32,33,ID08,Fazenda Santa Isabel,17,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID08_18_Agricola,60.454809,33.81851,33.155647,50,33,33,ID08,Fazenda Santa Isabel,18,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID08_19_Agricola,61.92852,35.773192,42.453975,45,33,33,ID08,Fazenda Santa Isabel,19,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID08_20_Agricola,63.382217,40.599579,36.703002,50,33,34,ID08,Fazenda Santa Isabel,20,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID09_1_Agricola,27.344803,15.675197,13.748422,31,32,34,ID09,Fazenda Sta Felicidade,1,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID09_1_Mata,32.872356,17.398176,13.148209,47,34,35,ID09,Fazenda Sta Felicidade,1,Mata,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Mata,False
+ID09_2_Agricola,36.274453,20.898502,16.869063,32,32,34,ID09,Fazenda Sta Felicidade,2,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID09_3_Agricola,30.380001,10.479687,10.040687,31,32,34,ID09,Fazenda Sta Felicidade,3,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID09_4_Agricola,24.431626,13.763987,12.680635,31,32,34,ID09,Fazenda Sta Felicidade,4,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID09_5_Agricola,33.300238,18.184785,15.537109,31,32,34,ID09,Fazenda Sta Felicidade,5,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID09_6_Agricola,19.954627,10.531775,8.394812,31,33,34,ID09,Fazenda Sta Felicidade,6,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID09_7_Agricola,28.746078,15.497862,12.935519,31,33,34,ID09,Fazenda Sta Felicidade,7,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID09_8_Agricola,27.872693,17.17131,15.63178,31,32,34,ID09,Fazenda Sta Felicidade,8,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID09_9_Agricola,30.28155,14.013923,11.437793,31,32,34,ID09,Fazenda Sta Felicidade,9,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID09_10_Agricola,32.866464,16.981523,12.803268,32,33,34,ID09,Fazenda Sta Felicidade,10,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID09_11_Agricola,28.781657,14.565216,11.123817,31,32,34,ID09,Fazenda Sta Felicidade,11,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID09_12_Agricola,32.381657,13.347501,10.474294,32,32,34,ID09,Fazenda Sta Felicidade,12,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID09_13_Agricola,27.024656,16.004127,11.744598,31,32,34,ID09,Fazenda Sta Felicidade,13,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID09_14_Agricola,28.022621,14.092473,9.633874,31,32,34,ID09,Fazenda Sta Felicidade,14,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID09_15_Agricola,27.461933,18.078662,12.467667,31,32,34,ID09,Fazenda Sta Felicidade,15,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID09_16_Agricola,24.070898,15.061086,8.731303,31,32,34,ID09,Fazenda Sta Felicidade,16,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID09_17_Agricola,26.885012,14.213549,10.152869,31,32,34,ID09,Fazenda Sta Felicidade,17,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID09_18_Agricola,35.423915,15.391239,10.899341,31,32,34,ID09,Fazenda Sta Felicidade,18,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID09_19_Agricola,23.543564,12.455215,8.411322,31,32,34,ID09,Fazenda Sta Felicidade,19,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID09_20_Agricola,29.908036,12.222734,9.799256,31,33,34,ID09,Fazenda Sta Felicidade,20,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID10_1_Agricola,45.260695,23.259996,24.191474,33,34,35,ID10,Fazenda Santa Fé,1,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID10_1_Mata,32.412287,11.694789,20.458723,34,36,38,ID10,Fazenda Santa Fé,1,Mata,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Mata,False
+ID10_2_Agricola,36.979511,13.097288,12.93424,33,34,35,ID10,Fazenda Santa Fé,2,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID10_3_Agricola,41.661862,13.027799,12.592746,33,33,35,ID10,Fazenda Santa Fé,3,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID10_4_Agricola,41.807288,16.703625,17.061073,33,33,35,ID10,Fazenda Santa Fé,4,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID10_5_Agricola,41.68988,18.275175,17.928233,33,33,35,ID10,Fazenda Santa Fé,5,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID10_6_Agricola,49.914918,15.445885,14.83183,34,34,35,ID10,Fazenda Santa Fé,6,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID10_7_Agricola,50.123717,14.910991,14.312834,33,33,35,ID10,Fazenda Santa Fé,7,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID10_8_Agricola,53.576401,25.721442,22.7037,33,34,35,ID10,Fazenda Santa Fé,8,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID10_9_Agricola,45.537148,17.76891,16.745374,33,34,36,ID10,Fazenda Santa Fé,9,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID10_10_Agricola,48.854858,19.772623,19.768731,33,34,35,ID10,Fazenda Santa Fé,10,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID10_11_Agricola,49.144319,16.976353,16.108137,33,33,35,ID10,Fazenda Santa Fé,11,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID10_12_Agricola,39.152886,12.167199,12.128174,33,33,35,ID10,Fazenda Santa Fé,12,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID10_13_Agricola,35.851741,12.424362,12.626768,33,34,34,ID10,Fazenda Santa Fé,13,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID10_14_Agricola,42.607461,15.718168,14.618361,34,33,35,ID10,Fazenda Santa Fé,14,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID10_15_Agricola,47.487827,21.868616,21.621626,33,33,35,ID10,Fazenda Santa Fé,15,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID10_16_Agricola,39.287582,12.564228,13.003784,34,34,35,ID10,Fazenda Santa Fé,16,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID10_17_Agricola,42.800194,15.65813,14.79703,33,33,35,ID10,Fazenda Santa Fé,17,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID10_18_Agricola,37.209656,16.056215,15.89528,33,34,35,ID10,Fazenda Santa Fé,18,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID10_19_Agricola,38.166539,15.450499,15.536109,33,33,35,ID10,Fazenda Santa Fé,19,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID10_20_Agricola,44.258227,16.694564,17.781918,33,34,35,ID10,Fazenda Santa Fé,20,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID11_1_Agricola,58.018903,60.841521,44.022443,54,63,56,ID11,Sítio Taynara,1,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID11_1_Mata,,74.541682,57.071582,57,63,57,ID11,Sítio Taynara,1,Mata,soma_0_10_10_20_20_30,metodo_incompleto,ok,PR,Mata Atlântica,Mata,False
+ID11_2_Agricola,62.58807,71.346273,50.643518,55,63,57,ID11,Sítio Taynara,2,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID11_3_Agricola,64.867288,61.916423,42.619445,54,59,56,ID11,Sítio Taynara,3,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID11_4_Agricola,52.462112,60.251314,45.509383,56,62,56,ID11,Sítio Taynara,4,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID11_5_Agricola,46.943901,48.35357,35.152891,55,63,57,ID11,Sítio Taynara,5,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID11_6_Agricola,52.908617,59.388825,42.111124,54,58,55,ID11,Sítio Taynara,6,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID11_7_Agricola,54.497288,59.504954,42.836527,54,63,56,ID11,Sítio Taynara,7,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID11_8_Agricola,52.463947,56.957732,40.692115,54,63,56,ID11,Sítio Taynara,8,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID11_9_Agricola,57.857746,68.126182,48.334781,55,63,56,ID11,Sítio Taynara,9,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID11_10_Agricola,61.829646,66.729299,46.180974,54,63,56,ID11,Sítio Taynara,10,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID11_11_Agricola,53.184347,63.944038,45.224592,54,63,56,ID11,Sítio Taynara,11,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID11_12_Agricola,56.692787,63.15793,47.715945,54,62,56,ID11,Sítio Taynara,12,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID11_13_Agricola,60.270438,71.700608,54.116603,55,62,57,ID11,Sítio Taynara,13,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID11_14_Agricola,46.655274,55.301018,42.851703,55,59,56,ID11,Sítio Taynara,14,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID11_15_Agricola,72.206706,74.510774,53.29992,55,63,57,ID11,Sítio Taynara,15,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID11_16_Agricola,51.679228,59.167796,44.690365,55,59,56,ID11,Sítio Taynara,16,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID11_17_Agricola,48.396153,61.178401,42.121463,55,63,57,ID11,Sítio Taynara,17,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID11_18_Agricola,54.147122,40.720411,29.28696,54,63,56,ID11,Sítio Taynara,18,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID11_19_Agricola,55.706163,70.979819,49.632101,54,62,56,ID11,Sítio Taynara,19,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID11_20_Agricola,60.641394,71.170273,49.480783,54,62,56,ID11,Sítio Taynara,20,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID12_1_Agricola,50.807927,52.320607,38.858644,55,62,57,ID12,Fazenda Alvorada,1,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID12_1_Mata,49.176562,76.940356,57.273241,57,70,64,ID12,Fazenda Alvorada,1,Mata,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Mata,False
+ID12_2_Agricola,43.937802,56.191556,38.698487,55,62,57,ID12,Fazenda Alvorada,2,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID12_3_Agricola,54.468799,77.490478,44.768884,57,59,56,ID12,Fazenda Alvorada,3,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID12_4_Agricola,42.880634,61.111002,42.447471,55,62,57,ID12,Fazenda Alvorada,4,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID12_5_Agricola,66.216733,55.014033,56.483296,56,63,58,ID12,Fazenda Alvorada,5,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID12_6_Agricola,45.684908,89.126619,38.637171,55,62,57,ID12,Fazenda Alvorada,6,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID12_7_Agricola,43.53577,53.806102,36.130362,54,62,57,ID12,Fazenda Alvorada,7,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID12_8_Agricola,63.195433,47.437906,54.851041,57,63,58,ID12,Fazenda Alvorada,8,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID12_9_Agricola,41.115127,56.56079,37.189199,56,58,56,ID12,Fazenda Alvorada,9,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID12_10_Agricola,35.695865,51.016115,33.841414,55,59,57,ID12,Fazenda Alvorada,10,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID12_11_Agricola,20.621993,25.816614,15.718001,56,63,58,ID12,Fazenda Alvorada,11,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID12_12_Agricola,45.890316,63.223728,39.328497,56,63,58,ID12,Fazenda Alvorada,12,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID12_13_Agricola,37.374538,56.4008,36.076773,55,62,57,ID12,Fazenda Alvorada,13,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID12_14_Agricola,57.441514,66.763412,45.882033,55,63,57,ID12,Fazenda Alvorada,14,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID12_15_Agricola,59.201461,62.128368,41.701832,55,63,57,ID12,Fazenda Alvorada,15,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID12_16_Agricola,48.707543,63.942127,43.284167,56,63,58,ID12,Fazenda Alvorada,16,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID12_17_Agricola,47.646483,61.201449,39.977408,56,63,58,ID12,Fazenda Alvorada,17,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID12_18_Agricola,44.683886,65.773453,46.401806,55,63,57,ID12,Fazenda Alvorada,18,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID12_19_Agricola,49.963893,63.770685,41.838474,55,59,56,ID12,Fazenda Alvorada,19,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID12_20_Agricola,47.366917,62.658704,43.830901,55,62,57,ID12,Fazenda Alvorada,20,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID13_1_Agricola,51.348658,49.523059,36.109905,54,55,52,ID13,Fazenda União,1,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID13_1_Mata,34.556644,36.940764,25.510309,54,57,53,ID13,Fazenda União,1,Mata,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Mata,False
+ID13_2_Agricola,50.794752,54.929758,42.379983,54,55,52,ID13,Fazenda União,2,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID13_3_Agricola,49.113744,46.731237,34.816253,55,58,52,ID13,Fazenda União,3,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID13_4_Agricola,42.095192,39.120921,29.668773,55,55,52,ID13,Fazenda União,4,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID13_5_Agricola,48.456439,42.691681,32.984983,52,55,52,ID13,Fazenda União,5,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID13_6_Agricola,51.786936,53.471001,39.844601,54,59,53,ID13,Fazenda União,6,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID13_7_Agricola,44.708512,44.7064,32.864573,55,54,51,ID13,Fazenda União,7,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID13_8_Agricola,46.98751,44.600778,32.281538,53,58,53,ID13,Fazenda União,8,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID13_9_Agricola,40.135174,33.806447,25.954701,54,55,52,ID13,Fazenda União,9,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID13_10_Agricola,38.266325,43.524597,33.652461,54,58,53,ID13,Fazenda União,10,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID13_11_Agricola,42.129603,41.14031,30.795598,53,54,51,ID13,Fazenda União,11,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID13_12_Agricola,41.687378,40.299167,30.19872,53,58,52,ID13,Fazenda União,12,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID13_13_Agricola,37.12199,44.81647,31.975566,54,55,52,ID13,Fazenda União,13,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID13_14_Agricola,47.501947,54.296802,39.945165,53,59,53,ID13,Fazenda União,14,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID13_15_Agricola,43.674247,48.778365,37.561156,54,59,53,ID13,Fazenda União,15,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID13_16_Agricola,54.715678,52.020083,40.952858,52,55,52,ID13,Fazenda União,16,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID13_17_Agricola,44.781614,51.414144,36.613835,54,58,53,ID13,Fazenda União,17,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID13_18_Agricola,38.631278,33.193115,25.080592,54,55,52,ID13,Fazenda União,18,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID13_19_Agricola,32.709698,35.706038,26.162777,54,59,52,ID13,Fazenda União,19,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID13_20_Agricola,41.613554,43.231133,34.01936,52,55,52,ID13,Fazenda União,20,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID14_1_Agricola,69.783101,66.356155,44.821139,55,58,56,ID14,Sítio Barra Grande,1,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID14_1_Mata,49.9739,90.754204,69.246539,56,59,56,ID14,Sítio Barra Grande,1,Mata,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Mata,False
+ID14_2_Agricola,58.255418,59.919415,44.821417,56,58,55,ID14,Sítio Barra Grande,2,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID14_3_Agricola,58.219506,58.859355,44.951221,54,58,55,ID14,Sítio Barra Grande,3,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID14_4_Agricola,63.669399,56.404469,42.6163,56,58,55,ID14,Sítio Barra Grande,4,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID14_5_Agricola,55.44236,49.248274,36.490368,56,58,56,ID14,Sítio Barra Grande,5,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID14_6_Agricola,49.626068,47.79919,36.36401,56,58,56,ID14,Sítio Barra Grande,6,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID14_7_Agricola,61.995673,54.512716,43.428814,56,58,55,ID14,Sítio Barra Grande,7,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID14_8_Agricola,55.457091,57.120144,43.053799,56,59,56,ID14,Sítio Barra Grande,8,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID14_9_Agricola,67.543406,61.256539,47.127487,54,58,56,ID14,Sítio Barra Grande,9,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID14_10_Agricola,43.607983,56.619605,43.812723,56,58,56,ID14,Sítio Barra Grande,10,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID14_11_Agricola,52.173403,59.922306,46.302132,56,58,55,ID14,Sítio Barra Grande,11,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID14_12_Agricola,55.651548,60.450195,48.016161,54,58,56,ID14,Sítio Barra Grande,12,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID14_13_Agricola,58.160191,59.69544,45.795923,55,58,55,ID14,Sítio Barra Grande,13,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID14_14_Agricola,65.357245,54.757927,40.759569,55,58,56,ID14,Sítio Barra Grande,14,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID14_15_Agricola,62.023969,58.082753,44.253558,56,58,56,ID14,Sítio Barra Grande,15,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID14_16_Agricola,59.844368,58.906886,45.684296,56,58,55,ID14,Sítio Barra Grande,16,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID14_17_Agricola,49.990799,69.095444,56.297457,56,58,55,ID14,Sítio Barra Grande,17,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID14_18_Agricola,58.323683,74.028788,53.180373,54,58,55,ID14,Sítio Barra Grande,18,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID14_19_Agricola,49.953164,59.70578,44.630852,54,58,55,ID14,Sítio Barra Grande,19,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID14_20_Agricola,56.634559,68.653831,53.16692,54,58,56,ID14,Sítio Barra Grande,20,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID15_1_Agricola,75.698233,76.078974,61.308961,59,62,58,ID15,Fazenda Milão,1,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID15_1_Mata,74.235807,83.911152,70.62897,58,69,66,ID15,Fazenda Milão,1,Mata,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Mata,False
+ID15_2_Agricola,66.475397,72.26545,57.00168,56,63,58,ID15,Fazenda Milão,2,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID15_3_Agricola,62.893519,57.88346,40.899157,56,62,57,ID15,Fazenda Milão,3,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID15_4_Agricola,73.140114,60.42618,48.135681,59,62,58,ID15,Fazenda Milão,4,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID15_5_Agricola,75.452133,77.931201,59.583814,56,63,58,ID15,Fazenda Milão,5,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID15_6_Agricola,59.899069,50.659278,38.230358,57,60,57,ID15,Fazenda Milão,6,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID15_7_Agricola,77.25355,72.664202,55.943344,56,63,58,ID15,Fazenda Milão,7,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID15_8_Agricola,57.113195,53.025998,38.097273,56,64,58,ID15,Fazenda Milão,8,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID15_9_Agricola,76.150463,72.597826,55.353248,59,61,58,ID15,Fazenda Milão,9,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID15_10_Agricola,50.910103,41.650911,30.760909,59,61,58,ID15,Fazenda Milão,10,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID15_11_Agricola,75.926544,71.004763,55.283204,58,61,58,ID15,Fazenda Milão,11,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID15_12_Agricola,63.647941,68.091253,48.054518,59,62,60,ID15,Fazenda Milão,12,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID15_13_Agricola,67.01824,62.158499,45.428412,57,64,58,ID15,Fazenda Milão,13,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID15_14_Agricola,72.359453,83.975137,65.765058,57,59,56,ID15,Fazenda Milão,14,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID15_15_Agricola,78.74088,86.238347,65.239115,56,63,58,ID15,Fazenda Milão,15,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID15_16_Agricola,67.385639,72.717902,57.415775,58,62,59,ID15,Fazenda Milão,16,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID15_17_Agricola,63.232289,63.151905,46.801003,57,63,58,ID15,Fazenda Milão,17,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID15_18_Agricola,66.320465,62.38592,51.422038,59,62,58,ID15,Fazenda Milão,18,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID15_19_Agricola,54.019404,47.900977,36.011454,56,63,58,ID15,Fazenda Milão,19,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID15_20_Agricola,64.620001,60.068231,41.548958,57,60,56,ID15,Fazenda Milão,20,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID16_1_Agricola,25.65679,37.75628,21.99981,56,59,56,ID16,Fazenda Cachoeira,1,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID16_1_Mata,62.113415,79.206119,57.554363,58,67,62,ID16,Fazenda Cachoeira,1,Mata,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Mata,False
+ID16_2_Agricola,52.413832,54.698723,39.091514,57,60,56,ID16,Fazenda Cachoeira,2,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID16_3_Agricola,64.179778,92.636618,60.969413,57,60,57,ID16,Fazenda Cachoeira,3,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID16_4_Agricola,62.488207,72.156436,50.711755,56,59,55,ID16,Fazenda Cachoeira,4,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID16_5_Agricola,55.393607,56.670971,40.784029,56,60,56,ID16,Fazenda Cachoeira,5,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID16_6_Agricola,48.056742,58.572841,39.354291,57,59,55,ID16,Fazenda Cachoeira,6,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID16_7_Agricola,44.952945,52.832431,37.53653,57,59,56,ID16,Fazenda Cachoeira,7,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID16_8_Agricola,61.06603,61.660628,41.027739,57,60,57,ID16,Fazenda Cachoeira,8,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID16_9_Agricola,46.622724,77.922418,49.917531,57,60,56,ID16,Fazenda Cachoeira,9,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID16_10_Agricola,52.822536,50.255356,39.344952,56,59,55,ID16,Fazenda Cachoeira,10,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID16_11_Agricola,46.22197,53.334915,38.107558,57,59,55,ID16,Fazenda Cachoeira,11,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID16_12_Agricola,62.347007,53.940354,40.88576,56,59,56,ID16,Fazenda Cachoeira,12,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID16_13_Agricola,41.151873,50.741107,35.217229,56,58,55,ID16,Fazenda Cachoeira,13,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID16_14_Agricola,36.617837,38.009329,24.210486,55,59,55,ID16,Fazenda Cachoeira,14,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID16_15_Agricola,48.491184,44.180678,31.681603,57,59,55,ID16,Fazenda Cachoeira,15,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID16_16_Agricola,53.744285,56.025618,39.497771,56,59,56,ID16,Fazenda Cachoeira,16,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID16_17_Agricola,56.334869,69.813509,48.632662,57,58,55,ID16,Fazenda Cachoeira,17,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID16_18_Agricola,48.348927,50.651717,36.381465,57,60,56,ID16,Fazenda Cachoeira,18,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID16_19_Agricola,36.564637,34.549918,21.291528,56,59,55,ID16,Fazenda Cachoeira,19,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID16_20_Agricola,45.822106,44.400762,30.27588,57,60,56,ID16,Fazenda Cachoeira,20,Agricola,soma_0_10_10_20_20_30,completo,ok,PR,Mata Atlântica,Agricultura,False
+ID17_1_Agricola,54.105792,93.118256,70.929104,56,55,56,ID17,Fazenda Jatobasso,1,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID17_1_Mata,53.848407,72.684882,67.424219,51,59,56,ID17,Fazenda Jatobasso,1,Mata,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Mata,False
+ID17_2_Agricola,62.933378,104.132114,84.440098,54,54,52,ID17,Fazenda Jatobasso,2,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID17_3_Agricola,63.846678,84.131791,76.249359,57,55,54,ID17,Fazenda Jatobasso,3,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID17_4_Agricola,66.236968,94.652893,81.532925,53,52,50,ID17,Fazenda Jatobasso,4,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID17_5_Agricola,68.565275,66.474841,62.721577,56,54,53,ID17,Fazenda Jatobasso,5,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID17_6_Agricola,67.745589,77.93576,78.074514,52,52,50,ID17,Fazenda Jatobasso,6,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID17_7_Agricola,46.141586,60.794246,58.33658,57,55,54,ID17,Fazenda Jatobasso,7,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID17_8_Agricola,66.371665,80.573762,79.573796,52,54,57,ID17,Fazenda Jatobasso,8,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID17_9_Agricola,60.464315,81.898601,74.287229,57,58,56,ID17,Fazenda Jatobasso,9,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID17_10_Agricola,64.317754,77.258998,68.746834,56,55,54,ID17,Fazenda Jatobasso,10,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID17_11_Agricola,70.436014,102.668299,79.395128,52,53,56,ID17,Fazenda Jatobasso,11,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID17_12_Agricola,53.62282,78.776403,65.051607,55,55,53,ID17,Fazenda Jatobasso,12,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID17_13_Agricola,67.091398,93.039873,73.180306,55,54,53,ID17,Fazenda Jatobasso,13,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID17_14_Agricola,65.928495,100.858153,79.193778,54,53,57,ID17,Fazenda Jatobasso,14,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID17_15_Agricola,67.045091,99.508521,87.650796,56,56,55,ID17,Fazenda Jatobasso,15,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID17_16_Agricola,67.972678,74.098887,69.905901,55,55,53,ID17,Fazenda Jatobasso,16,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID17_17_Agricola,54.828527,76.483507,69.828185,53,53,57,ID17,Fazenda Jatobasso,17,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID17_18_Agricola,64.592261,75.965068,69.056363,54,54,53,ID17,Fazenda Jatobasso,18,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID17_19_Agricola,59.074714,75.644199,79.584358,55,55,53,ID17,Fazenda Jatobasso,19,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID17_20_Agricola,63.434028,75.70268,79.207453,52,53,51,ID17,Fazenda Jatobasso,20,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID18_1_Agricola,58.505576,68.696525,54.451955,44,47,46,ID18,Fazenda Victor,1,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID18_1_Mata,37.898314,63.68741,53.984271,38,50,85,ID18,Fazenda Victor,1,Mata,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Mata,False
+ID18_2_Agricola,41.405478,29.869178,28.132468,52,50,48,ID18,Fazenda Victor,2,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID18_3_Agricola,51.982949,49.946827,43.863311,42,50,48,ID18,Fazenda Victor,3,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID18_4_Agricola,47.859506,36.47786,32.025709,46,47,46,ID18,Fazenda Victor,4,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID18_5_Agricola,52.944001,41.996352,45.271646,36,49,48,ID18,Fazenda Victor,5,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID18_6_Agricola,50.415179,44.309482,39.925875,53,51,48,ID18,Fazenda Victor,6,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID18_7_Agricola,50.928059,47.215988,40.941184,39,50,48,ID18,Fazenda Victor,7,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID18_8_Agricola,56.034846,58.352702,48.014549,41,48,46,ID18,Fazenda Victor,8,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID18_9_Agricola,54.073994,51.715001,44.325492,35,50,48,ID18,Fazenda Victor,9,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID18_10_Agricola,53.790982,55.354304,47.066282,47,50,48,ID18,Fazenda Victor,10,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID18_11_Agricola,50.456983,41.430271,42.13872,47,51,48,ID18,Fazenda Victor,11,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID18_12_Agricola,52.684671,43.277329,36.847427,33,49,48,ID18,Fazenda Victor,12,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID18_13_Agricola,56.17688,59.819741,48.637109,0,0,0,ID18,Fazenda Victor,13,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,True
+ID18_14_Agricola,49.366682,42.102141,33.994455,46,49,48,ID18,Fazenda Victor,14,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID18_15_Agricola,55.675897,52.099689,42.894865,47,47,46,ID18,Fazenda Victor,15,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID18_16_Agricola,52.58444,45.481724,38.363275,47,51,48,ID18,Fazenda Victor,16,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID18_17_Agricola,56.067367,52.244948,43.776701,45,47,46,ID18,Fazenda Victor,17,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID18_18_Agricola,52.849108,46.365783,38.37973,48,49,48,ID18,Fazenda Victor,18,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID18_19_Agricola,57.450631,56.866094,45.066961,52,48,47,ID18,Fazenda Victor,19,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID18_20_Agricola,62.954113,72.907856,60.535027,45,48,46,ID18,Fazenda Victor,20,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID19_1_Agricola,34.763886,5.724233,9.875138,32,49,47,ID19,Chácara Buritilandia,1,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID19_1_Mata,33.744519,16.373694,18.609442,44,50,49,ID19,Chácara Buritilandia,1,Mata,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Mata,False
+ID19_2_Agricola,40.365431,12.454714,17.681021,46,47,45,ID19,Chácara Buritilandia,2,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID19_3_Agricola,41.60138,12.621153,15.402635,52,50,48,ID19,Chácara Buritilandia,3,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID19_4_Agricola,42.968244,9.041777,13.358731,53,49,48,ID19,Chácara Buritilandia,4,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID19_5_Agricola,39.321103,11.226993,14.509403,51,50,48,ID19,Chácara Buritilandia,5,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID19_6_Agricola,44.178177,10.839414,11.960235,52,50,48,ID19,Chácara Buritilandia,6,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID19_7_Agricola,38.458224,10.0791,11.033426,54,51,50,ID19,Chácara Buritilandia,7,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID19_8_Agricola,68.487503,32.687628,34.193192,32,49,49,ID19,Chácara Buritilandia,8,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID19_9_Agricola,38.312576,13.005452,14.696021,54,47,47,ID19,Chácara Buritilandia,9,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID19_10_Agricola,41.988625,10.398024,13.856879,34,49,48,ID19,Chácara Buritilandia,10,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID19_11_Agricola,38.840799,11.209537,12.74373,55,50,50,ID19,Chácara Buritilandia,11,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID19_12_Agricola,41.956716,13.918974,18.355948,46,47,45,ID19,Chácara Buritilandia,12,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID19_13_Agricola,37.235061,10.178218,13.808015,53,49,48,ID19,Chácara Buritilandia,13,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID19_14_Agricola,41.48475,13.039195,17.696531,43,47,45,ID19,Chácara Buritilandia,14,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID19_15_Agricola,33.812562,9.019318,12.321574,47,49,48,ID19,Chácara Buritilandia,15,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID19_16_Agricola,39.251337,12.224402,15.267105,43,47,45,ID19,Chácara Buritilandia,16,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID19_17_Agricola,27.25419,7.339867,10.425764,53,49,48,ID19,Chácara Buritilandia,17,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID19_18_Agricola,36.564581,10.601041,12.526815,54,49,47,ID19,Chácara Buritilandia,18,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID19_19_Agricola,26.315985,10.411255,11.694845,52,52,51,ID19,Chácara Buritilandia,19,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID19_20_Agricola,30.787315,9.634986,13.129975,54,47,47,ID19,Chácara Buritilandia,20,Agricola,soma_0_10_10_20_20_30,completo,ok,MS,Cerrado,Agricultura,False
+ID20_1_Agricola,70.397768,90.032803,75.212759,57,59,57,ID20,Fazenda São Francisco,1,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID20_1_Mata,48.971599,63.050285,60.785797,57,59,60,ID20,Fazenda São Francisco,1,Mata,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Mata,False
+ID20_2_Agricola,71.962202,86.102316,69.862707,57,58,57,ID20,Fazenda São Francisco,2,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID20_3_Agricola,69.195229,81.575841,67.670097,57,59,57,ID20,Fazenda São Francisco,3,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID20_4_Agricola,79.927131,92.286285,79.739123,57,59,57,ID20,Fazenda São Francisco,4,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID20_5_Agricola,76.292387,89.13518,77.464461,57,60,57,ID20,Fazenda São Francisco,5,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID20_6_Agricola,72.606832,69.961714,66.107219,57,59,59,ID20,Fazenda São Francisco,6,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID20_7_Agricola,59.347776,62.090066,56.015,57,58,60,ID20,Fazenda São Francisco,7,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID20_8_Agricola,68.795476,69.713501,57.407214,57,58,57,ID20,Fazenda São Francisco,8,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID20_9_Agricola,77.946322,79.320302,72.680879,57,59,57,ID20,Fazenda São Francisco,9,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID20_10_Agricola,75.807302,93.069336,76.773802,57,59,57,ID20,Fazenda São Francisco,10,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID20_11_Agricola,78.303326,91.110985,79.813503,57,59,57,ID20,Fazenda São Francisco,11,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID20_12_Agricola,78.504508,88.252065,77.08978,57,59,57,ID20,Fazenda São Francisco,12,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID20_13_Agricola,70.142273,83.628139,69.699215,57,59,57,ID20,Fazenda São Francisco,13,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID20_14_Agricola,87.570523,98.3514,83.058056,57,58,57,ID20,Fazenda São Francisco,14,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID20_15_Agricola,63.3189,84.113724,71.840625,57,59,57,ID20,Fazenda São Francisco,15,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID20_16_Agricola,77.26289,73.530305,64.800337,56,58,56,ID20,Fazenda São Francisco,16,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID20_17_Agricola,66.758076,81.209609,71.566229,57,59,57,ID20,Fazenda São Francisco,17,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID20_18_Agricola,84.513644,86.012037,76.583404,57,59,55,ID20,Fazenda São Francisco,18,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID20_19_Agricola,70.640366,80.038979,73.353082,58,59,56,ID20,Fazenda São Francisco,19,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID20_20_Agricola,80.523953,81.819717,73.010087,57,59,60,ID20,Fazenda São Francisco,20,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID21_1_Agricola,60.401442,59.695662,52.336561,57,59,56,ID21,Fazenda Gaulanda,1,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID21_1_Mata,62.772331,51.392742,37.829048,51,57,55,ID21,Fazenda Gaulanda,1,Mata,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Mata,False
+ID21_2_Agricola,72.87528,50.674843,46.1646,58,59,54,ID21,Fazenda Gaulanda,2,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID21_3_Agricola,102.526487,75.72714,78.526745,58,59,54,ID21,Fazenda Gaulanda,3,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID21_4_Agricola,56.311076,42.754387,38.570962,58,59,56,ID21,Fazenda Gaulanda,4,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID21_5_Agricola,64.54134,51.718114,41.305748,59,59,56,ID21,Fazenda Gaulanda,5,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID21_6_Agricola,68.62509,49.04509,46.284565,58,59,56,ID21,Fazenda Gaulanda,6,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID21_7_Agricola,55.379709,59.15949,50.386939,58,59,56,ID21,Fazenda Gaulanda,7,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID21_8_Agricola,50.503791,52.573156,45.261974,58,59,56,ID21,Fazenda Gaulanda,8,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID21_9_Agricola,91.523802,73.773848,66.463222,58,58,56,ID21,Fazenda Gaulanda,9,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID21_10_Agricola,71.914172,57.307985,47.729869,59,59,56,ID21,Fazenda Gaulanda,10,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID21_11_Agricola,61.57991,52.846106,47.193085,57,58,56,ID21,Fazenda Gaulanda,11,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID21_12_Agricola,99.168251,72.745142,63.838117,59,58,56,ID21,Fazenda Gaulanda,12,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID21_13_Agricola,69.558514,52.117812,44.247665,57,59,56,ID21,Fazenda Gaulanda,13,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID21_14_Agricola,67.511163,51.94498,43.172874,57,59,56,ID21,Fazenda Gaulanda,14,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID21_15_Agricola,72.551019,54.04581,43.235692,57,59,56,ID21,Fazenda Gaulanda,15,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID21_16_Agricola,73.752668,55.067623,48.082647,58,59,54,ID21,Fazenda Gaulanda,16,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID21_17_Agricola,57.177791,66.859084,53.69342,58,59,56,ID21,Fazenda Gaulanda,17,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID21_18_Agricola,71.648559,54.22042,47.997316,58,59,54,ID21,Fazenda Gaulanda,18,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID21_19_Agricola,61.006992,51.818122,42.273027,59,59,56,ID21,Fazenda Gaulanda,19,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID21_20_Agricola,59.014843,63.304946,55.802199,58,59,56,ID21,Fazenda Gaulanda,20,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID22_1_Agricola,55.787578,72.216919,56.775982,54,52,51,ID22,Fazenda Gaulanda,1,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID22_1_Mata,46.539893,97.775703,76.65923,56,63,59,ID22,Fazenda Gaulanda,1,Mata,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Mata,False
+ID22_2_Agricola,75.775949,102.3551,82.985844,52,52,51,ID22,Fazenda Gaulanda,2,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID22_3_Agricola,63.333186,91.145285,76.413185,52,54,53,ID22,Fazenda Gaulanda,3,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID22_4_Agricola,57.306039,77.658473,62.718186,55,53,52,ID22,Fazenda Gaulanda,4,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID22_5_Agricola,59.273062,82.35072,67.201857,54,53,52,ID22,Fazenda Gaulanda,5,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID22_6_Agricola,64.759978,90.727743,73.991264,54,52,52,ID22,Fazenda Gaulanda,6,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID22_7_Agricola,54.592711,73.951572,64.112513,55,53,53,ID22,Fazenda Gaulanda,7,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID22_8_Agricola,61.783206,81.684687,68.073519,55,54,53,ID22,Fazenda Gaulanda,8,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID22_9_Agricola,51.197952,77.179059,63.404065,55,54,53,ID22,Fazenda Gaulanda,9,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID22_10_Agricola,53.14335,77.310253,62.707068,56,52,52,ID22,Fazenda Gaulanda,10,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID22_11_Agricola,54.276845,80.688446,69.311803,54,52,51,ID22,Fazenda Gaulanda,11,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID22_12_Agricola,51.038518,75.48393,58.482506,54,53,52,ID22,Fazenda Gaulanda,12,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID22_13_Agricola,56.375673,89.540214,74.32542,55,53,52,ID22,Fazenda Gaulanda,13,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID22_14_Agricola,61.281444,90.280071,74.380232,54,54,53,ID22,Fazenda Gaulanda,14,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID22_15_Agricola,49.258391,77.710506,64.306191,54,52,52,ID22,Fazenda Gaulanda,15,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID22_16_Agricola,60.330731,99.92523,83.829044,52,52,51,ID22,Fazenda Gaulanda,16,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID22_17_Agricola,42.762781,82.509821,70.259847,54,52,51,ID22,Fazenda Gaulanda,17,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID22_18_Agricola,50.151901,83.410835,63.189873,54,53,52,ID22,Fazenda Gaulanda,18,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID22_19_Agricola,44.215534,79.985334,63.773854,55,53,53,ID22,Fazenda Gaulanda,19,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID22_20_Agricola,50.878972,85.90836,71.312235,53,51,50,ID22,Fazenda Gaulanda,20,Agricola,soma_0_10_10_20_20_30,completo,ok,GO,Cerrado,Agricultura,False
+ID23_1_Agricola,52.581161,62.130258,57.14099,54,41,39,ID23,Fazenda Alvorada,1,Agricola,soma_0_10_10_20_20_30,completo,ok,MG,Cerrado,Agricultura,False
+ID23_1_Mata,41.137364,38.55523,37.972361,41,39,40,ID23,Fazenda Alvorada,1,Mata,soma_0_10_10_20_20_30,completo,ok,MG,Cerrado,Mata,False
+ID23_2_Agricola,60.5457,61.049519,55.566661,52,46,44,ID23,Fazenda Alvorada,2,Agricola,soma_0_10_10_20_20_30,completo,ok,MG,Cerrado,Agricultura,False
+ID23_3_Agricola,62.409713,78.642763,62.97218,53,41,40,ID23,Fazenda Alvorada,3,Agricola,soma_0_10_10_20_20_30,completo,ok,MG,Cerrado,Agricultura,False
+ID23_4_Agricola,58.007094,46.636566,51.62639,53,48,46,ID23,Fazenda Alvorada,4,Agricola,soma_0_10_10_20_20_30,completo,ok,MG,Cerrado,Agricultura,False
+ID23_5_Agricola,75.222543,58.000868,66.373666,52,38,36,ID23,Fazenda Alvorada,5,Agricola,soma_0_10_10_20_20_30,completo,ok,MG,Cerrado,Agricultura,False
+ID23_6_Agricola,62.544076,44.066662,56.407637,52,41,41,ID23,Fazenda Alvorada,6,Agricola,soma_0_10_10_20_20_30,completo,ok,MG,Cerrado,Agricultura,False
+ID23_7_Agricola,54.470856,60.931333,69.126574,52,40,38,ID23,Fazenda Alvorada,7,Agricola,soma_0_10_10_20_20_30,completo,ok,MG,Cerrado,Agricultura,False
+ID23_8_Agricola,68.026156,46.515989,61.119897,52,46,44,ID23,Fazenda Alvorada,8,Agricola,soma_0_10_10_20_20_30,completo,ok,MG,Cerrado,Agricultura,False
+ID23_9_Agricola,67.929039,66.716494,74.851975,55,40,38,ID23,Fazenda Alvorada,9,Agricola,soma_0_10_10_20_20_30,completo,ok,MG,Cerrado,Agricultura,False
+ID23_10_Agricola,69.40425,64.794055,77.848315,54,46,43,ID23,Fazenda Alvorada,10,Agricola,soma_0_10_10_20_20_30,completo,ok,MG,Cerrado,Agricultura,False
+ID23_11_Agricola,73.280425,85.605891,85.988911,53,41,40,ID23,Fazenda Alvorada,11,Agricola,soma_0_10_10_20_20_30,completo,ok,MG,Cerrado,Agricultura,False
+ID23_12_Agricola,58.159802,60.780071,43.023891,52,48,46,ID23,Fazenda Alvorada,12,Agricola,soma_0_10_10_20_20_30,completo,ok,MG,Cerrado,Agricultura,False
+ID23_13_Agricola,62.651032,66.396736,55.920607,45,38,37,ID23,Fazenda Alvorada,13,Agricola,soma_0_10_10_20_20_30,completo,ok,MG,Cerrado,Agricultura,False
+ID23_14_Agricola,67.136426,72.760874,60.90754,53,48,46,ID23,Fazenda Alvorada,14,Agricola,soma_0_10_10_20_20_30,completo,ok,MG,Cerrado,Agricultura,False
+ID23_15_Agricola,65.250233,67.617953,57.582992,53,42,41,ID23,Fazenda Alvorada,15,Agricola,soma_0_10_10_20_20_30,completo,ok,MG,Cerrado,Agricultura,False
+ID23_16_Agricola,65.065171,73.323452,59.51049,53,46,44,ID23,Fazenda Alvorada,16,Agricola,soma_0_10_10_20_20_30,completo,ok,MG,Cerrado,Agricultura,False
+ID23_17_Agricola,62.705233,63.841119,50.41618,48,47,46,ID23,Fazenda Alvorada,17,Agricola,soma_0_10_10_20_20_30,completo,ok,MG,Cerrado,Agricultura,False
+ID23_18_Agricola,57.462749,42.612797,42.677005,47,41,41,ID23,Fazenda Alvorada,18,Agricola,soma_0_10_10_20_20_30,completo,ok,MG,Cerrado,Agricultura,False
+ID23_19_Agricola,60.030374,41.579532,39.630799,54,50,48,ID23,Fazenda Alvorada,19,Agricola,soma_0_10_10_20_20_30,completo,ok,MG,Cerrado,Agricultura,False
+ID23_20_Agricola,66.78337,31.029523,34.352459,51,42,41,ID23,Fazenda Alvorada,20,Agricola,soma_0_10_10_20_20_30,completo,ok,MG,Cerrado,Agricultura,False
+ID24_1_Agricola,30.850855,26.261618,29.22705,30,34,32,ID24,Fazenda Panamby,1,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID24_1_Mata,34.542246,34.295479,36.911245,34,46,41,ID24,Fazenda Panamby,1,Mata,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Mata,False
+ID24_2_Agricola,29.840604,25.970322,24.944117,31,39,37,ID24,Fazenda Panamby,2,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID24_3_Agricola,41.539396,36.664089,37.943676,30,36,33,ID24,Fazenda Panamby,3,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID24_4_Agricola,40.116774,41.668255,35.467776,30,37,33,ID24,Fazenda Panamby,4,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID24_5_Agricola,43.0389,40.988158,43.768251,30,34,32,ID24,Fazenda Panamby,5,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID24_6_Agricola,22.694082,26.980962,28.921189,30,33,32,ID24,Fazenda Panamby,6,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID24_7_Agricola,32.709698,30.486624,31.208414,30,37,33,ID24,Fazenda Panamby,7,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID24_8_Agricola,35.700201,39.101854,40.098818,30,39,37,ID24,Fazenda Panamby,8,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID24_9_Agricola,42.75939,41.893731,45.286434,30,36,33,ID24,Fazenda Panamby,9,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID24_10_Agricola,38.119399,38.435988,39.438289,30,37,33,ID24,Fazenda Panamby,10,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID24_11_Agricola,38.617547,36.927255,35.224622,30,33,32,ID24,Fazenda Panamby,11,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID24_12_Agricola,45.649219,41.458456,42.946286,42,37,33,ID24,Fazenda Panamby,12,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID24_13_Agricola,35.304228,37.231114,38.078984,31,37,33,ID24,Fazenda Panamby,13,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID24_14_Agricola,26.857773,26.176341,26.633186,29,33,33,ID24,Fazenda Panamby,14,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID24_15_Agricola,39.723803,44.326493,50.460152,30,33,33,ID24,Fazenda Panamby,15,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID24_16_Agricola,30.410576,31.278903,31.162608,30,34,32,ID24,Fazenda Panamby,16,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID24_17_Agricola,39.673215,38.741848,38.220852,31,37,33,ID24,Fazenda Panamby,17,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID24_18_Agricola,29.788905,37.033656,34.447909,30,33,32,ID24,Fazenda Panamby,18,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID24_19_Agricola,33.867097,36.410373,38.976886,30,36,33,ID24,Fazenda Panamby,19,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID24_20_Agricola,28.852312,29.042266,32.458428,30,33,32,ID24,Fazenda Panamby,20,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID25_1_Agricola,43.547722,47.924547,44.992303,30,38,36,ID25,Ribeiro do Céu,1,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID25_1_Mata,35.908666,40.201939,38.0344,31,43,38,ID25,Ribeiro do Céu,1,Mata,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Mata,False
+ID25_2_Agricola,39.587272,44.430781,44.146157,30,37,33,ID25,Ribeiro do Céu,2,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID25_3_Agricola,43.313074,46.533556,46.775654,30,44,41,ID25,Ribeiro do Céu,3,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID25_4_Agricola,47.160564,46.996238,45.360981,30,39,36,ID25,Ribeiro do Céu,4,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID25_5_Agricola,48.612094,53.533096,46.886112,30,38,36,ID25,Ribeiro do Céu,5,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID25_6_Agricola,43.003267,44.387698,44.454852,30,45,41,ID25,Ribeiro do Céu,6,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID25_7_Agricola,56.295344,61.168316,50.767791,30,37,33,ID25,Ribeiro do Céu,7,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID25_8_Agricola,52.588221,51.661745,46.401083,30,38,35,ID25,Ribeiro do Céu,8,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID25_9_Agricola,41.775712,41.549013,40.984156,35,46,43,ID25,Ribeiro do Céu,9,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID25_10_Agricola,53.98655,46.475575,45.928729,30,38,35,ID25,Ribeiro do Céu,10,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID25_11_Agricola,40.434641,45.316063,41.225419,30,37,33,ID25,Ribeiro do Céu,11,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID25_12_Agricola,42.783628,51.896616,48.539436,30,38,35,ID25,Ribeiro do Céu,12,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID25_13_Agricola,47.493719,52.769558,48.71338,30,37,33,ID25,Ribeiro do Céu,13,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID25_14_Agricola,48.521703,47.76339,44.194131,30,39,36,ID25,Ribeiro do Céu,14,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID25_15_Agricola,56.093828,66.33075,61.971769,30,38,35,ID25,Ribeiro do Céu,15,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID25_16_Agricola,37.781963,52.423005,47.632418,30,44,41,ID25,Ribeiro do Céu,16,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID25_17_Agricola,52.275967,50.212884,45.869747,30,45,41,ID25,Ribeiro do Céu,17,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID25_18_Agricola,40.541098,42.894309,41.326706,30,37,33,ID25,Ribeiro do Céu,18,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID25_19_Agricola,38.334368,47.917154,46.897286,30,38,35,ID25,Ribeiro do Céu,19,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID25_20_Agricola,37.462427,42.29971,38.3854,30,45,41,ID25,Ribeiro do Céu,20,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID26_1_Agricola,41.986568,49.607501,38.585193,33,35,36,ID26,Fazenda Sta Terezinha,1,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID26_1_Mata,25.689144,23.393247,23.35539,44,37,37,ID26,Fazenda Sta Terezinha,1,Mata,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Mata,False
+ID26_2_Agricola,32.318672,50.9051,38.391849,33,35,41,ID26,Fazenda Sta Terezinha,2,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID26_3_Agricola,39.661597,56.537386,41.914022,33,41,39,ID26,Fazenda Sta Terezinha,3,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID26_4_Agricola,42.750551,48.474618,43.214178,34,36,35,ID26,Fazenda Sta Terezinha,4,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID26_5_Agricola,35.182151,43.814613,36.653082,34,34,36,ID26,Fazenda Sta Terezinha,5,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID26_6_Agricola,41.183337,51.601485,45.210052,47,40,41,ID26,Fazenda Sta Terezinha,6,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID26_7_Agricola,55.706916,59.352223,49.886733,34,34,36,ID26,Fazenda Sta Terezinha,7,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID26_8_Agricola,43.218069,52.185466,43.645117,54,44,44,ID26,Fazenda Sta Terezinha,8,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID26_9_Agricola,38.363998,46.953989,40.626485,34,38,36,ID26,Fazenda Sta Terezinha,9,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID26_10_Agricola,37.618526,49.521169,44.406377,34,34,36,ID26,Fazenda Sta Terezinha,10,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID26_11_Agricola,43.660071,71.809105,60.391936,45,45,45,ID26,Fazenda Sta Terezinha,11,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID26_12_Agricola,49.892793,37.726205,31.634573,35,40,41,ID26,Fazenda Sta Terezinha,12,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID26_13_Agricola,49.698837,52.694121,40.355091,33,39,36,ID26,Fazenda Sta Terezinha,13,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID26_14_Agricola,53.985883,59.197514,52.567986,34,34,36,ID26,Fazenda Sta Terezinha,14,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID26_15_Agricola,59.881725,62.754098,46.967331,34,38,38,ID26,Fazenda Sta Terezinha,15,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID26_16_Agricola,59.678485,73.114542,61.148026,34,33,35,ID26,Fazenda Sta Terezinha,16,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID26_17_Agricola,45.857851,57.270239,48.770694,33,39,42,ID26,Fazenda Sta Terezinha,17,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID26_18_Agricola,40.451319,47.927049,40.917558,34,35,40,ID26,Fazenda Sta Terezinha,18,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID26_19_Agricola,37.523688,46.946484,37.919105,33,34,36,ID26,Fazenda Sta Terezinha,19,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID26_20_Agricola,45.104763,52.507836,44.70879,34,40,41,ID26,Fazenda Sta Terezinha,20,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID27_1_Agricola,64.670588,65.391767,59.11574,34,39,37,ID27,Fazenda Reata,1,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID27_1_Mata,68.647605,,37.253628,33,36,35,ID27,Fazenda Reata,1,Mata,soma_0_10_10_20_20_30,metodo_incompleto,ok,MT,Cerrado,Mata,False
+ID27_2_Agricola,64.126077,66.244195,62.768273,34,41,40,ID27,Fazenda Reata,2,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID27_3_Agricola,67.1123,64.582032,54.461017,34,38,36,ID27,Fazenda Reata,3,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID27_4_Agricola,69.547007,64.84581,58.637159,35,39,37,ID27,Fazenda Reata,4,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID27_5_Agricola,79.432707,70.17118,62.466082,35,39,37,ID27,Fazenda Reata,5,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID27_6_Agricola,62.289526,58.506577,53.4158,45,39,37,ID27,Fazenda Reata,6,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID27_7_Agricola,62.058602,64.677259,62.145324,52,39,37,ID27,Fazenda Reata,7,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID27_8_Agricola,53.82467,64.317531,54.743306,35,39,37,ID27,Fazenda Reata,8,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID27_9_Agricola,78.614245,71.71877,62.195244,45,41,40,ID27,Fazenda Reata,9,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID27_10_Agricola,74.285005,72.096843,62.957004,34,39,37,ID27,Fazenda Reata,10,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID27_11_Agricola,67.209973,69.502145,55.409895,37,38,37,ID27,Fazenda Reata,11,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID27_12_Agricola,45.477888,56.973162,51.34549,35,39,37,ID27,Fazenda Reata,12,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID27_13_Agricola,63.240739,63.496845,59.879056,48,40,41,ID27,Fazenda Reata,13,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID27_14_Agricola,66.308402,65.036542,56.459893,46,39,38,ID27,Fazenda Reata,14,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID27_15_Agricola,54.976343,57.809247,50.734436,45,41,41,ID27,Fazenda Reata,15,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID27_16_Agricola,84.117727,81.377215,70.098134,49,48,46,ID27,Fazenda Reata,16,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID27_17_Agricola,60.872685,69.372174,59.976006,46,40,41,ID27,Fazenda Reata,17,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID27_18_Agricola,59.482472,68.656722,53.378999,46,41,41,ID27,Fazenda Reata,18,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID27_19_Agricola,73.175525,75.360352,64.19273,37,41,41,ID27,Fazenda Reata,19,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID27_20_Agricola,64.481024,73.084635,62.767439,49,47,46,ID27,Fazenda Reata,20,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID28_1_Agricola,63.559552,70.342177,59.765484,49,51,48,ID28,Fazenda Fidalga,1,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID28_1_Mata,55.476326,108.529285,83.462034,30,49,43,ID28,Fazenda Fidalga,1,Mata,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Mata,False
+ID28_2_Agricola,53.118779,67.441397,56.80828,50,54,49,ID28,Fazenda Fidalga,2,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID28_3_Agricola,48.547275,65.997817,57.265458,49,52,48,ID28,Fazenda Fidalga,3,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID28_4_Agricola,51.970886,65.186192,53.541268,52,54,51,ID28,Fazenda Fidalga,4,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID28_5_Agricola,55.190145,66.464056,58.879646,43,51,47,ID28,Fazenda Fidalga,5,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID28_6_Agricola,59.608274,78.832772,57.499662,50,51,47,ID28,Fazenda Fidalga,6,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID28_7_Agricola,51.609101,67.920756,53.077197,50,53,48,ID28,Fazenda Fidalga,7,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID28_8_Agricola,60.737377,80.480703,59.413706,50,53,49,ID28,Fazenda Fidalga,8,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID28_9_Agricola,52.408718,71.375775,56.985058,37,48,44,ID28,Fazenda Fidalga,9,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID28_10_Agricola,40.22612,57.639306,47.218767,42,51,48,ID28,Fazenda Fidalga,10,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID28_11_Agricola,48.819669,73.337072,57.306206,51,53,50,ID28,Fazenda Fidalga,11,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID28_12_Agricola,47.274414,66.792876,47.199644,44,54,50,ID28,Fazenda Fidalga,12,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID28_13_Agricola,59.872886,73.062954,54.029132,49,54,49,ID28,Fazenda Fidalga,13,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID28_14_Agricola,51.103392,68.685684,49.860773,53,53,49,ID28,Fazenda Fidalga,14,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID28_15_Agricola,42.041936,58.189598,48.766914,53,52,48,ID28,Fazenda Fidalga,15,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID28_16_Agricola,55.169298,72.351282,53.812051,51,51,47,ID28,Fazenda Fidalga,16,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID28_17_Agricola,45.205771,62.027916,50.804481,51,54,49,ID28,Fazenda Fidalga,17,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID28_18_Agricola,47.208094,63.618812,53.250529,50,51,48,ID28,Fazenda Fidalga,18,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID28_19_Agricola,50.708364,69.770649,53.820056,44,52,47,ID28,Fazenda Fidalga,19,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID28_20_Agricola,53.78192,74.407638,64.012727,44,52,48,ID28,Fazenda Fidalga,20,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID29_1_Agricola,39.371524,23.210298,26.198744,51,55,51,ID29,Fazenda Progresso,1,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID29_1_Mata,46.425043,18.629288,22.184482,31,47,44,ID29,Fazenda Progresso,1,Mata,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Mata,False
+ID29_2_Agricola,40.798427,38.669858,43.367831,51,55,52,ID29,Fazenda Progresso,2,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID29_3_Agricola,42.882857,21.529512,20.33559,54,55,51,ID29,Fazenda Progresso,3,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID29_4_Agricola,50.038496,34.968127,37.732042,51,55,51,ID29,Fazenda Progresso,4,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID29_5_Agricola,44.381528,30.68714,29.724197,47,55,51,ID29,Fazenda Progresso,5,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID29_6_Agricola,45.996383,27.057677,30.170313,55,55,50,ID29,Fazenda Progresso,6,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID29_7_Agricola,28.216744,31.674876,30.331582,51,55,51,ID29,Fazenda Progresso,7,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID29_8_Agricola,45.972312,25.970322,27.061679,53,55,51,ID29,Fazenda Progresso,8,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID29_9_Agricola,31.59149,23.881278,23.807954,46,55,51,ID29,Fazenda Progresso,9,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID29_10_Agricola,30.543938,19.205708,17.978209,47,54,50,ID29,Fazenda Progresso,10,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID29_11_Agricola,51.171991,20.656348,25.481958,52,55,51,ID29,Fazenda Progresso,11,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID29_12_Agricola,45.546598,26.56959,26.248331,55,55,51,ID29,Fazenda Progresso,12,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID29_13_Agricola,38.661908,26.81708,22.560387,47,55,51,ID29,Fazenda Progresso,13,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID29_14_Agricola,33.062921,21.738756,18.990405,54,55,52,ID29,Fazenda Progresso,14,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID29_15_Agricola,54.736969,29.649928,29.349905,54,55,51,ID29,Fazenda Progresso,15,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID29_16_Agricola,45.61731,45.644382,41.755199,54,55,50,ID29,Fazenda Progresso,16,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID29_17_Agricola,29.59506,18.226867,17.543879,53,55,51,ID29,Fazenda Progresso,17,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID29_18_Agricola,36.401701,20.055357,19.48255,54,55,51,ID29,Fazenda Progresso,18,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID29_19_Agricola,39.436121,25.81817,29.114756,53,55,52,ID29,Fazenda Progresso,19,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID29_20_Agricola,44.477978,34.756993,37.18653,52,55,50,ID29,Fazenda Progresso,20,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID30_1_Agricola,48.299229,43.387343,45.49968,29,33,31,ID30,Fazenda Mirandópolis,1,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID30_1_Mata,60.922105,35.720158,41.700331,33,33,32,ID30,Fazenda Mirandópolis,1,Mata,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Mata,False
+ID30_2_Agricola,51.256656,46.948874,50.643101,29,36,32,ID30,Fazenda Mirandópolis,2,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID30_3_Agricola,44.831924,33.285784,41.243876,29,33,31,ID30,Fazenda Mirandópolis,3,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID30_4_Agricola,45.86958,47.369307,53.360209,30,36,33,ID30,Fazenda Mirandópolis,4,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID30_5_Agricola,46.536558,40.081029,39.246723,29,33,31,ID30,Fazenda Mirandópolis,5,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID30_6_Agricola,56.95137,57.642363,56.951482,29,32,31,ID30,Fazenda Mirandópolis,6,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID30_7_Agricola,62.279853,28.123685,25.706322,29,32,30,ID30,Fazenda Mirandópolis,7,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID30_8_Agricola,79.630054,51.65791,49.790617,29,32,30,ID30,Fazenda Mirandópolis,8,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID30_9_Agricola,47.466702,58.804432,47.102638,30,34,32,ID30,Fazenda Mirandópolis,9,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID30_10_Agricola,54.003894,49.38625,40.040114,29,32,32,ID30,Fazenda Mirandópolis,10,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID30_11_Agricola,58.790312,36.874055,27.333852,29,32,30,ID30,Fazenda Mirandópolis,11,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID30_12_Agricola,54.947825,41.652745,35.655117,29,33,31,ID30,Fazenda Mirandópolis,12,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID30_13_Agricola,42.285146,45.989156,33.861538,29,34,32,ID30,Fazenda Mirandópolis,13,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID30_14_Agricola,52.891579,41.164381,28.819514,29,32,30,ID30,Fazenda Mirandópolis,14,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID30_15_Agricola,48.538936,48.721663,41.815571,29,32,31,ID30,Fazenda Mirandópolis,15,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID30_16_Agricola,45.753007,49.802458,40.572062,29,34,32,ID30,Fazenda Mirandópolis,16,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID30_17_Agricola,51.717281,44.109856,40.649388,29,32,31,ID30,Fazenda Mirandópolis,17,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID30_18_Agricola,52.793573,27.77691,27.603911,29,32,30,ID30,Fazenda Mirandópolis,18,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID30_19_Agricola,54.970061,45.084695,43.102218,29,32,31,ID30,Fazenda Mirandópolis,19,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID30_20_Agricola,56.50242,43.134628,38.967991,29,32,31,ID30,Fazenda Mirandópolis,20,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID31_1_Agricola,40.229289,61.066141,49.462298,52,55,52,ID31,Fazenda São José,1,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID31_1_Mata,35.977877,57.972961,48.532821,45,56,53,ID31,Fazenda São José,1,Mata,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Mata,False
+ID31_2_Agricola,39.469586,58.093426,47.543139,53,56,53,ID31,Fazenda São José,2,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID31_3_Agricola,33.690096,48.363325,41.475967,49,55,52,ID31,Fazenda São José,3,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID31_4_Agricola,52.300149,70.315382,62.030584,48,55,52,ID31,Fazenda São José,4,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID31_5_Agricola,37.723037,61.964209,47.791408,53,56,53,ID31,Fazenda São José,5,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID31_6_Agricola,40.041782,56.760805,43.115115,51,56,53,ID31,Fazenda São José,6,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID31_7_Agricola,43.369276,61.849581,48.99528,49,55,52,ID31,Fazenda São José,7,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID31_8_Agricola,46.724733,69.975334,55.209046,45,53,50,ID31,Fazenda São José,8,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID31_9_Agricola,36.644966,52.579604,41.768041,55,55,51,ID31,Fazenda São José,9,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID31_10_Agricola,34.77973,50.787581,39.393983,48,56,53,ID31,Fazenda São José,10,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID31_11_Agricola,45.528364,66.913563,50.751225,47,57,53,ID31,Fazenda São José,11,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID31_12_Agricola,43.692536,61.396461,49.919421,55,56,53,ID31,Fazenda São José,12,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID31_13_Agricola,35.665012,60.175911,47.834435,38,52,50,ID31,Fazenda São José,13,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID31_14_Agricola,44.749649,59.348387,48.898719,56,53,51,ID31,Fazenda São José,14,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID31_15_Agricola,47.209595,71.572344,57.797461,48,56,53,ID31,Fazenda São José,15,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID31_16_Agricola,51.189335,60.480492,49.157327,44,55,52,ID31,Fazenda São José,16,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID31_17_Agricola,45.72977,59.732741,46.442387,40,52,50,ID31,Fazenda São José,17,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID31_18_Agricola,39.303537,59.413929,47.016084,47,56,53,ID31,Fazenda São José,18,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID31_19_Agricola,44.220648,65.653488,51.976667,52,56,53,ID31,Fazenda São José,19,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID31_20_Agricola,37.112706,56.117287,47.224326,47,55,52,ID31,Fazenda São José,20,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID32_1_Agricola,33.230138,19.745939,20.579911,0,0,0,ID32,Fazenda Rotta,1,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,True
+ID32_1_Mata,42.58698,47.169599,25.295937,32,36,35,ID32,Fazenda Rotta,1,Mata,soma_0_10_10_20_20_30,completo,distante_do_cluster,MT,Cerrado,Mata,False
+ID32_2_Agricola,42.576552,28.185613,25.686976,0,0,0,ID32,Fazenda Rotta,2,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,True
+ID32_3_Agricola,45.319121,28.036852,29.147999,0,0,0,ID32,Fazenda Rotta,3,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,True
+ID32_4_Agricola,53.920897,32.783522,35.823223,0,0,0,ID32,Fazenda Rotta,4,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,True
+ID32_5_Agricola,48.307456,31.35812,32.443752,0,0,0,ID32,Fazenda Rotta,5,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,True
+ID32_6_Agricola,44.707067,22.823998,36.014178,0,0,0,ID32,Fazenda Rotta,6,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,True
+ID32_7_Agricola,46.514044,30.979436,38.63995,0,0,0,ID32,Fazenda Rotta,7,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,True
+ID32_8_Agricola,51.583085,35.769745,36.629067,0,0,0,ID32,Fazenda Rotta,8,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,True
+ID32_9_Agricola,46.941258,32.758784,28.277004,0,0,0,ID32,Fazenda Rotta,9,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,True
+ID32_10_Agricola,56.980166,67.780167,45.704309,0,0,0,ID32,Fazenda Rotta,10,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,True
+ID32_11_Agricola,33.984727,24.769451,20.907007,0,0,0,ID32,Fazenda Rotta,11,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,True
+ID32_12_Agricola,47.97469,25.181434,26.261673,0,0,0,ID32,Fazenda Rotta,12,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,True
+ID32_13_Agricola,50.443641,28.087495,32.08647,0,0,0,ID32,Fazenda Rotta,13,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,True
+ID32_14_Agricola,43.111446,26.420329,26.513332,0,0,0,ID32,Fazenda Rotta,14,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,True
+ID32_15_Agricola,50.521024,34.209202,33.428319,0,0,0,ID32,Fazenda Rotta,15,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,True
+ID32_16_Agricola,48.24147,44.855327,39.450129,0,0,0,ID32,Fazenda Rotta,16,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,True
+ID32_17_Agricola,54.589209,36.526446,40.979708,0,0,0,ID32,Fazenda Rotta,17,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,True
+ID32_18_Agricola,47.171182,30.896106,27.928617,0,0,0,ID32,Fazenda Rotta,18,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,True
+ID32_19_Agricola,45.606803,28.886056,18.812293,0,0,0,ID32,Fazenda Rotta,19,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,True
+ID32_20_Agricola,38.394239,23.01006,24.685009,0,0,0,ID32,Fazenda Rotta,20,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,True
+ID33_1_Agricola,56.109807,55.337541,48.237497,50,51,49,ID33,Chácara Buriti,1,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Amazônia,Agricultura,False
+ID33_1_Mata,43.035375,50.293519,48.7342,39,43,42,ID33,Chácara Buriti,1,Mata,soma_0_10_10_20_20_30,completo,ok,MT,Amazônia,Mata,False
+ID33_2_Agricola,52.522873,47.808337,40.091013,38,47,46,ID33,Chácara Buriti,2,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Amazônia,Agricultura,False
+ID33_3_Agricola,65.184433,64.491995,55.512596,43,47,46,ID33,Chácara Buriti,3,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Amazônia,Agricultura,False
+ID33_4_Agricola,67.342353,59.146227,45.403761,48,51,50,ID33,Chácara Buriti,4,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Amazônia,Agricultura,False
+ID33_5_Agricola,51.572828,45.326545,37.610945,33,44,43,ID33,Chácara Buriti,5,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Amazônia,Agricultura,False
+ID33_6_Agricola,58.783887,58.209746,47.872044,52,48,48,ID33,Chácara Buriti,6,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Amazônia,Agricultura,False
+ID33_7_Agricola,61.957615,56.114421,54.37182,49,48,47,ID33,Chácara Buriti,7,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Amazônia,Agricultura,False
+ID33_8_Agricola,55.195952,48.568539,44.599419,45,49,47,ID33,Chácara Buriti,8,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Amazônia,Agricultura,False
+ID33_9_Agricola,63.904902,64.218045,51.545144,43,46,45,ID33,Chácara Buriti,9,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Amazônia,Agricultura,False
+ID33_10_Agricola,59.614189,60.222407,46.923166,49,48,47,ID33,Chácara Buriti,10,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Amazônia,Agricultura,False
+ID33_11_Agricola,72.982752,71.347107,58.969226,42,46,46,ID33,Chácara Buriti,11,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Amazônia,Agricultura,False
+ID33_12_Agricola,66.308811,61.972069,49.56995,49,49,48,ID33,Chácara Buriti,12,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Amazônia,Agricultura,False
+ID33_13_Agricola,60.373225,58.147985,52.480957,49,49,47,ID33,Chácara Buriti,13,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Amazônia,Agricultura,False
+ID33_14_Agricola,51.674503,56.946503,52.756354,55,49,49,ID33,Chácara Buriti,14,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Amazônia,Agricultura,False
+ID33_15_Agricola,58.915525,53.570591,47.32164,48,48,47,ID33,Chácara Buriti,15,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Amazônia,Agricultura,False
+ID33_16_Agricola,49.767853,46.27987,39.790045,42,48,47,ID33,Chácara Buriti,16,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Amazônia,Agricultura,False
+ID33_17_Agricola,62.917389,67.980201,51.425457,48,48,47,ID33,Chácara Buriti,17,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Amazônia,Agricultura,False
+ID33_18_Agricola,47.561625,48.521676,40.948555,42,46,46,ID33,Chácara Buriti,18,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Amazônia,Agricultura,False
+ID33_19_Agricola,56.183243,56.459973,46.809983,37,44,43,ID33,Chácara Buriti,19,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Amazônia,Agricultura,False
+ID33_20_Agricola,61.757044,63.526051,53.618955,50,49,48,ID33,Chácara Buriti,20,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Amazônia,Agricultura,False
+ID34_1_Agricola,51.755888,42.466626,40.769776,42,50,49,ID34,Fazenda Pau da Onça,1,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID34_1_Mata,46.56644,32.167337,32.570258,33,38,36,ID34,Fazenda Pau da Onça,1,Mata,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Mata,False
+ID34_2_Agricola,37.182563,39.946978,42.280898,50,46,46,ID34,Fazenda Pau da Onça,2,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID34_3_Agricola,40.724525,36.264538,37.922309,44,45,45,ID34,Fazenda Pau da Onça,3,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID34_4_Agricola,36.684193,36.393008,37.587319,31,38,39,ID34,Fazenda Pau da Onça,4,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID34_5_Agricola,36.199053,37.948714,41.674347,31,45,45,ID34,Fazenda Pau da Onça,5,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID34_6_Agricola,45.511218,43.191696,47.40447,43,44,42,ID34,Fazenda Pau da Onça,6,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID34_7_Agricola,37.984181,40.671547,38.542034,31,36,36,ID34,Fazenda Pau da Onça,7,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID34_8_Agricola,36.279993,40.051377,38.871631,42,48,48,ID34,Fazenda Pau da Onça,8,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID34_9_Agricola,47.276778,40.017689,39.589307,44,38,35,ID34,Fazenda Pau da Onça,9,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID34_10_Agricola,42.313251,37.347834,36.431811,33,37,37,ID34,Fazenda Pau da Onça,10,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID34_11_Agricola,40.86289,35.769892,35.275357,30,37,37,ID34,Fazenda Pau da Onça,11,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID34_12_Agricola,42.802505,33.256803,31.551614,46,47,47,ID34,Fazenda Pau da Onça,12,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID34_13_Agricola,48.305818,45.068049,44.368273,42,43,42,ID34,Fazenda Pau da Onça,13,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID34_14_Agricola,47.424372,49.928455,48.66549,31,37,36,ID34,Fazenda Pau da Onça,14,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID34_15_Agricola,41.161801,41.397561,42.016842,45,45,45,ID34,Fazenda Pau da Onça,15,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID34_16_Agricola,44.519535,48.473035,53.815079,31,45,45,ID34,Fazenda Pau da Onça,16,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID34_17_Agricola,52.286835,45.481143,44.800546,46,51,49,ID34,Fazenda Pau da Onça,17,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID34_18_Agricola,41.502239,43.075122,44.317796,31,37,36,ID34,Fazenda Pau da Onça,18,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID34_19_Agricola,48.487321,50.822464,44.944748,45,45,45,ID34,Fazenda Pau da Onça,19,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID34_20_Agricola,43.444467,42.519715,45.598995,31,45,45,ID34,Fazenda Pau da Onça,20,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID35_1_Agricola,56.367192,37.171334,33.80276,45,46,42,ID35,Fazenda Santa Clara,1,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID35_1_Mata,52.25487,30.838163,31.993894,45,49,45,ID35,Fazenda Santa Clara,1,Mata,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Mata,False
+ID35_2_Agricola,56.784734,37.800843,35.704184,51,49,45,ID35,Fazenda Santa Clara,2,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID35_3_Agricola,63.214577,29.655415,34.038965,30,46,42,ID35,Fazenda Santa Clara,3,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID35_4_Agricola,54.727878,36.443262,37.105125,33,48,45,ID35,Fazenda Santa Clara,4,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID35_5_Agricola,55.258602,36.708375,36.651783,45,49,45,ID35,Fazenda Santa Clara,5,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID35_6_Agricola,60.494413,35.119537,39.478793,51,47,43,ID35,Fazenda Santa Clara,6,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID35_7_Agricola,50.0527,36.482343,32.513389,43,47,44,ID35,Fazenda Santa Clara,7,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID35_8_Agricola,58.228424,35.819535,40.120754,52,48,44,ID35,Fazenda Santa Clara,8,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID35_9_Agricola,53.161999,38.308998,36.448822,50,49,45,ID35,Fazenda Santa Clara,9,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID35_10_Agricola,60.762527,36.063912,36.613815,45,49,45,ID35,Fazenda Santa Clara,10,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID35_11_Agricola,55.126741,44.93502,38.185253,43,53,48,ID35,Fazenda Santa Clara,11,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID35_12_Agricola,55.599485,36.393787,36.144296,38,46,42,ID35,Fazenda Santa Clara,12,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID35_13_Agricola,61.251947,32.121308,35.996202,54,53,47,ID35,Fazenda Santa Clara,13,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID35_14_Agricola,57.522423,30.004358,34.020509,50,49,45,ID35,Fazenda Santa Clara,14,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID35_15_Agricola,50.4753,36.269319,30.550259,44,48,44,ID35,Fazenda Santa Clara,15,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID35_16_Agricola,62.891706,38.94968,37.982124,42,49,45,ID35,Fazenda Santa Clara,16,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID35_17_Agricola,54.136393,42.60299,38.018481,52,47,43,ID35,Fazenda Santa Clara,17,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID35_18_Agricola,56.918374,37.151099,37.275288,50,49,45,ID35,Fazenda Santa Clara,18,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID35_19_Agricola,63.381682,38.847616,43.38832,49,49,45,ID35,Fazenda Santa Clara,19,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID35_20_Agricola,55.216187,30.401165,33.410845,51,48,45,ID35,Fazenda Santa Clara,20,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID36_1_Agricola,43.927828,47.551341,42.436496,38,39,38,ID36,Fazenda Rincao,1,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID36_1_Mata,35.647537,26.651739,24.937433,31,36,34,ID36,Fazenda Rincao,1,Mata,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Mata,False
+ID36_2_Agricola,54.739274,64.979192,51.420843,36,46,45,ID36,Fazenda Rincao,2,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID36_3_Agricola,53.651308,57.166197,49.922673,42,38,37,ID36,Fazenda Rincao,3,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID36_4_Agricola,52.488407,50.800951,44.856693,43,46,46,ID36,Fazenda Rincao,4,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID36_5_Agricola,49.350645,52.698317,45.772827,34,39,38,ID36,Fazenda Rincao,5,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID36_6_Agricola,55.413645,63.965941,51.695906,49,39,39,ID36,Fazenda Rincao,6,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID36_7_Agricola,49.570228,49.481339,46.062789,43,38,38,ID36,Fazenda Rincao,7,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID36_8_Agricola,48.149163,53.576039,46.845394,44,38,37,ID36,Fazenda Rincao,8,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID36_9_Agricola,57.882094,66.314259,54.01048,49,46,43,ID36,Fazenda Rincao,9,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID36_10_Agricola,47.310855,53.566866,48.814862,43,37,35,ID36,Fazenda Rincao,10,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID36_11_Agricola,56.211538,64.572157,51.153118,45,45,43,ID36,Fazenda Rincao,11,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID36_12_Agricola,47.449165,45.142207,41.076303,42,38,37,ID36,Fazenda Rincao,12,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID36_13_Agricola,45.191404,48.452021,44.901054,46,39,38,ID36,Fazenda Rincao,13,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID36_14_Agricola,52.027059,63.12313,51.752997,49,45,43,ID36,Fazenda Rincao,14,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID36_15_Agricola,52.636167,56.243503,49.698532,48,39,38,ID36,Fazenda Rincao,15,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID36_16_Agricola,50.17739,48.665656,42.075268,45,44,43,ID36,Fazenda Rincao,16,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID36_17_Agricola,57.301894,63.593983,51.428514,46,46,45,ID36,Fazenda Rincao,17,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID36_18_Agricola,57.315736,67.617082,56.628413,38,47,46,ID36,Fazenda Rincao,18,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID36_19_Agricola,47.194893,50.331487,41.577675,42,37,35,ID36,Fazenda Rincao,19,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID36_20_Agricola,53.925593,65.55489,51.987423,45,38,38,ID36,Fazenda Rincao,20,Agricola,soma_0_10_10_20_20_30,completo,ok,MT,Cerrado,Agricultura,False
+ID37_1_Agricola,44.114637,26.534735,20.533493,30,33,31,ID37,Fazenda Casarim,1,Agricola,soma_0_10_10_20_20_30,completo,ok,TO,Cerrado,Agricultura,False
+ID37_1_Mata,30.719438,14.90243,10.545506,30,31,29,ID37,Fazenda Casarim,1,Mata,soma_0_10_10_20_20_30,completo,ok,TO,Cerrado,Mata,False
+ID37_2_Agricola,41.377238,36.401534,26.859718,31,33,31,ID37,Fazenda Casarim,2,Agricola,soma_0_10_10_20_20_30,completo,ok,TO,Cerrado,Agricultura,False
+ID37_3_Agricola,47.093688,26.354398,26.369519,30,33,31,ID37,Fazenda Casarim,3,Agricola,soma_0_10_10_20_20_30,completo,ok,TO,Cerrado,Agricultura,False
+ID37_4_Agricola,49.955555,27.019152,20.994173,30,33,31,ID37,Fazenda Casarim,4,Agricola,soma_0_10_10_20_20_30,completo,ok,TO,Cerrado,Agricultura,False
+ID37_5_Agricola,46.235034,26.537792,23.523107,30,33,31,ID37,Fazenda Casarim,5,Agricola,soma_0_10_10_20_20_30,completo,ok,TO,Cerrado,Agricultura,False
+ID37_6_Agricola,50.85996,27.860518,24.161511,32,33,31,ID37,Fazenda Casarim,6,Agricola,soma_0_10_10_20_20_30,completo,ok,TO,Cerrado,Agricultura,False
+ID37_7_Agricola,49.702339,32.762954,28.458452,31,34,31,ID37,Fazenda Casarim,7,Agricola,soma_0_10_10_20_20_30,completo,ok,TO,Cerrado,Agricultura,False
+ID37_8_Agricola,35.764297,21.074613,18.180337,32,33,31,ID37,Fazenda Casarim,8,Agricola,soma_0_10_10_20_20_30,completo,ok,TO,Cerrado,Agricultura,False
+ID37_9_Agricola,44.924983,27.421907,25.076479,32,33,31,ID37,Fazenda Casarim,9,Agricola,soma_0_10_10_20_20_30,completo,ok,TO,Cerrado,Agricultura,False
+ID37_10_Agricola,45.744946,29.916041,26.903468,31,33,31,ID37,Fazenda Casarim,10,Agricola,soma_0_10_10_20_20_30,completo,ok,TO,Cerrado,Agricultura,False
+ID37_11_Agricola,39.074725,26.705899,22.655002,31,33,31,ID37,Fazenda Casarim,11,Agricola,soma_0_10_10_20_20_30,completo,ok,TO,Cerrado,Agricultura,False
+ID37_12_Agricola,36.135199,21.586826,16.121979,31,33,31,ID37,Fazenda Casarim,12,Agricola,soma_0_10_10_20_20_30,completo,ok,TO,Cerrado,Agricultura,False
+ID37_13_Agricola,46.736963,28.218578,22.949855,31,34,32,ID37,Fazenda Casarim,13,Agricola,soma_0_10_10_20_20_30,completo,ok,TO,Cerrado,Agricultura,False
+ID37_14_Agricola,45.815268,29.054941,24.116816,32,33,31,ID37,Fazenda Casarim,14,Agricola,soma_0_10_10_20_20_30,completo,ok,TO,Cerrado,Agricultura,False
+ID37_15_Agricola,35.975042,23.85932,18.186619,31,33,31,ID37,Fazenda Casarim,15,Agricola,soma_0_10_10_20_20_30,completo,ok,TO,Cerrado,Agricultura,False
+ID37_16_Agricola,36.978899,30.193105,25.365828,31,34,31,ID37,Fazenda Casarim,16,Agricola,soma_0_10_10_20_20_30,completo,ok,TO,Cerrado,Agricultura,False
+ID37_17_Agricola,45.691746,33.169377,28.033016,32,33,31,ID37,Fazenda Casarim,17,Agricola,soma_0_10_10_20_20_30,completo,ok,TO,Cerrado,Agricultura,False
+ID37_18_Agricola,51.204956,29.000295,21.578265,31,33,31,ID37,Fazenda Casarim,18,Agricola,soma_0_10_10_20_20_30,completo,ok,TO,Cerrado,Agricultura,False
+ID37_19_Agricola,44.656146,35.122169,30.214619,30,33,31,ID37,Fazenda Casarim,19,Agricola,soma_0_10_10_20_20_30,completo,ok,TO,Cerrado,Agricultura,False
+ID37_20_Agricola,39.409604,33.324754,20.772366,31,33,31,ID37,Fazenda Casarim,20,Agricola,soma_0_10_10_20_20_30,completo,ok,TO,Cerrado,Agricultura,False
+ID38_1_Agricola,74.235752,33.331313,33.551119,34,33,33,ID38,Fazenda Bordignon,1,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID38_1_Mata,58.591408,37.08741,31.05415,32,36,33,ID38,Fazenda Bordignon,1,Mata,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Mata,False
+ID38_2_Agricola,67.546241,37.749553,30.90639,31,33,33,ID38,Fazenda Bordignon,2,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID38_3_Agricola,70.463698,28.650852,28.374343,31,33,33,ID38,Fazenda Bordignon,3,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID38_4_Agricola,82.371956,45.418128,40.024826,31,33,33,ID38,Fazenda Bordignon,4,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID38_5_Agricola,77.72974,37.037325,35.864916,31,33,33,ID38,Fazenda Bordignon,5,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID38_6_Agricola,72.584651,35.342697,32.034604,31,33,33,ID38,Fazenda Bordignon,6,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID38_7_Agricola,79.987836,42.033875,40.348031,31,33,33,ID38,Fazenda Bordignon,7,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID38_8_Agricola,66.589636,38.837798,33.043131,31,33,33,ID38,Fazenda Bordignon,8,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID38_9_Agricola,68.564385,39.775391,35.197383,34,33,33,ID38,Fazenda Bordignon,9,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID38_10_Agricola,77.606663,42.989647,42.363028,31,33,33,ID38,Fazenda Bordignon,10,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID38_11_Agricola,64.68254,38.07059,35.242634,30,33,33,ID38,Fazenda Bordignon,11,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID38_12_Agricola,69.917464,38.830682,38.012108,31,33,33,ID38,Fazenda Bordignon,12,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID38_13_Agricola,70.059498,38.536718,36.1382,31,33,33,ID38,Fazenda Bordignon,13,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID38_14_Agricola,72.472358,45.072965,38.257486,31,33,33,ID38,Fazenda Bordignon,14,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID38_15_Agricola,72.441505,41.620614,35.339306,31,33,33,ID38,Fazenda Bordignon,15,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID38_16_Agricola,73.386826,45.855294,39.727194,31,33,33,ID38,Fazenda Bordignon,16,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID38_17_Agricola,61.404521,32.37582,31.439449,31,33,33,ID38,Fazenda Bordignon,17,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID38_18_Agricola,58.077527,30.728666,29.804637,31,33,33,ID38,Fazenda Bordignon,18,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID38_19_Agricola,59.066709,36.075939,33.376008,30,33,33,ID38,Fazenda Bordignon,19,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID38_20_Agricola,62.989524,44.373689,38.505976,32,34,33,ID38,Fazenda Bordignon,20,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID39_1_Agricola,43.782593,33.967271,27.736162,35,34,35,ID39,Fazenda Laranjeiras,1,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID39_1_Mata,52.404215,25.588247,25.708934,32,32,32,ID39,Fazenda Laranjeiras,1,Mata,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Mata,False
+ID39_2_Agricola,59.377239,39.011797,37.243233,35,37,40,ID39,Fazenda Laranjeiras,2,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID39_3_Agricola,49.915752,30.34131,27.795866,34,34,35,ID39,Fazenda Laranjeiras,3,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID39_4_Agricola,51.962769,30.832065,32.224502,35,34,35,ID39,Fazenda Laranjeiras,4,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID39_5_Agricola,46.438663,30.45983,31.892792,35,34,34,ID39,Fazenda Laranjeiras,5,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID39_6_Agricola,53.784922,36.990962,34.79196,35,34,35,ID39,Fazenda Laranjeiras,6,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID39_7_Agricola,52.612013,37.200817,35.195826,34,34,35,ID39,Fazenda Laranjeiras,7,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID39_8_Agricola,40.450707,25.81817,25.93152,35,34,34,ID39,Fazenda Laranjeiras,8,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID39_9_Agricola,42.326783,36.619116,32.185755,35,34,34,ID39,Fazenda Laranjeiras,9,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID39_10_Agricola,57.68111,31.898017,35.692196,35,36,38,ID39,Fazenda Laranjeiras,10,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID39_11_Agricola,46.082326,31.221534,26.590492,35,34,35,ID39,Fazenda Laranjeiras,11,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID39_12_Agricola,38.773757,24.298653,27.603911,35,34,34,ID39,Fazenda Laranjeiras,12,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID39_13_Agricola,50.824827,28.880163,30.658344,35,34,35,ID39,Fazenda Laranjeiras,13,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID39_14_Agricola,46.214021,30.126785,32.286652,34,34,34,ID39,Fazenda Laranjeiras,14,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID39_15_Agricola,44.640858,27.280929,26.399594,34,34,35,ID39,Fazenda Laranjeiras,15,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID39_16_Agricola,45.662783,32.849897,28.464567,35,36,38,ID39,Fazenda Laranjeiras,16,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID39_17_Agricola,49.31704,29.386484,31.20897,35,34,35,ID39,Fazenda Laranjeiras,17,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID39_18_Agricola,47.63164,36.978843,31.646581,35,36,37,ID39,Fazenda Laranjeiras,18,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID39_19_Agricola,48.921289,22.317789,25.758299,35,34,35,ID39,Fazenda Laranjeiras,19,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID39_20_Agricola,45.022544,34.016747,33.406972,35,35,35,ID39,Fazenda Laranjeiras,20,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID40_1_Agricola,43.436152,23.850759,26.192018,30,33,32,ID40,Fazenda Vista Verde,1,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID40_1_Mata,56.935471,36.447563,40.084531,30,33,32,ID40,Fazenda Vista Verde,1,Mata,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Mata,False
+ID40_2_Agricola,43.568624,30.346369,29.636531,30,32,32,ID40,Fazenda Vista Verde,2,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID40_3_Agricola,55.132108,29.435737,31.541792,30,33,32,ID40,Fazenda Vista Verde,3,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID40_4_Agricola,43.595197,25.014439,26.939324,30,33,32,ID40,Fazenda Vista Verde,4,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID40_5_Agricola,54.29758,30.950251,32.265139,30,33,32,ID40,Fazenda Vista Verde,5,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID40_6_Agricola,44.599443,30.01566,27.675957,30,33,32,ID40,Fazenda Vista Verde,6,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID40_7_Agricola,68.809429,27.916609,29.972188,30,33,32,ID40,Fazenda Vista Verde,7,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID40_8_Agricola,66.796489,27.482334,26.128756,30,33,32,ID40,Fazenda Vista Verde,8,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID40_9_Agricola,52.526181,36.523111,32.634817,30,33,32,ID40,Fazenda Vista Verde,9,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID40_10_Agricola,62.836316,39.326218,32.953741,30,33,32,ID40,Fazenda Vista Verde,10,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID40_11_Agricola,50.809873,30.629659,26.289357,32,33,32,ID40,Fazenda Vista Verde,11,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID40_12_Agricola,49.092731,32.740773,30.037729,30,33,32,ID40,Fazenda Vista Verde,12,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID40_13_Agricola,50.867799,26.789952,27.606858,30,33,32,ID40,Fazenda Vista Verde,13,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID40_14_Agricola,46.577695,21.481982,21.086565,30,33,32,ID40,Fazenda Vista Verde,14,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID40_15_Agricola,51.426319,23.339213,25.217568,30,33,32,ID40,Fazenda Vista Verde,15,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID40_16_Agricola,50.966806,37.662609,29.472205,30,33,32,ID40,Fazenda Vista Verde,16,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID40_17_Agricola,54.293689,39.309374,35.356595,30,33,32,ID40,Fazenda Vista Verde,17,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID40_18_Agricola,56.537553,31.06688,31.360455,29,33,32,ID40,Fazenda Vista Verde,18,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID40_19_Agricola,51.257545,28.928249,27.192262,30,33,32,ID40,Fazenda Vista Verde,19,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID40_20_Agricola,61.296286,41.317478,39.144603,30,33,32,ID40,Fazenda Vista Verde,20,Agricola,soma_0_10_10_20_20_30,completo,ok,PI,Cerrado,Agricultura,False
+ID41_1_Agricola,87.165378,57.819253,62.495545,44,34,34,ID41,Fazenda Avarandado,1,Agricola,0_20_mais_metade_20_40,completo,ok,PI,Cerrado,Agricultura,False
+ID41_2_Agricola,66.874538,58.612644,55.829994,34,34,34,ID41,Fazenda Avarandado,2,Agricola,0_20_mais_metade_20_40,completo,ok,PI,Cerrado,Agricultura,False
+ID41_3_Agricola,70.801468,56.622496,59.721123,34,34,34,ID41,Fazenda Avarandado,3,Agricola,0_20_mais_metade_20_40,completo,ok,PI,Cerrado,Agricultura,False
+ID41_4_Agricola,63.423466,44.903747,43.310405,34,34,34,ID41,Fazenda Avarandado,4,Agricola,0_20_mais_metade_20_40,completo,ok,PI,Cerrado,Agricultura,False
+ID41_5_Agricola,59.468074,73.802255,56.771256,34,34,34,ID41,Fazenda Avarandado,5,Agricola,0_20_mais_metade_20_40,completo,ok,PI,Cerrado,Agricultura,False
+ID41_6_Agricola,64.240649,54.31259,70.060332,34,34,34,ID41,Fazenda Avarandado,6,Agricola,0_20_mais_metade_20_40,completo,ok,PI,Cerrado,Agricultura,False
+ID41_7_Agricola,57.67127,56.84497,64.134249,34,34,34,ID41,Fazenda Avarandado,7,Agricola,0_20_mais_metade_20_40,completo,ok,PI,Cerrado,Agricultura,False
+ID41_8_Agricola,69.567131,44.634688,52.776284,34,34,34,ID41,Fazenda Avarandado,8,Agricola,0_20_mais_metade_20_40,completo,ok,PI,Cerrado,Agricultura,False
+ID41_9_Agricola,59.065597,42.834994,47.663604,34,34,34,ID41,Fazenda Avarandado,9,Agricola,0_20_mais_metade_20_40,completo,ok,PI,Cerrado,Agricultura,False
+ID41_10_Agricola,82.541118,45.878141,49.31754,34,34,33,ID41,Fazenda Avarandado,10,Agricola,0_20_mais_metade_20_40,completo,ok,PI,Cerrado,Agricultura,False
+ID41_11_Agricola,69.519434,71.745176,74.423648,34,34,33,ID41,Fazenda Avarandado,11,Agricola,0_20_mais_metade_20_40,completo,ok,PI,Cerrado,Agricultura,False
+ID41_12_Agricola,70.16551,36.753812,42.682564,35,34,34,ID41,Fazenda Avarandado,12,Agricola,0_20_mais_metade_20_40,completo,ok,PI,Cerrado,Agricultura,False
+ID41_13_Agricola,74.46045,50.782356,52.287864,34,34,33,ID41,Fazenda Avarandado,13,Agricola,0_20_mais_metade_20_40,completo,ok,PI,Cerrado,Agricultura,False
+ID41_14_Agricola,64.412536,42.767284,41.37885,34,34,33,ID41,Fazenda Avarandado,14,Agricola,0_20_mais_metade_20_40,completo,ok,PI,Cerrado,Agricultura,False
+ID41_15_Agricola,49.167445,56.498751,57.254229,34,34,34,ID41,Fazenda Avarandado,15,Agricola,0_20_mais_metade_20_40,completo,ok,PI,Cerrado,Agricultura,False
+ID41_16_Agricola,71.615316,68.694468,69.369895,34,34,34,ID41,Fazenda Avarandado,16,Agricola,0_20_mais_metade_20_40,completo,ok,PI,Cerrado,Agricultura,False
+ID41_17_Agricola,56.52877,56.371337,71.525037,34,34,34,ID41,Fazenda Avarandado,17,Agricola,0_20_mais_metade_20_40,completo,ok,PI,Cerrado,Agricultura,False
+ID41_18_Agricola,55.557266,58.985102,58.649556,37,34,33,ID41,Fazenda Avarandado,18,Agricola,0_20_mais_metade_20_40,completo,ok,PI,Cerrado,Agricultura,False
+ID41_19_Agricola,50.46182,24.298486,24.834603,34,34,34,ID41,Fazenda Avarandado,19,Agricola,0_20_mais_metade_20_40,completo,ok,PI,Cerrado,Agricultura,False
+ID41_20_Agricola,46.385462,42.485995,42.854561,35,34,34,ID41,Fazenda Avarandado,20,Agricola,0_20_mais_metade_20_40,completo,ok,PI,Cerrado,Agricultura,False
+ID42_1_Agricola,102.296897,58.748007,55.292487,38,35,38,ID42,Fazenda Barbosa,1,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID42_2_Agricola,84.237414,50.512629,51.495918,37,35,38,ID42,Fazenda Barbosa,2,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID42_3_Agricola,92.48819,47.059778,47.170181,38,35,38,ID42,Fazenda Barbosa,3,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID42_4_Agricola,82.674202,40.780471,39.19469,35,35,34,ID42,Fazenda Barbosa,4,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID42_5_Agricola,76.262645,30.793596,31.28046,35,35,34,ID42,Fazenda Barbosa,5,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID42_6_Agricola,82.175498,47.784959,38.381175,35,34,34,ID42,Fazenda Barbosa,6,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID42_7_Agricola,74.573188,34.939887,33.490303,35,35,34,ID42,Fazenda Barbosa,7,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID42_8_Agricola,83.764114,44.32716,40.603137,36,35,36,ID42,Fazenda Barbosa,8,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID42_9_Agricola,70.263572,32.786079,28.414647,34,34,33,ID42,Fazenda Barbosa,9,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID42_10_Agricola,99.831615,57.81714,50.609802,36,35,38,ID42,Fazenda Barbosa,10,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID42_11_Agricola,85.529954,47.724587,46.154149,36,35,38,ID42,Fazenda Barbosa,11,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID42_12_Agricola,84.982997,51.943813,43.483737,37,35,38,ID42,Fazenda Barbosa,12,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID42_13_Agricola,91.64688,42.936613,43.341981,35,35,36,ID42,Fazenda Barbosa,13,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID42_14_Agricola,85.567811,47.106252,42.538361,37,35,38,ID42,Fazenda Barbosa,14,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID42_15_Agricola,69.45556,42.920047,40.147182,37,35,38,ID42,Fazenda Barbosa,15,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID42_16_Agricola,81.911831,47.570268,46.619333,36,35,36,ID42,Fazenda Barbosa,16,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID42_17_Agricola,65.995816,30.240024,29.501557,34,34,33,ID42,Fazenda Barbosa,17,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID42_18_Agricola,69.025622,35.799097,26.567255,34,34,33,ID42,Fazenda Barbosa,18,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID42_19_Agricola,64.321923,33.132632,29.593837,35,35,34,ID42,Fazenda Barbosa,19,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID42_20_Agricola,64.869937,50.168634,41.290127,34,35,33,ID42,Fazenda Barbosa,20,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID43_1_Agricola,76.044118,71.841904,59.463849,36,34,36,ID43,Fazenda Agrodotto,1,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID43_2_Agricola,81.620091,58.333578,56.220463,35,38,38,ID43,Fazenda Agrodotto,2,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID43_3_Agricola,83.412781,60.571661,49.091063,36,38,38,ID43,Fazenda Agrodotto,3,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID43_4_Agricola,115.971049,70.198086,59.054368,35,38,39,ID43,Fazenda Agrodotto,4,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID43_5_Agricola,91.269753,70.819257,60.547868,34,34,37,ID43,Fazenda Agrodotto,5,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID43_6_Agricola,83.708746,59.858988,51.503701,35,34,36,ID43,Fazenda Agrodotto,6,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID43_7_Agricola,68.102649,50.067459,45.256192,35,37,38,ID43,Fazenda Agrodotto,7,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID43_8_Agricola,94.787756,72.383802,56.465507,35,40,42,ID43,Fazenda Agrodotto,8,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID43_9_Agricola,117.475335,83.112813,64.050307,35,37,38,ID43,Fazenda Agrodotto,9,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID43_10_Agricola,79.22969,61.888161,56.404691,35,38,39,ID43,Fazenda Agrodotto,10,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID43_11_Agricola,84.230743,65.239726,53.905888,35,34,38,ID43,Fazenda Agrodotto,11,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID43_12_Agricola,150.61586,83.439465,74.542168,35,34,37,ID43,Fazenda Agrodotto,12,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID43_13_Agricola,110.138025,108.164109,79.551338,35,39,41,ID43,Fazenda Agrodotto,13,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID43_14_Agricola,134.969404,112.000871,77.6478,36,39,42,ID43,Fazenda Agrodotto,14,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID43_15_Agricola,92.918796,71.48023,70.330836,35,35,38,ID43,Fazenda Agrodotto,15,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID43_16_Agricola,88.046713,61.891163,61.41286,35,34,37,ID43,Fazenda Agrodotto,16,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID43_17_Agricola,79.906785,60.748996,51.150033,36,34,36,ID43,Fazenda Agrodotto,17,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID43_18_Agricola,82.370344,63.456487,51.666582,36,37,37,ID43,Fazenda Agrodotto,18,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID43_19_Agricola,64.983342,62.883457,49.930261,35,38,38,ID43,Fazenda Agrodotto,19,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID43_20_Agricola,100.537283,84.562508,63.550768,35,39,41,ID43,Fazenda Agrodotto,20,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID44_1_Agricola,58.421523,37.285816,40.83773,37,38,37,ID44,Fazenda Grupo Weisul,1,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID44_2_Agricola,54.403814,37.333846,36.451899,36,41,41,ID44,Fazenda Grupo Weisul,2,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID44_3_Agricola,55.891144,37.126993,44.22126,36,40,40,ID44,Fazenda Grupo Weisul,3,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID44_4_Agricola,52.222156,28.768315,32.928725,38,43,43,ID44,Fazenda Grupo Weisul,4,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID44_5_Agricola,53.0469,30.720661,38.016556,37,41,41,ID44,Fazenda Grupo Weisul,5,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID44_6_Agricola,40.810991,25.293005,25.085985,36,41,43,ID44,Fazenda Grupo Weisul,6,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID44_7_Agricola,61.200948,41.065985,39.100853,37,47,45,ID44,Fazenda Grupo Weisul,7,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID44_8_Agricola,44.752485,29.259459,31.357675,37,47,45,ID44,Fazenda Grupo Weisul,8,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID44_9_Agricola,42.978362,30.595304,33.251207,37,47,44,ID44,Fazenda Grupo Weisul,9,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID44_10_Agricola,55.319338,34.712298,36.758037,38,42,42,ID44,Fazenda Grupo Weisul,10,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID44_11_Agricola,46.213909,31.386861,36.691551,37,35,36,ID44,Fazenda Grupo Weisul,11,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID44_12_Agricola,57.826146,28.352385,26.089953,37,38,37,ID44,Fazenda Grupo Weisul,12,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID44_13_Agricola,44.289859,23.865768,19.737823,37,39,37,ID44,Fazenda Grupo Weisul,13,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID44_14_Agricola,42.817204,24.816092,22.974982,36,40,40,ID44,Fazenda Grupo Weisul,14,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID44_15_Agricola,38.774424,30.202889,23.355223,36,41,41,ID44,Fazenda Grupo Weisul,15,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID44_16_Agricola,51.120347,27.46549,28.936699,37,42,42,ID44,Fazenda Grupo Weisul,16,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID44_17_Agricola,37.316724,18.721291,19.618025,42,42,41,ID44,Fazenda Grupo Weisul,17,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID44_18_Agricola,60.126379,35.334859,33.605098,37,47,45,ID44,Fazenda Grupo Weisul,18,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID44_19_Agricola,41.787108,21.77211,25.560507,41,41,41,ID44,Fazenda Grupo Weisul,19,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False
+ID44_20_Agricola,53.702203,31.728243,36.541622,36,41,40,ID44,Fazenda Grupo Weisul,20,Agricola,0_20_mais_metade_20_40,completo,ok,MA,Cerrado,Agricultura,False

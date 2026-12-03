@@ -1,0 +1,4 @@
+﻿coleção,n_pontos_com_dado,n_100_nulos,n_constante,range_mediana,range_p95,mean_abs_diff_mediana,n_pontos_salto_20,max_range
+Col3,1458,42,116,3.0,7.0,0.15384615384615385,14,77.0
+C4a,1462,38,86,3.0,15.0,0.125,40,181.0
+C4b,1462,38,103,2.0,8.0,0.1,8,62.0

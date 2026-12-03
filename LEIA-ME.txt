@@ -1,0 +1,215 @@
+ANÁLISE DE CARBONO NO SOLO 0–30 cm
+Organização em duas análises
+============================================================
+
+analise_1_pontos_comparacao/
+  920 pontos de campo (0–30 cm), comparando Col3/C4a/C4b
+  com os métodos Libbs, NC e WB.
+  - dados: xlsx, pontos_0_30.csv, pontos_uf_bioma.csv,
+    soc_0_30_Col3_C4a_C4b_2024.csv
+  - resultados: metricas_*.csv, resumo_*.csv,
+    comparacao_por_ponto.csv, estatisticas_descritivas.csv
+  - figuras: comparacao_scatter_3x3.png,
+    comparacao_rmse_heatmaps.png, comparacao_vies_heatmaps.png,
+    mapa_pontos_uf_bioma.png, distribuicao_estoques.png
+  - scripts: preparar_pontos.py, analisar_comparacao.py,
+    gerar_figuras_ppt.py, gerar_mapa_pontos.py, gerar_ppt.py,
+    script_pontos_0_30.js
+
+analise_2_pontos_aleatorios/
+  3.000 pontos aleatórios no Brasil (A 1.500 + B 1.500),
+  séries de 1985–2025, com Col3, C4a, C4b, LULC,
+  granulometria, textura e outras covariáveis.
+  - dados: pontos_aleatorios_1500.csv (A, já analisado),
+    pontos_aleatorios_1500_series.csv,
+    pontos_aleatorios_1500_b.csv (B, novo),
+    pontos_aleatorios_3000.csv (A + B)
+  - resultados: pontos_aleatorios_anomalias.csv,
+    pontos_aleatorios_suspeitos.csv, top10_estranhos.csv,
+    top10_perfil.csv, resumo_analise2.csv,
+    relacoes_covariaveis.csv, importancia_covariaveis.csv,
+    relacoes_covariaveis_3000.csv, importancia_covariaveis_3000.csv,
+    exploracao_estatisticas.csv,
+    pontos_aleatorios_3000_series.csv,
+    pontos_aleatorios_anomalias_3000.csv,
+    anomalias_3000_enriquecido.csv,
+    pontos_aleatorios_suspeitos_3000.csv,
+    pontos_zerados_3000.csv, validacao_A_vs_B.csv,
+    top20_suspeitos.csv, top20_suspeitos_2.csv,
+    top20_divergencias.csv, top20_divergencias_2.csv,
+    top20_saltos.csv, top20_saltos_2.csv,
+    top20_lulc11.csv, top20_lulc11_2.csv,
+    top20_suspeitos_nao11.csv, top20_divergencias_nao11.csv,
+    top20_saltos_nao11.csv, top20_lulc11_nao11.csv,
+    top20_resumo.csv, zerados_resumo.csv, anomalias_por_modelo_3000.csv,
+    relacoes_por_modelo_3000.csv, importancia_por_modelo_3000.csv,
+    resumo_por_modelo_3000.csv
+  - figuras: mapa_pontos_aleatorios.png,
+    mapa_pontos_suspeitos.png, anomalias_top10.png,
+    anomalias_top12.png, anomalias_top12_3000.png,
+    top20_suspeitos_3000.png, top20_suspeitos_2_3000.png,
+    top20_divergencias_3000.png, top20_divergencias_2_3000.png,
+    top20_saltos_3000.png, top20_saltos_2_3000.png,
+    top20_lulc11_3000.png, top20_lulc11_2_3000.png,
+    top20_suspeitos_nao11_3000.png, top20_divergencias_nao11_3000.png,
+    top20_saltos_nao11_3000.png, top20_lulc11_nao11_3000.png,
+    top20_sobreposicao.png, zerados_series_3000.png,
+    zerados_resumo_3000.png, lulc11_taxa_AB.png,
+    covariaveis_suspeitos.png, relacoes_anomalias.png,
+    relacoes_anomalias_3000.png,
+    relacoes_anomalias_por_modelo_3000.png,
+    exploracao_series.png, exploracao_saltos.png,
+    mapa_pontos_aleatorios_3000.png
+  - scripts: gerar_script_aleatorios.py,
+    gerar_script_textura.py, analisar_aleatorios.py,
+    explorar_covariaveis.py, explorar_por_modelo.py,
+    explorar_series.py, selecionar_top20.py, gerar_graficos_top20.py,
+    juntar_series_3000.py, gerar_ppt_analise2_final.py,
+    gerar_script_com_dashboard.py,
+    gerar_script_com_dashboard_asset.py, gerar_dashboard_gee.py,
+    exportar_asset_pontos.py, criar_asset_pontos.py
+  - GEE da segunda amostra: script_aleatorios_1500_b.js
+  - asset GEE dos 3.000 pontos:
+    projects/cardosomvs/assets/pontos_aleatorios_3000_analise2
+    (3.000 features; criado por criar_asset_pontos.py)
+  - amostra de 10.000 pontos (sorteio 2026):
+    pontos_aleatorios_10000.csv (10.000 dentro do Brasil),
+    script_aleatorios_10000.js (extração no Code Editor),
+    asset projects/cardosomvs/assets/pontos_aleatorios_10000.
+    O script extrai Col1 (1985–2021), Col2 (1985–2023),
+    Col2.1 (1985–2023, se o asset estiver acessível), Col3
+    (1985–2024), C4a/C4b (1985–2025), LULC, NDVI/EVI2
+    (1985–2025) e as covariáveis estáticas, e exporta
+    pontos_aleatorios_10000_series.csv para o Drive
+    (pasta mapbiomas_solo).
+    Um segundo export grava
+    pontos_aleatorios_10000_dinamicas.csv com todas as
+    covariáveis dinâmicas do módulo (16 bandas por ano,
+    1985–2025), para juntar por pid.
+    Col2 usa collection2/mapbiomas_soil_collection2_soc_t_ha_000_030cm
+    (bandas prediction_1985–2023).
+    Col2.1 usa o caminho collection2_1/mapbiomas_brazil_collection21_soil_carbon_v3;
+    se não estiver acessível, o script avisa e omite as colunas Col21_.
+    Scripts: gerar_pontos_10000.py, gerar_script_10000.py,
+    criar_asset_10000.py.
+  - dashboard GEE (recomendado, usa o asset):
+    script_dashboard_analise2_asset.js (~31 KB)
+  - dashboard GEE (pontos embutidos):
+    script_dashboard_analise2.js (~325 KB)
+  - dashboard GEE (só o painel, sem o modelo): dashboard_analise2.js
+  - apresentação: Analise_2_Pontos_Aleatorios.pptx / .pdf
+    (33 slides: capa, roteiro, objetivo/definições, dados/métodos,
+    visão 3.000, comportamento, C4a × uso, validação A×B,
+    covariáveis (geral e por modelo), LULC 11, suspeitos (1–20 e 21–40),
+    divergências/saltos/LULC 11 (1–20 e 21–40) com séries,
+    recortes sem LULC 11 predominante (20 de cada),
+    sobreposição, zerados + séries,
+    síntese, recomendações/limitações e arquivos)
+  - zeros: 21 no total (A 11, B 10). Ficam fora dos demais gráficos,
+    têm slide de séries próprio e estão em pontos_zerados_3000.csv.
+
+comum/
+  BR_Municipios_2025/
+  2025_Biomas-e-Sistema-Costeiro-Marinho-do-Brasil-1-250000_shp/
+  script.js.txt (script original, base dos dois pipelines)
+
+apresentacao/
+  Analise_Carbono_0-30cm.pptx / .pdf
+  15 slides: 1–13 = análise 1; 14–15 = análise 2.
+
+OBSERVAÇÕES
+- Rode os scripts Python de dentro da pasta da respectiva análise.
+- gerar_mapa_pontos.py lê as bases de ../comum/.
+- gerar_script_aleatorios.py lê o script base de
+  ../analise_1_pontos_comparacao/script_pontos_0_30.js.
+- gerar_ppt.py grava o deck em ../apresentacao/.
+- O deck da análise 2 é separado: Analise_2_Pontos_Aleatorios.pptx.
+
+EXPLORADOR HTML (GitHub Pages)
+  index.html (raiz) + data/pontos.json + data/brasil.geojson
+  - Filtros por categoria, estado, bioma, origem e coleções.
+  - Mapa de pontos, série temporal, perfil/covariáveis do ponto.
+  - Comparação entre dois anos por estado ou bioma; anos sem dado
+    ficam em branco (nunca zero) e não entram nas médias.
+  - Tabela de pontos e download CSV do recorte filtrado.
+
+  Para rodar local:
+    python -m http.server 8000
+    abra http://localhost:8000
+  (não abra direto por file://; o fetch dos dados é bloqueado)
+
+  GitHub Pages: suba index.html e a pasta data/ no repositório.
+  O gráfico usa ECharts por CDN.
+
+  Dados atuais: 3.000 pontos. Para regenerar:
+    python preparar_dados_html.py
+  Para trocar pelos 10.000 (depois de baixar o CSV do GEE):
+    python analise_2_pontos_aleatorios/analisar_aleatorios.py \
+        pontos_aleatorios_10000_series.csv 10000
+    python preparar_dados_html.py pontos_aleatorios_10000_series.csv \
+        pontos_aleatorios_anomalias_10000.csv data/pontos.json
+  O preparador detecta automaticamente Col1, Col2, Col2.1, Col3,
+  C4a e C4b e junta UF/bioma pela coordenada quando não vierem no CSV.
+  O contorno do Brasil é gerado por preparar_brasil_geojson.py.
+
+DASHBOARD NO CODE EDITOR
+Recomendado: script_dashboard_analise2_asset.js
+  É o script.js original completo (treino, predições, layers e gráfico
+  de carbono/LULC) com o dashboard da Análise 2 anexado ao final. Os
+  3.000 pontos vêm do asset
+  projects/cardosomvs/assets/pontos_aleatorios_3000_analise2
+  e o “Ir ao ponto” centraliza pelo próprio feature do asset.
+  Nada do script original foi removido; o arquivo tem ~31 KB.
+  Para compartilhar, o asset precisa estar legível para quem for rodar.
+
+Alternativa sem asset: script_dashboard_analise2.js
+  Mesmo dashboard, mas com os 3.000 pontos embutidos (~325 KB). Não
+  depende de asset; use se o asset não estiver acessível.
+
+1. Abra o Code Editor no projeto cardosomvs.
+2. Cole script_dashboard_analise2_asset.js e clique em Run.
+3. No painel “Dashboard — Análise 2”, escolha a categoria:
+   Suspeitos, Divergências, Saltos ≥20, Zeros, Uso mascarado, LULC 11,
+   ou as quatro listas fora da predominância de LULC 11 (20 pontos cada):
+   Suspeitos fora LULC11, Divergências fora LULC11, Saltos fora LULC11
+   e LULC11 pontual fora.
+4. A lista é preenchida só com os pontos daquela categoria. Ao escolher
+   um ponto, o mapa já centraliza nele em zoom 17 (não precisa apertar o
+   botão). O “Ir ao ponto” faz o mesmo, como alternativa. A centralização
+   destaca o ponto, dispara a inspeção original do script.js (gráficos de
+   carbono/LULC e status) e mostra a inspeção do dashboard (PID, origem
+   A/B, UF, bioma, score, LULC, divergência, salto e categorias).
+5. Clicar no mapa também inspeciona o ponto do dashboard mais próximo
+   (até 5 km), sem substituir o comportamento original do clique.
+6. O checkbox “Excluir zerados” tira os zeros das categorias
+   Suspeitos/Divergências/Saltos/LULC 11.
+7. O NDVI/EVI2 do ponto escolhido entra na mesma caixa dos gráficos
+   originais, abaixo de uso e cobertura. O checkbox
+   “NDVI/EVI2 na caixa de gráficos” liga/desliga.
+8. O gráfico de carbono inclui Col1 (1985–2021) e Col2.1 (1985–2023)
+   por padrão. O checkbox “Incluir Col1 e Col2.1 no gráfico de carbono”
+   liga/desliga essas duas séries sem refazer a seleção.
+   Col2.1 usa o asset público
+   collection2/mapbiomas_soil_collection2_soc_t_ha_000_030cm
+   (bandas prediction_1985–2023), pois o caminho collection2_1
+   informado não estava acessível.
+9. Marque “Tabela de covariáveis do ponto” para abrir, na mesma coluna
+   da esquerda e abaixo do NDVI, areia/silte/argila, elevação, declive,
+   CTI, SPI, rugosidade, desvio da elevação, Blacksoil, distâncias
+   (areia, rocha, água, áreas úmidas), grupo textural, LULC e bioma.
+   Desmarque para recolher.
+10. As camadas do dashboard são adicionadas por cima e não apagam as
+   camadas do script original. A cada seleção, a camada
+   “DASH · ponto selecionado” é recriada e contém apenas o ponto
+   escolhido (não os 3.000).
+
+Alternativa: dashboard_analise2.js
+  Só o painel + pontos embutidos, sem treinar o modelo e sem os layers
+  originais. Útil para inspecionar rapidamente, mas não preserva o
+  script.js original.
+
+COMO INCORPORAR OS 1.500 NOVOS (B)
+1. Rode script_aleatorios_1500_b.js no Code Editor (projeto cardosomvs).
+2. Baixe pontos_aleatorios_1500_b_series.csv para a pasta da análise 2.
+3. Rode: python juntar_series_3000.py
+4. Rode: python analisar_aleatorios.py pontos_aleatorios_3000_series.csv 3000
