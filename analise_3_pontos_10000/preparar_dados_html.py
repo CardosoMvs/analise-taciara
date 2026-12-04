@@ -199,7 +199,11 @@ for _, r in d.iterrows():
         "div_year": None if pd.isna(r.get("div_year")) else int(r.get("div_year")),
         "jump_year": None if pd.isna(r.get("jump_year")) else int(r.get("jump_year")),
         "jump_col": "" if pd.isna(r.get("jump_col")) else str(r.get("jump_col")),
-        "lulc": None if pd.isna(r.get("LULC_anom", r.get("LULC_2024"))) else int(r.get("LULC_anom", r.get("LULC_2024"))),
+        "lulc": None if pd.isna(
+            r.get("LULC_anom") if not pd.isna(r.get("LULC_anom")) else r.get("LULC_2024")
+        ) else int(
+            r.get("LULC_anom") if not pd.isna(r.get("LULC_anom")) else r.get("LULC_2024")
+        ),
         "cats": cats,
         "cov": cov,
         "series": series,

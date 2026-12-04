@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Carbono no solo 0–30 cm — explorador de pontos</title>
-<meta name="description" content="Explorador dos pontos aleatórios de carbono no solo (0–30 cm): filtros por estado, bioma e categoria; séries Col1, Col2, Col2.1, Col3, C4a e C4b; comparação entre anos.">
+<title>Carbono no solo 0–30 cm — 10.000 pontos</title>
+<meta name="description" content="Explorador dos 10.000 pontos aleatórios de carbono no solo (0–30 cm): filtros por estado, bioma e categoria; séries Col1, Col2, Col2.1, Col3 e C4b; comparação entre anos e entre coleções.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2300b894'/%3E%3Cpath d='M8 22c4-1 6-5 8-12 2 7 4 11 8 12' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
   :root{
@@ -191,9 +191,6 @@
       <div class="field"><label for="catSel">Categoria</label><select id="catSel"></select></div>
       <div class="field"><label for="ufSel">Estado</label><select id="ufSel"></select></div>
       <div class="field"><label for="bioSel">Bioma</label><select id="bioSel"></select></div>
-      <div class="field"><label for="orgSel">Origem</label>
-        <select id="orgSel"><option value="all">A + B</option><option value="A">A</option><option value="B">B</option></select>
-      </div>
       <div class="field"><label>Coleções</label><div class="checks" id="colChecks"></div></div>
       <button class="btn ghost" id="resetBtn" type="button">Limpar filtros</button>
       <p class="hint" id="fonteHint"></p>
@@ -211,6 +208,7 @@
       <p class="lede">Filtre por estado, bioma e categoria de anomalia; veja a série temporal das coleções,
         compare anos e leia as covariáveis de cada ponto. Anos sem dado aparecem como vazio — nunca como zero.</p>
       <div class="badges" id="badges"></div>
+      <p class="note">Anomalias calculadas entre <b>Col3</b> e <b>C4b</b>; LULC da coleção 10.1. Esta amostra não inclui C4a.</p>
     </header>
 
     <section class="kpis" id="kpis">
@@ -312,7 +310,7 @@
   const state = {
     meta: null, pontos: [], byPid: new Map(), rows: [],
     selPid: null, charts: {},
-    filt: {cat:"all", uf:"all", bioma:"all", origem:"all"},
+    filt: {cat:"all", uf:"all", bioma:"all"},
     cols: new Set(), dim:"uf", yearA:1985, yearB:2024, compCol:"Col3"
   };
 
@@ -373,7 +371,7 @@
       state.cols = new Set(state.meta.colecoes.map(c => c.id));
       state.yearA = state.meta.anos[0];
       state.yearB = state.meta.anos[state.meta.anos.length - 1];
-      state.compCol = state.meta.colecoes[0].id;
+      state.compCol = state.meta.colecoes.some(c => c.id === "Col3") ? "Col3" : state.meta.colecoes[0].id;
       state.pairA = state.meta.colecoes.some(c => c.id === "Col3")
         ? "Col3" : state.meta.colecoes[0].id;
       state.pairB = state.meta.colecoes.some(c => c.id === "C4b")
@@ -427,10 +425,9 @@
     $("#catSel").onchange = e => { state.filt.cat = e.target.value; applyFilters(); };
     $("#ufSel").onchange = e => { state.filt.uf = e.target.value; applyFilters(); };
     $("#bioSel").onchange = e => { state.filt.bioma = e.target.value; applyFilters(); };
-    $("#orgSel").onchange = e => { state.filt.origem = e.target.value; applyFilters(); };
     $("#resetBtn").onclick = () => {
-      state.filt = {cat:"all", uf:"all", bioma:"all", origem:"all"};
-      $("#catSel").value = "all"; $("#ufSel").value = "all"; $("#bioSel").value = "all"; $("#orgSel").value = "all";
+      state.filt = {cat:"all", uf:"all", bioma:"all"};
+      $("#catSel").value = "all"; $("#ufSel").value = "all"; $("#bioSel").value = "all";
       applyFilters();
     };
     $("#badges").innerHTML =
@@ -796,8 +793,7 @@
     return state.pontos.filter(p =>
       (f.cat === "all" || p.cats.includes(f.cat)) &&
       (f.uf === "all" || p.uf === f.uf) &&
-      (f.bioma === "all" || p.bioma === f.bioma) &&
-      (f.origem === "all" || p.origem === f.origem));
+      (f.bioma === "all" || p.bioma === f.bioma));
   }
 
   function applyFilters(){
@@ -941,7 +937,7 @@
       '<div style="display:flex;justify-content:space-between;gap:10px;align-items:baseline">' +
         '<div><b style="font-size:16px">' + esc(p.pid) + '</b>' +
         '<div class="muted" style="font-size:11.5px">' + esc(p.uf || "—") + ' · ' + esc(p.bioma || "—") +
-        ' · origem ' + esc(p.origem || "—") + '</div></div>' +
+        '</div></div>' +
         '<div style="text-align:right"><div style="font-size:10px;color:var(--muted)">score</div>' +
         '<b style="font-size:18px">' + fmt(p.score,1) + '</b></div>' +
       '</div>' +
@@ -1050,10 +1046,10 @@
 
   function baixarCsv(){
     const rows = state.rows;
-    const head = ["pid","lon","lat","uf","bioma","origem","score","max_div","max_jump",
+    const head = ["pid","lon","lat","uf","bioma","score","max_div","max_jump",
       "div_year","jump_year","jump_col","lulc","categorias"];
     const lines = [head.join(",")].concat(rows.map(p => [
-      p.pid, p.lon, p.lat, p.uf, p.bioma, p.origem, p.score, p.max_div, p.max_jump,
+      p.pid, p.lon, p.lat, p.uf, p.bioma, p.score, p.max_div, p.max_jump,
       p.div_year == null ? "" : p.div_year, p.jump_year == null ? "" : p.jump_year,
       p.jump_col, p.lulc == null ? "" : p.lulc, '"' + catNames(p) + '"'
     ].join(",")));
