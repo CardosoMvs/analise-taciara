@@ -44,6 +44,12 @@ CATS = [
     ("n11jump", "Saltos fora LULC11", "#e07b00"),
     ("n11l11", "LULC11 pontual fora", "#1f8d49"),
 ]
+LULC_COLECOES = [
+    ("LULC71", "LULC Col1 (7.1)", 1985, 2021),
+    ("LULC9", "LULC Col2/2.1 (9)", 1985, 2023),
+    ("LULC101", "LULC Col3 (10.1)", 1985, 2024),
+]
+
 COV = [
     ("sand_000_030cm", "Areia 0–30 (%)"),
     ("silt_000_030cm", "Silte 0–30 (%)"),
@@ -164,6 +170,15 @@ for _, r in d.iterrows():
         if pid in s:
             cats.append(k)
 
+    lulc_series = {}
+    for lid, _, _, _ in LULC_COLECOES:
+        if any(("%s_%d" % (lid, y)) in d.columns for y in YEARS):
+            vals = []
+            for y in YEARS:
+                v = r.get("%s_%d" % (lid, y))
+                vals.append(None if pd.isna(v) else int(v))
+            lulc_series[lid] = vals
+
     series = {}
     for c in colecoes:
         pref = c["id"]
@@ -207,6 +222,7 @@ for _, r in d.iterrows():
         "cats": cats,
         "cov": cov,
         "series": series,
+        "lulc_series": lulc_series,
     })
 
 presentes = {c for p in pontos for c in p["cats"]}
@@ -219,6 +235,7 @@ meta = {
     "colecoes": colecoes,
     "categorias": [{"id": i, "label": l, "cor": c} for i, l, c in cats_meta],
     "covariaveis": [{"id": k, "label": l} for k, l in COV],
+    "lulc_colecoes": [{"id": i, "label": l} for i, l, a, b in LULC_COLECOES],
     "fonte": SERIES.split("/")[-1],
 }
 with open(OUT, "w", encoding="utf-8") as f:

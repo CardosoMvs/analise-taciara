@@ -94,9 +94,11 @@ analise_3_pontos_10000/
   10.000 pontos aleatórios no Brasil (sorteio 2026), com
   Col1, Col2, Col2.1, Col3 e C4b, LULC de cada coleção,
   covariáveis estáticas e dinâmicas, e o explorador HTML.
-  - index.html: explorador (mapa, filtros, séries, perfil,
-    comparação de anos e comparação entre coleções com
-    dispersão, Bland–Altman, RMSE, viés e tabela de pares).
+  - index.html: explorador (mapa, filtros, perfil, série de
+    carbono ao lado do uso por coleção, comparação de anos,
+    comparação entre coleções com dispersão, Bland–Altman,
+    histograma de diferenças, RMSE, viés, CCC, LoA, P95 e
+    tabela de pares, e análise de consenso/outlier por coleção).
   - data/pontos.json, data/brasil.geojson
   - legendas LULC (PDFs): Coleções 7, 9, 10 e 11.
     O HTML usa os nomes da Coleção 10 para o campo LULC101,

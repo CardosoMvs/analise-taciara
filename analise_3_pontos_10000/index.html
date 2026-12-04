@@ -178,6 +178,7 @@
       <a href="#serie">Série</a>
       <a href="#comparar">Comparar anos</a>
       <a href="#colecoes">Coleções</a>
+      <a href="#consenso">Consenso</a>
       <a href="#tabela">Tabela</a>
     </nav>
     <button class="theme-btn" id="themeBtn" type="button" aria-label="Alternar tema">◐</button>
@@ -229,16 +230,27 @@
     </section>
 
     <div class="grid">
-      <section class="card" id="serie">
+      <section class="card span2" id="serie">
         <div class="card-head">
-          <div><h2>Série temporal do ponto</h2><p id="serieSub">Selecione um ponto no mapa ou na tabela.</p></div>
+          <div><h2>Série temporal e uso do ponto</h2><p id="serieSub">Selecione um ponto no mapa ou na tabela.</p></div>
         </div>
-        <div class="field" style="margin-bottom:8px"><label for="pontoSel">Ponto</label>
+        <div class="field" style="margin-bottom:8px;max-width:420px"><label for="pontoSel">Ponto</label>
           <select id="pontoSel"></select></div>
-        <div class="chart series" id="seriesChart"></div>
+        <div class="grid" style="gap:14px">
+          <div>
+            <p class="note" style="margin:0 0 4px">Carbono (t/ha)</p>
+            <div class="chart series" id="seriesChart"></div>
+          </div>
+          <div>
+            <p class="note" style="margin:0 0 4px">Uso por coleção (classe MapBiomas)</p>
+            <div class="chart series" id="lulcChart"></div>
+            <div class="chips" id="lulcLegend"></div>
+            <p class="note">Cada linha termina no fim do período da coleção. C4b não tem LULC própria nesta amostra.</p>
+          </div>
+        </div>
       </section>
 
-      <section class="card">
+      <section class="card span2">
         <div class="card-head"><div><h2>Perfil do ponto</h2><p>Atributos e covariáveis estáticas.</p></div></div>
         <div id="perfil"></div>
       </section>
@@ -274,11 +286,32 @@
         <div class="grid">
           <div class="chart compare" id="pairScatter"></div>
           <div class="chart compare" id="pairBland"></div>
+          <div class="chart compare" id="pairHist"></div>
+          <div class="chart compare" id="pairYearly"></div>
           <div class="chart compare" id="meanSeries"></div>
           <div class="chart compare" id="matrixRmse"></div>
           <div class="chart compare" id="matrixBias"></div>
         </div>
         <div class="table-wrap" style="margin-top:12px"><table id="pairTable"></table></div>
+      </section>
+
+      <section class="card span2" id="consenso">
+        <div class="card-head">
+          <div><h2>Consenso entre coleções</h2>
+          <p>Para cada ponto-ano, a referência é a mediana das coleções selecionadas. Mostra viés, instabilidade e qual coleção mais se afasta.</p></div>
+        </div>
+        <div class="controls">
+          <div class="field"><label for="consYear">Ano</label><select id="consYear"></select></div>
+          <div class="field"><label for="consDim">Contexto</label>
+            <select id="consDim"><option value="bioma">Bioma</option><option value="uf">Estado</option><option value="lulc">LULC</option></select></div>
+        </div>
+        <div class="grid">
+          <div class="chart compare" id="consBias"></div>
+          <div class="chart compare" id="consOutlier"></div>
+          <div class="chart compare" id="consTime"></div>
+          <div class="chart compare" id="consHeat"></div>
+        </div>
+        <div class="table-wrap" style="margin-top:12px"><table id="consTable"></table></div>
       </section>
 
       <section class="card span2">
@@ -382,19 +415,29 @@
         ? "C4b" : state.meta.colecoes[state.meta.colecoes.length - 1].id;
       state.pairYear = state.anoComum;
       state.pairColor = "bioma";
+      state.consYear = state.anoComum;
+      state.consDim = "bioma";
       echarts.registerMap("brasil", geo);
       setupFilters();
       setupControls();
       setupCollections();
+      setupConsensus();
       setupTheme();
       state.charts.map = echarts.init($("#mapChart"));
       state.charts.series = echarts.init($("#seriesChart"));
+      state.charts.lulc = echarts.init($("#lulcChart"));
       state.charts.compare = echarts.init($("#compareChart"));
       state.charts.pairScatter = echarts.init($("#pairScatter"));
       state.charts.pairBland = echarts.init($("#pairBland"));
+      state.charts.pairHist = echarts.init($("#pairHist"));
+      state.charts.pairYearly = echarts.init($("#pairYearly"));
       state.charts.meanSeries = echarts.init($("#meanSeries"));
       state.charts.matrixRmse = echarts.init($("#matrixRmse"));
       state.charts.matrixBias = echarts.init($("#matrixBias"));
+      state.charts.consBias = echarts.init($("#consBias"));
+      state.charts.consOutlier = echarts.init($("#consOutlier"));
+      state.charts.consTime = echarts.init($("#consTime"));
+      state.charts.consHeat = echarts.init($("#consHeat"));
       window.addEventListener("resize", () => Object.values(state.charts).forEach(c => c.resize()));
       applyFilters();
       setTimeout(() => Object.values(state.charts).forEach(c => c.resize()), 80);
@@ -426,7 +469,7 @@
       if (!e.target.matches("input[data-col]")) return;
       const id = e.target.dataset.col;
       if (e.target.checked) state.cols.add(id); else state.cols.delete(id);
-      renderSeries(); renderCompare(); renderCollections();
+      renderSeries(); renderCompare(); renderCollections(); renderConsensus();
     });
     $("#legend").innerHTML = m.categorias.map(c =>
       '<span><span class="swatch" style="background:' + c.cor + '"></span>' + esc(c.label) + '</span>').join("");
@@ -520,6 +563,16 @@
     50:"Restinga Herbácea", 62:"Algodão (beta)", 75:"Usina Fotovoltaica (beta)"
   };
 
+  const LULC_CORES = {
+    1:"#129912", 3:"#1f8d49", 4:"#7dc975", 5:"#04381d", 6:"#007785",
+    9:"#7a5900", 11:"#519799", 12:"#d6bc74", 14:"#ffefc3", 15:"#edde8e",
+    18:"#E974ED", 19:"#C27BA0", 20:"#db7093", 21:"#ffefc3", 23:"#ffa07a",
+    24:"#d4271e", 25:"#db4d4f", 29:"#ffaa5f", 30:"#9c0027", 32:"#fc8114",
+    33:"#2532e4", 35:"#9065d0", 36:"#d082de", 39:"#f5b3c8", 40:"#c71585",
+    41:"#f54ca9", 46:"#d68fe2", 47:"#9932cc", 48:"#e6ccff", 49:"#02d659",
+    50:"#ad5100", 62:"#ff69b4", 75:"#c12100"
+  };
+
   function setupCollections(){
     const opts = state.meta.colecoes.map(c =>
       '<option value="' + c.id + '">' + esc(c.label) + '</option>').join("");
@@ -540,6 +593,18 @@
     $("#pairColor").onchange = e => { state.pairColor = e.target.value; renderCollections(); };
   }
 
+  function setupConsensus(){
+    $("#consYear").innerHTML = '<option value="all">Todos os anos</option>' +
+      state.meta.anos.map(y => '<option value="' + y + '">' + y + '</option>').join("");
+    $("#consYear").value = String(state.consYear);
+    $("#consDim").value = state.consDim;
+    $("#consYear").onchange = e => {
+      state.consYear = e.target.value === "all" ? "all" : +e.target.value;
+      renderConsensus();
+    };
+    $("#consDim").onchange = e => { state.consDim = e.target.value; renderConsensus(); };
+  }
+
   function emptyChart(chart, msg){
     chart.setOption({...baseOpt(), title:{text:msg, left:"center", top:"45%",
       textStyle:{color:theme().sub, fontSize:12}}}, true);
@@ -550,27 +615,43 @@
       ? state.meta.anos.map((_, i) => i)
       : [state.yearIndex.get(+yearMode)];
     let n = 0, sx = 0, sy = 0, sxx = 0, syy = 0, sxy = 0, sabs = 0, sd = 0;
+    const absd = [];
     rows.forEach(p => {
       const aa = p.series[A], bb = p.series[B];
       if (!aa || !bb) return;
       idxs.forEach(i => {
         const a = aa[i], b = bb[i];
         if (a == null || b == null) return;
+        const d = b - a, ad = Math.abs(d);
         n++; sx += a; sy += b; sxx += a * a; syy += b * b; sxy += a * b;
-        sabs += Math.abs(b - a); sd += (b - a) * (b - a);
+        sabs += ad; sd += d * d; absd.push(ad);
       });
     });
-    if (n < 2) return {n, bias:null, rmse:null, mae:null, r:null, slope:null};
-    const cov = sxy / n - (sx / n) * (sy / n);
-    const va = sxx / n - (sx / n) ** 2;
-    const vb = syy / n - (sy / n) ** 2;
+    if (n < 2) return {n, bias:null, rmse:null, mae:null, r:null,
+                       slope:null, ccc:null, loa:null, p95:null,
+                       within10:null, within20:null};
+    const ma = sx / n, mb = sy / n;
+    const cov = sxy / n - ma * mb;
+    const va = sxx / n - ma * ma;
+    const vb = syy / n - mb * mb;
+    const bias = mb - ma;
+    const sdDiff = Math.sqrt(Math.max(0, (sd - n * bias * bias) / (n - 1)));
+    absd.sort((x, y) => x - y);
+    const p95 = absd[Math.min(n - 1, Math.floor(0.95 * (n - 1)))];
+    let w10 = 0, w20 = 0;
+    absd.forEach(v => { if (v <= 10) w10++; if (v <= 20) w20++; });
     return {
-      n,
-      bias: (sy - sx) / n,
+      n, bias,
       rmse: Math.sqrt(sd / n),
       mae: sabs / n,
       r: (va > 0 && vb > 0) ? cov / Math.sqrt(va * vb) : null,
-      slope: va > 0 ? cov / va : null
+      slope: va > 0 ? cov / va : null,
+      ccc: (va + vb + (ma - mb) * (ma - mb)) > 0
+        ? 2 * cov / (va + vb + (ma - mb) * (ma - mb)) : null,
+      loa: 1.96 * sdDiff,
+      p95,
+      within10: 100 * w10 / n,
+      within20: 100 * w20 / n
     };
   }
 
@@ -619,7 +700,7 @@
     const cols = state.meta.colecoes.filter(c => state.cols.has(c.id));
     state.metricCache = {};
     if (cols.length < 2) {
-      ["pairScatter", "pairBland", "meanSeries", "matrixRmse", "matrixBias"].forEach(id =>
+      ["pairScatter", "pairBland", "pairHist", "pairYearly", "meanSeries", "matrixRmse", "matrixBias"].forEach(id =>
         emptyChart(state.charts[id], "Selecione ao menos duas coleções"));
       $("#pairTable").innerHTML = "";
       return;
@@ -627,8 +708,62 @@
     renderMeanSeries(rows, cols);
     renderPairScatter(rows);
     renderPairBland(rows);
+    renderPairHist(rows);
+    renderPairYearly(rows);
     renderMatrices(rows, cols);
     renderPairTable(rows, cols);
+  }
+
+  function renderPairYearly(rows){
+    const chart = state.charts.pairYearly, t = theme();
+    const A = state.pairA, B = state.pairB;
+    const ca = colMeta(A), cb = colMeta(B);
+    const rmse = [], bias = [], ns = [];
+    state.meta.anos.forEach(y => {
+      const m = pairMetrics(rows, A, B, y);
+      rmse.push(m.n >= 2 ? m.rmse : null);
+      bias.push(m.n >= 2 ? m.bias : null);
+      ns.push(m.n);
+    });
+    if (!rmse.some(v => v != null)) {
+      emptyChart(chart, "Sem anos comuns para esse par");
+      return;
+    }
+    chart.setOption({
+      ...baseOpt(),
+      title:{text:"RMSE e viés por ano · " + ca.label + " × " + cb.label,
+        left:10, top:2, textStyle:{color:t.text, fontSize:12}},
+      grid:{left:50, right:54, top:38, bottom:34},
+      tooltip:{trigger:"axis", backgroundColor:t.area, borderColor:t.bd,
+        textStyle:{color:t.text, fontSize:12},
+        formatter:ps => {
+          const i = ps[0].dataIndex;
+          return "<b>" + state.meta.anos[i] + "</b> · n = " + ns[i] +
+            "<br>RMSE: " + (rmse[i] == null ? "—" : fmt1(rmse[i])) +
+            "<br>viés: " + (bias[i] == null ? "—" :
+              (bias[i] > 0 ? "+" : "") + fmt1(bias[i]));
+        }},
+      legend:{top:2, right:10, textStyle:{color:t.sub, fontSize:9}},
+      xAxis:{type:"category", data:state.meta.anos,
+        axisLabel:{color:t.sub, fontSize:9}, axisLine:{lineStyle:{color:t.grid}},
+        axisTick:{show:false}},
+      yAxis:[
+        {type:"value", name:"RMSE", nameTextStyle:{color:t.sub, fontSize:9},
+         axisLabel:{color:t.sub, fontSize:9}, splitLine:{lineStyle:{color:t.grid}}},
+        {type:"value", name:"viés", nameTextStyle:{color:t.sub, fontSize:9},
+         axisLabel:{color:t.sub, fontSize:9}, splitLine:{show:false}}
+      ],
+      series:[
+        {name:"RMSE", type:"line", connectNulls:false, showSymbol:false,
+         lineStyle:{width:2, color:"#257de0"}, itemStyle:{color:"#257de0"},
+         data:rmse},
+        {name:"viés B−A", type:"line", yAxisIndex:1, connectNulls:false,
+         showSymbol:false, lineStyle:{width:2, color:"#f47230", type:"dashed"},
+         itemStyle:{color:"#f47230"}, data:bias,
+         markLine:{silent:true, symbol:"none", label:{show:false},
+           data:[{yAxis:0, lineStyle:{color:t.bd, type:"dotted", width:1}}]}}
+      ]
+    }, true);
   }
 
   function renderMeanSeries(rows, cols){
@@ -738,6 +873,58 @@
     }, true);
   }
 
+  function renderPairHist(rows){
+    const chart = state.charts.pairHist, t = theme();
+    const A = state.pairA, B = state.pairB;
+    const ca = colMeta(A), cb = colMeta(B);
+    const pts = pairPoints(rows, A, B, state.pairYear, 20000);
+    if (!pts.length) { emptyChart(chart, "Sem dados para esse par/ano"); return; }
+    const diffs = pts.map(d => d.diff);
+    let lo = Math.min.apply(null, diffs), hi = Math.max.apply(null, diffs);
+    if (lo === hi) { lo -= 1; hi += 1; }
+    const nb = 32, w = (hi - lo) / nb;
+    const counts = new Array(nb).fill(0);
+    const centers = [];
+    for (let i = 0; i < nb; i++) centers.push(lo + w * (i + 0.5));
+    diffs.forEach(v => {
+      let i = Math.floor((v - lo) / w);
+      if (i < 0) i = 0; if (i >= nb) i = nb - 1;
+      counts[i]++;
+    });
+    const m = metricCached(rows, A, B, state.pairYear);
+    let zeroIdx = 0;
+    for (let i = 0; i < nb; i++) if (centers[i] <= 0) zeroIdx = i;
+    chart.setOption({
+      ...baseOpt(),
+      title:{text:"Distribuição de " + cb.label + " − " + ca.label,
+        subtext:"viés " + (m.bias == null ? "—" : (m.bias > 0 ? "+" : "") + fmt1(m.bias)) +
+          " · P95 |Δ| " + fmt1(m.p95),
+        left:10, top:2, textStyle:{color:t.text, fontSize:12},
+        subtextStyle:{color:t.sub, fontSize:9}},
+      grid:{left:48, right:18, top:54, bottom:46},
+      tooltip:{trigger:"axis", backgroundColor:t.area, borderColor:t.bd,
+        textStyle:{color:t.text, fontSize:12},
+        formatter:ps => {
+          const i = ps[0].dataIndex;
+          const a = lo + w * i, b = lo + w * (i + 1);
+          return "Δ " + fmt1(a) + " a " + fmt1(b) + " t/ha<br>n: " + counts[i];
+        }},
+      xAxis:{type:"category", data:centers.map(v => fmt1(v)),
+        axisLabel:{color:t.sub, fontSize:8, interval:3},
+        axisLine:{lineStyle:{color:t.grid}}, axisTick:{show:false},
+        name:"diferença (t/ha)", nameTextStyle:{color:t.sub, fontSize:9}},
+      yAxis:{type:"value", name:"contagem", nameTextStyle:{color:t.sub, fontSize:9},
+        axisLabel:{color:t.sub, fontSize:9}, splitLine:{lineStyle:{color:t.grid}}},
+      series:[{type:"bar", data:counts.map((v, i) => ({
+          value:v,
+          itemStyle:{color:centers[i] < 0 ? "#257de0" : (centers[i] > 0 ? "#d03535" : "#9aa4ad"),
+                     opacity:0.75}
+        })), barWidth:"82%",
+        markLine:{silent:true, symbol:"none", label:{show:false},
+          data:[{xAxis:zeroIdx, lineStyle:{color:t.bd, type:"dashed", width:1}}]}}]
+    }, true);
+  }
+
   function renderMatrices(rows, cols){
     const t = theme();
     const labels = cols.map(c => c.label);
@@ -796,15 +983,229 @@
     pairs.sort((x, y) => (x.rmse || 1e9) - (y.rmse || 1e9));
     const head = '<thead><tr><th>Par · ' + (state.pairYear === "all" ? "todos os anos" : state.pairYear) + '</th><th class="num">n</th><th class="num">Viés B−A</th>' +
       '<th class="num">MAE</th><th class="num">RMSE</th><th class="num">r</th>' +
-      '<th class="num">inclinação</th></tr></thead>';
+      '<th class="num">CCC</th><th class="num">P95 |Δ|</th>' +
+      '<th class="num">LoA</th><th class="num">% |Δ|≤10</th></tr></thead>';
     const body = pairs.map(p =>
       '<tr><td><b>' + esc(p.a) + ' × ' + esc(p.b) + '</b></td>' +
       '<td class="num">' + fmt(p.n) + '</td>' +
       '<td class="num">' + (p.bias == null ? "—" : (p.bias > 0 ? "+" : "") + fmt1(p.bias)) + '</td>' +
       '<td class="num">' + fmt1(p.mae) + '</td><td class="num">' + fmt1(p.rmse) + '</td>' +
       '<td class="num">' + (p.r == null ? "—" : fmt(p.r, 2)) + '</td>' +
-      '<td class="num">' + (p.slope == null ? "—" : fmt(p.slope, 2)) + '</td></tr>').join("");
+      '<td class="num">' + (p.ccc == null ? "—" : fmt(p.ccc, 2)) + '</td>' +
+      '<td class="num">' + (p.p95 == null ? "—" : fmt1(p.p95)) + '</td>' +
+      '<td class="num">' + (p.loa == null ? "—" : "±" + fmt1(p.loa)) + '</td>' +
+      '<td class="num">' + (p.within10 == null ? "—" : fmt1(p.within10) + "%") + '</td></tr>').join("");
     $("#pairTable").innerHTML = head + '<tbody>' + body + '</tbody>';
+  }
+
+  function consCtxKey(p){
+    if (state.consDim === "uf") return p.uf || "—";
+    if (state.consDim === "lulc") return p.lulc == null ? "—" : String(p.lulc);
+    return p.bioma || "—";
+  }
+
+  function consCtxLabel(k){
+    if (state.consDim === "lulc") {
+      return k + " — " + (LULC_NOMES[k] || ("Classe " + k));
+    }
+    return k;
+  }
+
+  function consensusStats(rows, cols, yearMode){
+    const ids = cols.map(c => c.id);
+    const st = {}, time = {}, ctx = {};
+    ids.forEach(id => {
+      st[id] = {n:0, bias:0, abs:0, sq:0, out:0, w10:0};
+      time[id] = {}; ctx[id] = {};
+    });
+    rows.forEach(p => {
+      state.meta.anos.forEach((y, yi) => {
+        const vals = [];
+        ids.forEach(id => {
+          const arr = p.series[id];
+          const v = arr ? arr[yi] : null;
+          if (v != null) vals.push({id, v});
+        });
+        if (vals.length < 2) return;
+        const sorted = vals.map(o => o.v).sort((a, b) => a - b);
+        const mid = sorted.length % 2
+          ? sorted[(sorted.length - 1) / 2]
+          : (sorted[sorted.length / 2 - 1] + sorted[sorted.length / 2]) / 2;
+        let maxAbs = 0;
+        vals.forEach(o => {
+          o.d = o.v - mid; o.ad = Math.abs(o.d);
+          if (o.ad > maxAbs) maxAbs = o.ad;
+        });
+        const use = yearMode === "all" || y === +yearMode;
+        vals.forEach(o => {
+          const id = o.id;
+          if (use) {
+            const a = st[id];
+            a.n++; a.bias += o.d; a.abs += o.ad; a.sq += o.d * o.d;
+            if (o.ad >= maxAbs - 1e-9) a.out++;
+            if (o.ad <= 10) a.w10++;
+          }
+          if (!time[id][y]) time[id][y] = {s:0, n:0};
+          time[id][y].s += o.d; time[id][y].n++;
+          if (use) {
+            const k = consCtxKey(p);
+            if (!ctx[id][k]) ctx[id][k] = {s:0, n:0};
+            ctx[id][k].s += o.d; ctx[id][k].n++;
+          }
+        });
+      });
+    });
+    return {st, time, ctx};
+  }
+
+  function renderConsensus(){
+    const charts = ["consBias", "consOutlier", "consTime", "consHeat"];
+    if (!state.charts.consBias) return;
+    const cols = state.meta.colecoes.filter(c => state.cols.has(c.id));
+    if (cols.length < 2) {
+      charts.forEach(id => emptyChart(state.charts[id], "Selecione ao menos duas coleções"));
+      $("#consTable").innerHTML = "";
+      return;
+    }
+    const t = theme();
+    const res = consensusStats(state.rows, cols, state.consYear);
+    const labels = cols.map(c => c.label);
+    const sufAno = state.consYear === "all" ? "todos os anos" : String(state.consYear);
+
+    const meanBias = cols.map(c => {
+      const a = res.st[c.id];
+      return a.n ? a.bias / a.n : null;
+    });
+    state.charts.consBias.setOption({
+      ...baseOpt(),
+      title:{text:"Viés vs consenso · " + sufAno, left:10, top:2,
+        textStyle:{color:t.text, fontSize:12}},
+      grid:{left:48, right:16, top:38, bottom:48},
+      tooltip:{trigger:"axis", backgroundColor:t.area, borderColor:t.bd,
+        textStyle:{color:t.text, fontSize:12},
+        formatter:ps => {
+          const c = cols[ps[0].dataIndex], a = res.st[c.id];
+          return "<b>" + c.label + "</b><br>viés: " +
+            (meanBias[ps[0].dataIndex] == null ? "—" :
+             (meanBias[ps[0].dataIndex] > 0 ? "+" : "") + fmt1(meanBias[ps[0].dataIndex])) +
+            " t/ha<br>n: " + fmt(a.n);
+        }},
+      xAxis:{type:"category", data:labels, axisLabel:{color:t.sub, fontSize:9, rotate:30},
+        axisLine:{lineStyle:{color:t.grid}}, axisTick:{show:false}},
+      yAxis:{type:"value", name:"t/ha", nameTextStyle:{color:t.sub, fontSize:9},
+        axisLabel:{color:t.sub, fontSize:9}, splitLine:{lineStyle:{color:t.grid}}},
+      series:[{type:"bar", barMaxWidth:26, data:meanBias.map((v, i) => ({
+          value:v, itemStyle:{color:cols[i].cor, opacity:0.85}})),
+        markLine:{silent:true, symbol:"none", label:{show:false},
+          data:[{yAxis:0, lineStyle:{color:t.bd, type:"dashed", width:1}}]}}]
+    }, true);
+
+    const outPct = cols.map(c => {
+      const a = res.st[c.id];
+      return a.n ? 100 * a.out / a.n : null;
+    });
+    state.charts.consOutlier.setOption({
+      ...baseOpt(),
+      title:{text:"% de vezes como mais distante do consenso", left:10, top:2,
+        textStyle:{color:t.text, fontSize:11}},
+      grid:{left:48, right:16, top:38, bottom:48},
+      tooltip:{trigger:"axis", backgroundColor:t.area, borderColor:t.bd,
+        textStyle:{color:t.text, fontSize:12},
+        formatter:ps => {
+          const i = ps[0].dataIndex, a = res.st[cols[i].id];
+          return "<b>" + cols[i].label + "</b><br>outlier: " +
+            fmt1(outPct[i]) + "%<br>" + fmt(a.out) + " de " + fmt(a.n);
+        }},
+      xAxis:{type:"category", data:labels, axisLabel:{color:t.sub, fontSize:9, rotate:30},
+        axisLine:{lineStyle:{color:t.grid}}, axisTick:{show:false}},
+      yAxis:{type:"value", name:"%", max:100, nameTextStyle:{color:t.sub, fontSize:9},
+        axisLabel:{color:t.sub, fontSize:9}, splitLine:{lineStyle:{color:t.grid}}},
+      series:[{type:"bar", barMaxWidth:26,
+        data:outPct.map((v, i) => ({value:v, itemStyle:{color:cols[i].cor, opacity:0.85}}))}]
+    }, true);
+
+    const timeSeries = cols.map(c => ({
+      name:c.label, type:"line", connectNulls:false, showSymbol:false,
+      lineStyle:{width:2, color:c.cor}, itemStyle:{color:c.cor},
+      data:state.meta.anos.map(y => {
+        const a = res.time[c.id][y];
+        return a && a.n ? a.s / a.n : null;
+      })
+    }));
+    state.charts.consTime.setOption({
+      ...baseOpt(),
+      title:{text:"Viés médio vs consenso por ano", left:10, top:2,
+        textStyle:{color:t.text, fontSize:12}},
+      grid:{left:48, right:18, top:38, bottom:34},
+      tooltip:{trigger:"axis", backgroundColor:t.area, borderColor:t.bd,
+        textStyle:{color:t.text, fontSize:12},
+        valueFormatter:v => v == null ? "sem dado" : fmt1(v) + " t/ha"},
+      legend:{top:2, right:10, textStyle:{color:t.sub, fontSize:9}},
+      xAxis:{type:"category", data:state.meta.anos, axisLabel:{color:t.sub, fontSize:9},
+        axisLine:{lineStyle:{color:t.grid}}, axisTick:{show:false}},
+      yAxis:{type:"value", name:"t/ha", nameTextStyle:{color:t.sub, fontSize:9},
+        axisLabel:{color:t.sub, fontSize:9}, splitLine:{lineStyle:{color:t.grid}}},
+      series:timeSeries
+    }, true);
+
+    const keys = new Set();
+    cols.forEach(c => Object.keys(res.ctx[c.id]).forEach(k => keys.add(k)));
+    const keyTotals = [...keys].map(k => ({
+      k, n: cols.reduce((s, c) => s + ((res.ctx[c.id][k] || {}).n || 0), 0)
+    })).sort((a, b) => b.n - a.n).slice(0, 12);
+    const xs = keyTotals.map(o => o.k);
+    const heat = [];
+    let maxD = 0;
+    cols.forEach((c, yi) => {
+      xs.forEach((k, xi) => {
+        const a = res.ctx[c.id][k];
+        if (!a || !a.n) return;
+        const d = a.s / a.n;
+        heat.push([xi, yi, d]);
+        maxD = Math.max(maxD, Math.abs(d));
+      });
+    });
+    if (!heat.length) {
+      emptyChart(state.charts.consHeat, "Sem dados no contexto");
+    } else {
+      state.charts.consHeat.setOption({
+        ...baseOpt(),
+        title:{text:"Viés vs consenso por " +
+          (state.consDim === "uf" ? "estado" : state.consDim === "lulc" ? "LULC" : "bioma"),
+          left:10, top:2, textStyle:{color:t.text, fontSize:12}},
+        grid:{left:66, right:18, top:38, bottom:58},
+        tooltip:{backgroundColor:t.area, borderColor:t.bd, textStyle:{color:t.text, fontSize:11},
+          formatter:p => consCtxLabel(xs[p.value[0]]) + "<br>" + labels[p.value[1]] +
+            "<br>" + (p.value[2] > 0 ? "+" : "") + fmt1(p.value[2]) + " t/ha"},
+        xAxis:{type:"category", data:xs.map(consCtxLabel),
+          axisLabel:{color:t.sub, fontSize:8, rotate:35},
+          axisLine:{lineStyle:{color:t.grid}}, splitArea:{show:true}},
+        yAxis:{type:"category", data:labels, axisLabel:{color:t.sub, fontSize:9},
+          axisLine:{lineStyle:{color:t.grid}}, splitArea:{show:true}},
+        visualMap:{min:-Math.max(maxD, 1), max:Math.max(maxD, 1),
+          orient:"horizontal", left:"center", bottom:0, calculable:false,
+          textStyle:{color:t.sub, fontSize:9},
+          inRange:{color:["#2166ac", "#f7f7f7", "#b2182b"]}},
+        series:[{type:"heatmap", data:heat,
+          label:{show:true, fontSize:8, color:t.text,
+            formatter:p => (p.value[2] > 0 ? "+" : "") + fmt1(p.value[2])}}]
+      }, true);
+    }
+
+    const head = '<thead><tr><th>Coleção</th><th class="num">n</th>' +
+      '<th class="num">Viés</th><th class="num">MAE</th><th class="num">RMSE</th>' +
+      '<th class="num">outlier</th><th class="num">% |Δ|≤10</th></tr></thead>';
+    const body = cols.map(c => {
+      const a = res.st[c.id];
+      return '<tr><td><b style="color:' + c.cor + '">' + esc(c.label) + '</b></td>' +
+        '<td class="num">' + fmt(a.n) + '</td>' +
+        '<td class="num">' + (a.n ? (a.bias / a.n > 0 ? "+" : "") + fmt1(a.bias / a.n) : "—") + '</td>' +
+        '<td class="num">' + (a.n ? fmt1(a.abs / a.n) : "—") + '</td>' +
+        '<td class="num">' + (a.n ? fmt1(Math.sqrt(a.sq / a.n)) : "—") + '</td>' +
+        '<td class="num">' + (a.n ? fmt1(100 * a.out / a.n) + "%" : "—") + '</td>' +
+        '<td class="num">' + (a.n ? fmt1(100 * a.w10 / a.n) + "%" : "—") + '</td></tr>';
+    }).join("");
+    $("#consTable").innerHTML = head + '<tbody>' + body + '</tbody>';
   }
 
   function setupTheme(){
@@ -847,6 +1248,7 @@
     renderProfile();
     renderCompare();
     renderCollections();
+    renderConsensus();
     renderTable(rows);
     if (state.selPid) $("#pontoSel").value = state.selPid;
     setTimeout(() => Object.values(state.charts).forEach(c => c.resize()), 30);
@@ -931,6 +1333,7 @@
     $("#serieSub").textContent = p
       ? p.pid + " · " + (p.uf || "—") + " · " + (p.bioma || "—")
       : "Selecione um ponto no mapa ou na tabela.";
+    renderLulc(p);
     if (!p || !cols.length) {
       chart.setOption({...baseOpt(), title:{text:"Sem ponto ou coleção selecionada", left:"center", top:"45%",
         textStyle:{color:theme().sub, fontSize:12}}}, true);
@@ -955,6 +1358,65 @@
         axisLabel:{color:t.sub, fontSize:10}, splitLine:{lineStyle:{color:t.grid}}},
       series:series
     }, true);
+  }
+
+  function renderLulc(p){
+    const chart = state.charts.lulc;
+    const leg = $("#lulcLegend");
+    if (!chart) return;
+    if (!p || !p.lulc_series) {
+      emptyChart(chart, "Sem dados de uso para este ponto");
+      if (leg) leg.innerHTML = "";
+      return;
+    }
+    const t = theme();
+    const cols = (state.meta.lulc_colecoes || [
+      {id:"LULC71", label:"LULC Col1 (7.1)"},
+      {id:"LULC9", label:"LULC Col2/2.1 (9)"},
+      {id:"LULC101", label:"LULC Col3 (10.1)"}
+    ]).filter(c => p.lulc_series[c.id]);
+    const anos = state.meta.anos;
+    const data = [];
+    const usados = new Set();
+    cols.forEach((c, yi) => {
+      anos.forEach((y, xi) => {
+        const v = p.lulc_series[c.id][xi];
+        if (v == null) return;
+        data.push({value:[xi, yi, v],
+          itemStyle:{color:LULC_CORES[v] || "#9aa4ad",
+                     borderColor:t.area, borderWidth:0.7}});
+        usados.add(v);
+      });
+    });
+    if (!data.length) {
+      emptyChart(chart, "Sem dados de uso para este ponto");
+      if (leg) leg.innerHTML = "";
+      return;
+    }
+    chart.setOption({
+      ...baseOpt(),
+      grid:{left:118, right:12, top:8, bottom:30},
+      tooltip:{backgroundColor:t.area, borderColor:t.bd,
+        textStyle:{color:t.text, fontSize:11},
+        formatter:q => {
+          const c = cols[q.value[1]];
+          return "<b>" + esc(c.label) + "</b> · " + anos[q.value[0]] +
+            "<br>" + q.value[2] + " — " +
+            esc(LULC_NOMES[q.value[2]] || ("Classe " + q.value[2]));
+        }},
+      xAxis:{type:"category", data:anos,
+        axisLabel:{color:t.sub, fontSize:8, interval:4},
+        axisLine:{lineStyle:{color:t.grid}}, axisTick:{show:false}},
+      yAxis:{type:"category", data:cols.map(c => c.label),
+        axisLabel:{color:t.sub, fontSize:9},
+        axisLine:{lineStyle:{color:t.grid}}, splitArea:{show:false}},
+      series:[{type:"heatmap", data,
+        emphasis:{itemStyle:{borderColor:t.text, borderWidth:1}}}]
+    }, true);
+    leg.innerHTML = [...usados].sort((a, b) => a - b).map(v =>
+      '<span class="chip" title="' + esc(LULC_NOMES[v] || ("Classe " + v)) + '">' +
+      '<span class="swatch" style="background:' + (LULC_CORES[v] || "#9aa4ad") + '"></span>' +
+      ' ' + v + ' — ' + esc(LULC_NOMES[v] || ("Classe " + v)) + '</span>').join("");
   }
 
   function renderProfile(){
@@ -1098,7 +1560,7 @@
   }
 
   function refreshCharts(){
-    renderMap(state.rows); renderSeries(); renderCompare(); renderCollections();
+    renderMap(state.rows); renderSeries(); renderCompare(); renderCollections(); renderConsensus(); renderConsensus();
   }
 
   init();
