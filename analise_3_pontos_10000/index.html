@@ -123,7 +123,7 @@
   .map-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
   .map-tools label{font-size:10px;color:var(--muted);display:flex;gap:4px;align-items:center}
   .map-tools select{width:auto;padding:5px 7px;font-size:11.5px}
-  .chart.series{height:330px}
+  .chart.series{height:470px}
   .chart.compare{height:340px}
   .controls{display:flex;flex-wrap:wrap;gap:8px;align-items:end;margin-bottom:10px}
   .controls .field{margin:0;min-width:110px;flex:1 1 110px}
@@ -257,8 +257,12 @@
         <div class="card-head">
           <div><h2>Série temporal e uso do ponto</h2><p id="serieSub">Selecione um ponto no mapa ou na tabela.</p></div>
         </div>
-        <div class="field" style="margin-bottom:8px;max-width:420px"><label for="pontoSel">Ponto</label>
-          <select id="pontoSel"></select></div>
+        <div class="controls">
+          <div class="field" style="max-width:420px"><label for="pontoSel">Ponto</label>
+            <select id="pontoSel"></select></div>
+          <div class="field" style="max-width:280px"><label for="serieCol">Coleção em destaque</label>
+            <select id="serieCol"></select></div>
+        </div>
         <div class="grid" style="gap:14px">
           <div>
             <p class="note" style="margin:0 0 4px">Carbono (t/ha)</p>
@@ -268,10 +272,10 @@
             <p class="note" style="margin:0 0 4px">Uso por coleção (classe MapBiomas)</p>
             <div class="chart series" id="lulcChart"></div>
             <div class="chips" id="lulcLegend"></div>
-            <p class="note">Cada linha termina no fim do período da coleção. C4b usa a LULC da coleção 11.</p>
+            <p class="note">Cada linha termina no fim do período da coleção. C4b usa a LULC da coleção 11. Marcadores levemente deslocados e traços alternados para mostrar coleções sobrepostas.</p>
           </div>
         </div>
-        <p class="note" style="margin:8px 0 4px">Linhas verticais no gráfico de carbono = mudança de uso (LULC 11).</p>
+        <p class="note" id="lulcEventoNote" style="margin:8px 0 4px">Linhas verticais no gráfico de carbono = mudança de uso.</p>
         <div class="table-wrap" style="max-height:220px"><table id="eventos"></table></div>
       </section>
 
@@ -444,12 +448,14 @@
       state.consDim = "bioma";
       state.mapColor = "cat";
       state.mapSize = "anomalia";
+      state.serieCol = "all";
       echarts.registerMap("brasil", geo);
       setupFilters();
       setupControls();
       setupCollections();
       setupConsensus();
       setupMapControls();
+      setupSerieControls();
       setupTheme();
       state.charts.map = echarts.init($("#mapChart"));
       state.charts.series = echarts.init($("#seriesChart"));
@@ -592,7 +598,7 @@
   };
 
   const LULC_LINHA_CORES = {
-    LULC71:"#8e44ad", LULC9:"#e67e22", LULC101:"#257de0", LULC11:"#00b894"
+    LULC71:"#4a148c", LULC9:"#e67e22", LULC101:"#257de0", LULC11:"#00b894"
   };
 
   const LULC_CORES = {
@@ -635,6 +641,14 @@
       renderConsensus();
     };
     $("#consDim").onchange = e => { state.consDim = e.target.value; renderConsensus(); };
+  }
+
+  function setupSerieControls(){
+    $("#serieCol").innerHTML = '<option value="all">Todas as coleções</option>' +
+      state.meta.colecoes.map(c =>
+        '<option value="' + c.id + '">' + esc(c.label) + '</option>').join("");
+    $("#serieCol").value = state.serieCol;
+    $("#serieCol").onchange = e => { state.serieCol = e.target.value; renderSeries(); };
   }
 
   function setupMapControls(){
@@ -1419,12 +1433,15 @@
   function renderSeries(){
     const chart = state.charts.series; if (!chart) return;
     const p = state.byPid.get(state.selPid);
-    const cols = state.meta.colecoes.filter(c => state.cols.has(c.id));
-    $("#serieSub").textContent = p
+    const colsAll = state.meta.colecoes.filter(c => state.cols.has(c.id));
+    const cols = state.serieCol === "all" ? colsAll
+      : state.meta.colecoes.filter(c => c.id === state.serieCol);
+    $("#serieSub").textContent = (p
       ? p.pid + " · " + (p.uf || "—") + " · " + (p.bioma || "—")
-      : "Selecione um ponto no mapa ou na tabela.";
-    renderLulc(p);
-    renderEventos(p);
+      : "Selecione um ponto no mapa ou na tabela.") +
+      (state.serieCol === "all" ? "" : " · destaque: " + colMeta(state.serieCol).label);
+    renderLulc(p, state.serieCol);
+    renderEventos(p, state.serieCol);
     if (!p || !cols.length) {
       chart.setOption({...baseOpt(), title:{text:"Sem ponto ou coleção selecionada", left:"center", top:"45%",
         textStyle:{color:theme().sub, fontSize:12}}}, true);
@@ -1433,7 +1450,8 @@
     const t = theme();
     const series = cols.map(c => ({
       name:c.label, type:"line", smooth:false, connectNulls:false, showSymbol:true,
-      symbolSize:4, lineStyle:{width:2, color:c.cor}, itemStyle:{color:c.cor},
+      symbolSize:4, lineStyle:{width:2.4, color:c.cor,
+        type:c.id === "Col21" ? "dashed" : "solid"}, itemStyle:{color:c.cor},
       data:p.series[c.id] || []
     }));
     const ev = lulcChanges(p);
@@ -1446,20 +1464,20 @@
     }
     chart.setOption({
       ...baseOpt(),
-      grid:{left:48, right:160, top:38, bottom:34},
+      grid:{left:56, right:170, top:48, bottom:42},
       tooltip:{trigger:"axis", backgroundColor:t.area, borderColor:t.bd,
-        textStyle:{color:t.text, fontSize:12},
+        textStyle:{color:t.text, fontSize:13},
         valueFormatter:v => v == null ? "sem dado" : fmt1(v) + " t/ha"},
-      legend:{top:4, textStyle:{color:t.sub}},
-      xAxis:{type:"category", data:state.meta.anos, axisLabel:{color:t.sub, fontSize:9, interval:4},
+      legend:{top:6, textStyle:{color:t.sub, fontSize:11.5}},
+      xAxis:{type:"category", data:state.meta.anos, axisLabel:{color:t.sub, fontSize:11, interval:4},
         axisLine:{lineStyle:{color:t.grid}}, axisTick:{show:false}},
-      yAxis:{type:"value", name:"t/ha", nameTextStyle:{color:t.sub, fontSize:10},
-        axisLabel:{color:t.sub, fontSize:10}, splitLine:{lineStyle:{color:t.grid}}},
+      yAxis:{type:"value", name:"t/ha", nameTextStyle:{color:t.sub, fontSize:11},
+        axisLabel:{color:t.sub, fontSize:11}, splitLine:{lineStyle:{color:t.grid}}},
       series:series
     }, true);
   }
 
-  function renderLulc(p){
+  function renderLulc(p, selCol){
     const chart = state.charts.lulc;
     const leg = $("#lulcLegend");
     if (!chart) return;
@@ -1469,12 +1487,15 @@
       return;
     }
     const t = theme();
+    const mapa = {Col1:"LULC71", Col2:"LULC9", Col21:"LULC9",
+                  Col3:"LULC101", C4b:"LULC11"};
+    const wanted = (selCol && selCol !== "all") ? mapa[selCol] : null;
     const cols = (state.meta.lulc_colecoes || [
       {id:"LULC71", label:"LULC Col1 (7.1)"},
       {id:"LULC9", label:"LULC Col2/2.1 (9)"},
       {id:"LULC101", label:"LULC Col3 (10.1)"},
       {id:"LULC11", label:"LULC C4b (11)"}
-    ]).filter(c => p.lulc_series[c.id]);
+    ]).filter(c => p.lulc_series[c.id] && (!wanted || c.id === wanted));
     const anos = state.meta.anos;
     const classes = new Set();
     cols.forEach(c => p.lulc_series[c.id].forEach(v => {
@@ -1491,37 +1512,45 @@
       rich["q" + code] = {color:LULC_CORES[code] || t.sub, fontSize:11};
       rich["t" + code] = {color:t.sub, fontSize:9.5};
     });
-    const series = cols.map(c => ({
+    const offsPx = cols.length > 1
+      ? cols.map((c, i) => (i - (cols.length - 1) / 2) * 5)
+      : [0];
+    const series = cols.map((c, ci) => ({
       name:c.label, type:"line", step:"end", connectNulls:false,
-      showSymbol:false, lineStyle:{width:2.2,
+      showSymbol:true, symbol:"circle", symbolSize:5,
+      symbolOffset:[0, offsPx[ci]],
+      lineStyle:{width:2.2,
+        type:ci % 2 ? "dashed" : "solid",
         color:LULC_LINHA_CORES[c.id] || "#666"},
       itemStyle:{color:LULC_LINHA_CORES[c.id] || "#666"},
       data:p.lulc_series[c.id].map(v => v == null ? null : ord.indexOf(v))
     }));
     chart.setOption({
       ...baseOpt(),
-      grid:{left:48, right:160, top:38, bottom:34},
+      grid:{left:56, right:180, top:48, bottom:42},
       tooltip:{trigger:"axis", backgroundColor:t.area, borderColor:t.bd,
-        textStyle:{color:t.text, fontSize:11},
+        textStyle:{color:t.text, fontSize:13},
         formatter:ps => {
           const y = ps[0].dataIndex;
           return "<b>" + anos[y] + "</b><br>" + ps.map(q => {
-            const v = q.value;
-            if (v == null) return "";
-            const code = ord[v];
+            if (q.value == null) return "";
+            const code = ord[q.value];
             return esc(q.seriesName) + ": " + code + " — " +
               esc(LULC_NOMES[code] || ("Classe " + code));
           }).filter(Boolean).join("<br>");
         }},
-      legend:{top:2, right:8, textStyle:{color:t.sub, fontSize:9}},
+      legend:{top:6, right:8, textStyle:{color:t.sub, fontSize:11.5}},
       xAxis:{type:"category", data:anos,
-        axisLabel:{color:t.sub, fontSize:9, interval:4},
+        axisLabel:{color:t.sub, fontSize:11, interval:4},
         axisLine:{lineStyle:{color:t.grid}}, axisTick:{show:false}},
-      yAxis:{type:"category", data:ord.map(v => v + " — " + (LULC_NOMES[v] || ("Classe " + v))),
+      yAxis:{type:"category",
+        data:ord.map(v => v + " — " + (LULC_NOMES[v] || ("Classe " + v))),
         position:"right",
-        axisLabel:{width:150, overflow:"truncate", rich,
-          formatter:v => { const code = parseInt(v, 10);
-            return "{q" + code + "|■}{t" + code + "| " + v + "}"; }},
+        axisLabel:{width:170, fontSize:11, overflow:"truncate", rich,
+          formatter:v => {
+            const code = parseInt(v, 10);
+            return "{q" + code + "|■}{t" + code + "| " + v + "}";
+          }},
         axisLine:{lineStyle:{color:t.grid}}, splitLine:{show:false}},
       series:series
     }, true);
@@ -1534,10 +1563,14 @@
     }
   }
 
-  function lulcChanges(p){
+  function lulcChanges(p, selCol){
     if (!p || !p.lulc_series) return [];
-    const id = p.lulc_series.LULC11 ? "LULC11" :
-      (p.lulc_series.LULC101 ? "LULC101" : null);
+    const mapa = {Col1:"LULC71", Col2:"LULC9", Col21:"LULC9",
+                  Col3:"LULC101", C4b:"LULC11"};
+    const id = (selCol && selCol !== "all" && p.lulc_series[mapa[selCol]])
+      ? mapa[selCol]
+      : (p.lulc_series.LULC11 ? "LULC11" :
+        (p.lulc_series.LULC101 ? "LULC101" : null));
     if (!id) return [];
     const arr = p.lulc_series[id];
     const out = [];
@@ -1556,10 +1589,22 @@
     return (a == null || b == null) ? null : a - b;
   }
 
-  function renderEventos(p){
+  function renderEventos(p, selCol){
     const box = $("#eventos");
     if (!box) return;
-    const ev = lulcChanges(p);
+    const ev = lulcChanges(p, selCol);
+    const mapa = {Col1:"LULC71", Col2:"LULC9", Col21:"LULC9",
+                  Col3:"LULC101", C4b:"LULC11"};
+    const selLid = (selCol && selCol !== "all" && p.lulc_series &&
+                    p.lulc_series[mapa[selCol]]) ? mapa[selCol]
+      : (p.lulc_series && p.lulc_series.LULC11 ? "LULC11" : "LULC101");
+    const lid = ev.length ? ev[0].id : selLid;
+    const nota = $("#lulcEventoNote");
+    if (nota) {
+      const lab = (state.meta.lulc_colecoes || []).find(c => c.id === lid);
+      nota.textContent = "Linhas verticais no gráfico de carbono = mudança de uso (" +
+        (lab ? lab.label : lid) + ").";
+    }
     if (!p || !ev.length) {
       box.innerHTML = '<div class="empty" style="padding:10px">Sem mudança de uso para este ponto.</div>';
       return;
