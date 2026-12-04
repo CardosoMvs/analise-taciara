@@ -26,11 +26,11 @@ YEARS = list(range(1985, 2026))
 
 COLECOES = [
     ("Col1", "Col1", "#8e44ad"),
-    ("Col2", "Col2", "#d35400"),
-    ("Col21", "Col2.1", "#16a085"),
-    ("Col3", "Col3", "#257de0"),
+    ("Col2", "Col2", "#257de0"),
+    ("Col21", "Col2.1", "#00a65a"),
+    ("Col3", "Col3", "#e67e22"),
     ("C4a", "C4a", "#f47230"),
-    ("C4b", "C4b", "#00b894"),
+    ("C4b", "C4b", "#e91e63"),
 ]
 CATS = [
     ("sus", "Suspeitos", "#d03535"),
