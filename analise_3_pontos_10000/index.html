@@ -120,6 +120,9 @@
   .card-head p{margin:3px 0 0;font-size:11.5px;color:var(--text-2)}
   .chart{width:100%;min-width:0;height:380px;overflow:hidden}
   .chart.map{height:460px}
+  .map-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .map-tools label{font-size:10px;color:var(--muted);display:flex;gap:4px;align-items:center}
+  .map-tools select{width:auto;padding:5px 7px;font-size:11.5px}
   .chart.series{height:330px}
   .chart.compare{height:340px}
   .controls{display:flex;flex-wrap:wrap;gap:8px;align-items:end;margin-bottom:10px}
@@ -223,8 +226,28 @@
 
     <section class="card" id="mapa">
       <div class="card-head">
-        <div><h2>Mapa dos pontos</h2><p>Clique em um ponto para ver a série e o perfil. Cores = categoria principal.</p></div>
-        <button class="btn" id="csvPtsBtn" type="button">Baixar CSV filtrado</button>
+        <div><h2>Mapa dos pontos</h2><p>Clique em um ponto para ver a série e o perfil. Ajuste cor e tamanho abaixo.</p></div>
+        <div class="map-tools">
+          <label>Cor
+            <select id="mapColor">
+              <option value="cat">Categoria</option>
+              <option value="lulc">LULC</option>
+              <option value="bioma">Bioma</option>
+              <option value="uf">Estado</option>
+              <option value="score">Score</option>
+              <option value="div">Divergência máx.</option>
+            </select>
+          </label>
+          <label>Tamanho
+            <select id="mapSize">
+              <option value="anomalia">Anomalia</option>
+              <option value="fixo">Fixo</option>
+              <option value="score">Score</option>
+              <option value="div">Divergência</option>
+            </select>
+          </label>
+          <button class="btn" id="csvPtsBtn" type="button">Baixar CSV filtrado</button>
+        </div>
       </div>
       <div class="chart map" id="mapChart"></div>
     </section>
@@ -417,11 +440,14 @@
       state.pairColor = "bioma";
       state.consYear = state.anoComum;
       state.consDim = "bioma";
+      state.mapColor = "cat";
+      state.mapSize = "anomalia";
       echarts.registerMap("brasil", geo);
       setupFilters();
       setupControls();
       setupCollections();
       setupConsensus();
+      setupMapControls();
       setupTheme();
       state.charts.map = echarts.init($("#mapChart"));
       state.charts.series = echarts.init($("#seriesChart"));
@@ -603,6 +629,13 @@
       renderConsensus();
     };
     $("#consDim").onchange = e => { state.consDim = e.target.value; renderConsensus(); };
+  }
+
+  function setupMapControls(){
+    $("#mapColor").value = state.mapColor;
+    $("#mapSize").value = state.mapSize;
+    $("#mapColor").onchange = e => { state.mapColor = e.target.value; renderMap(state.rows); };
+    $("#mapSize").onchange = e => { state.mapSize = e.target.value; renderMap(state.rows); };
   }
 
   function emptyChart(chart, msg){
@@ -1264,16 +1297,71 @@
     $("#kDiv").textContent = divs.length ? fmt1(divs.reduce((a,b)=>a+b,0)/divs.length) : "—";
   }
 
+  function gradColor(v, lo, hi){
+    if (lo == null || hi == null || hi <= lo) return "#257de0";
+    const t = Math.max(0, Math.min(1, (v - lo) / (hi - lo)));
+    const stops = [[238,244,253],[157,200,247],[37,125,224],[14,61,126]];
+    const pos = t * (stops.length - 1);
+    const i = Math.min(stops.length - 2, Math.floor(pos));
+    const f = pos - i;
+    const a = stops[i], b = stops[i + 1];
+    return "rgb(" + Math.round(a[0] + (b[0]-a[0])*f) + "," +
+      Math.round(a[1] + (b[1]-a[1])*f) + "," +
+      Math.round(a[2] + (b[2]-a[2])*f) + ")";
+  }
+
   function renderMap(rows){
     const chart = state.charts.map; if (!chart) return;
     const t = theme();
-    const semAnom = rows.filter(p => !p.cats.length).length;
+    const mode = state.mapColor;
+    const scores = rows.map(p => p.score).filter(v => v != null);
+    const divs = rows.map(p => p.max_div).filter(v => v != null);
+    const p95 = arr => {
+      if (!arr.length) return 1;
+      const a = arr.slice().sort((x, y) => x - y);
+      return a[Math.floor(0.95 * (a.length - 1))] || 1;
+    };
+    const sMin = 0;
+    const sMax = Math.max(1, p95(scores));
+    const dMin = 0;
+    const dMax = Math.max(1, p95(divs));
+
+    function colorFor(p){
+      if (mode === "lulc") return LULC_CORES[p.lulc] || "#9aa4ad";
+      if (mode === "bioma" || mode === "uf") return groupColor(p, mode);
+      if (mode === "score") return gradColor(p.score || 0, sMin, sMax);
+      if (mode === "div") return gradColor(p.max_div || 0, dMin, dMax);
+      return pontoColor(p);
+    }
+    function tipFor(p){
+      if (mode === "lulc") return p.lulc == null ? "LULC: —" :
+        "LULC: " + p.lulc + " — " + (LULC_NOMES[p.lulc] || ("Classe " + p.lulc));
+      if (mode === "bioma") return "Bioma: " + (p.bioma || "—");
+      if (mode === "uf") return "Estado: " + (p.uf || "—");
+      if (mode === "score") return "Score: " + fmt(p.score, 1);
+      if (mode === "div") return "Divergência máx.: " + fmt(p.max_div, 1) + " t/ha";
+      return catNames(p);
+    }
+    function sizeFor(p){
+      if (state.mapSize === "fixo") return rows.length > 5000 ? 3 : 4.5;
+      if (state.mapSize === "score") {
+        return 2 + 6 * Math.max(0, Math.min(1, (p.score || 0) / (sMax || 1)));
+      }
+      if (state.mapSize === "div") {
+        return 2 + 6 * Math.max(0, Math.min(1, (p.max_div || 0) / (dMax || 1)));
+      }
+      return p.cats.length ? (rows.length > 5000 ? 5 : 6)
+                           : (rows.length > 5000 ? 2.2 : 3.5);
+    }
+
     const data = rows.map(p => ({
       value:[p.lon, p.lat], pid:p.pid, uf:p.uf, bioma:p.bioma,
       score:p.score, max_div:p.max_div, cats:catNames(p),
-      itemStyle:{color:pontoColor(p),
-                 opacity:p.cats.length ? 0.88 : (rows.length > 5000 ? 0.28 : 0.55),
-                 borderColor:"transparent"}
+      tip:tipFor(p), size:sizeFor(p),
+      itemStyle:{color:colorFor(p),
+                 opacity:p.cats.length ? 0.88 : (rows.length > 5000 ? 0.30 : 0.55),
+                 borderColor:mode === "lulc" ? t.bd : "transparent",
+                 borderWidth:mode === "lulc" ? 0.5 : 0}
     }));
     const sel = state.byPid.get(state.selPid);
     chart.setOption({
@@ -1283,23 +1371,19 @@
         formatter: p => {
           const d = p.data || {};
           return "<b>" + esc(d.pid || "") + "</b> · " + esc(d.uf || "") + " · " + esc(d.bioma || "") +
-            "<br>score: " + fmt(d.score,1) + " · div. máx.: " + fmt(d.max_div,0) + " t/ha" +
-            "<br><span style='color:" + t.sub + "'>" + esc(d.cats || "") + "</span>";
+            "<br>" + esc(d.tip || "") +
+            "<br>score: " + fmt(d.score,1) + " · div. máx.: " + fmt(d.max_div,0) + " t/ha";
         }
       },
       geo:{
-        map:"brasil", roam:true, zoom:1.35, center:[ -52, -14 ],
+        map:"brasil", roam:true, aspectScale:1, zoom:1.15, center:[-52, -14],
         itemStyle:{areaColor:t.mapArea, borderColor:t.mapBd, borderWidth:1.4},
         emphasis:{itemStyle:{areaColor:t.area}, label:{show:false}},
         select:{disabled:true}
       },
       series:[
         {type:"scatter", coordinateSystem:"geo", data:data,
-         symbolSize:function(v, params) {
-           const d = params.data || {};
-           return d.cats === "sem anomalia" ? (rows.length > 5000 ? 2.2 : 3.5)
-                                            : (rows.length > 5000 ? 4.5 : 6);
-         },
+         symbolSize:function(v, params) { return (params.data || {}).size || 3; },
          emphasis:{scale:1.8}, z:5},
         ...(sel ? [{type:"scatter", coordinateSystem:"geo",
           data:[{value:[sel.lon, sel.lat]}], symbolSize:15,
