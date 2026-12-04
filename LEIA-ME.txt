@@ -98,6 +98,10 @@ analise_3_pontos_10000/
     comparação de anos e comparação entre coleções com
     dispersão, Bland–Altman, RMSE, viés e tabela de pares).
   - data/pontos.json, data/brasil.geojson
+  - legendas LULC (PDFs): Coleções 7, 9, 10 e 11.
+    O HTML usa os nomes da Coleção 10 para o campo LULC101,
+    com filtro por classe, nome no perfil/tabela e coluna
+    lulc_nome no CSV.
   - data/pontos_aleatorios_10000_series.csv (10.000 x 1.099)
   - data/anomalias_10000.csv
   - dados_brutos/: CSVs originais exportados do GEE.

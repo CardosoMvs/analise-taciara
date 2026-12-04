@@ -191,6 +191,7 @@
       <div class="field"><label for="catSel">Categoria</label><select id="catSel"></select></div>
       <div class="field"><label for="ufSel">Estado</label><select id="ufSel"></select></div>
       <div class="field"><label for="bioSel">Bioma</label><select id="bioSel"></select></div>
+      <div class="field"><label for="lulcSel">LULC</label><select id="lulcSel"></select></div>
       <div class="field"><label>Coleções</label><div class="checks" id="colChecks"></div></div>
       <button class="btn ghost" id="resetBtn" type="button">Limpar filtros</button>
       <p class="hint" id="fonteHint"></p>
@@ -253,6 +254,7 @@
           <div class="field"><label for="dimSel">Agrupar por</label>
             <select id="dimSel"><option value="uf">Estado</option><option value="bioma">Bioma</option></select></div>
         </div>
+        <p class="note" id="commonYearNote"></p>
         <div class="chart compare" id="compareChart"></div>
       </section>
 
@@ -268,6 +270,7 @@
           <div class="field"><label for="pairColor">Cor</label>
             <select id="pairColor"><option value="bioma">Bioma</option><option value="cat">Categoria</option><option value="uf">Estado</option></select></div>
         </div>
+        <p class="note">Ano padrão da dispersão/Bland–Altman: o último ano comum às coleções.</p>
         <div class="grid">
           <div class="chart compare" id="pairScatter"></div>
           <div class="chart compare" id="pairBland"></div>
@@ -310,7 +313,7 @@
   const state = {
     meta: null, pontos: [], byPid: new Map(), rows: [],
     selPid: null, charts: {},
-    filt: {cat:"all", uf:"all", bioma:"all"},
+    filt: {cat:"all", uf:"all", bioma:"all", lulc:"all"},
     cols: new Set(), dim:"uf", yearA:1985, yearB:2024, compCol:"Col3"
   };
 
@@ -370,13 +373,14 @@
       state.byPid = new Map(state.pontos.map(p => [p.pid, p]));
       state.cols = new Set(state.meta.colecoes.map(c => c.id));
       state.yearA = state.meta.anos[0];
-      state.yearB = state.meta.anos[state.meta.anos.length - 1];
+      state.anoComum = commonMaxYear();
+      state.yearB = state.anoComum;
       state.compCol = state.meta.colecoes.some(c => c.id === "Col3") ? "Col3" : state.meta.colecoes[0].id;
       state.pairA = state.meta.colecoes.some(c => c.id === "Col3")
         ? "Col3" : state.meta.colecoes[0].id;
       state.pairB = state.meta.colecoes.some(c => c.id === "C4b")
         ? "C4b" : state.meta.colecoes[state.meta.colecoes.length - 1].id;
-      state.pairYear = state.meta.anos.includes(2020) ? 2020 : state.meta.anos[0];
+      state.pairYear = state.anoComum;
       state.pairColor = "bioma";
       echarts.registerMap("brasil", geo);
       setupFilters();
@@ -411,6 +415,10 @@
     const bios = [...new Set(state.pontos.map(p => p.bioma).filter(Boolean))].sort();
     $("#bioSel").innerHTML = '<option value="all">Todos os biomas</option>' +
       bios.map(b => '<option value="' + esc(b) + '">' + esc(b) + '</option>').join("");
+    const lulcs = [...new Set(state.pontos.map(p => p.lulc).filter(v => v != null))].sort((a,b) => a-b);
+    $("#lulcSel").innerHTML = '<option value="all">Todas as classes</option>' +
+      lulcs.map(c => '<option value="' + c + '">' + c + ' — ' +
+        esc(LULC_NOMES[c] || ("Classe " + c)) + '</option>').join("");
     $("#colChecks").innerHTML = m.colecoes.map(c =>
       '<label class="check"><input type="checkbox" data-col="' + c.id + '" checked>' +
       '<span class="swatch" style="background:' + c.cor + '"></span>' + esc(c.label) + '</label>').join("");
@@ -425,9 +433,11 @@
     $("#catSel").onchange = e => { state.filt.cat = e.target.value; applyFilters(); };
     $("#ufSel").onchange = e => { state.filt.uf = e.target.value; applyFilters(); };
     $("#bioSel").onchange = e => { state.filt.bioma = e.target.value; applyFilters(); };
+    $("#lulcSel").onchange = e => { state.filt.lulc = e.target.value; applyFilters(); };
     $("#resetBtn").onclick = () => {
-      state.filt = {cat:"all", uf:"all", bioma:"all"};
+      state.filt = {cat:"all", uf:"all", bioma:"all", lulc:"all"};
       $("#catSel").value = "all"; $("#ufSel").value = "all"; $("#bioSel").value = "all";
+      $("#lulcSel").value = "all";
       applyFilters();
     };
     $("#badges").innerHTML =
@@ -458,6 +468,14 @@
     return best;
   }
 
+  function commonMaxYear(){
+    const ys = state.meta.colecoes
+      .map(c => maxYearFor(c.id))
+      .filter(y => y != null);
+    return ys.length ? Math.min.apply(null, ys)
+                     : state.meta.anos[state.meta.anos.length - 1];
+  }
+
   function setupControls(){
     const anos = state.meta.anos;
     const optAno = (sel, v) => sel.innerHTML = anos.map(y =>
@@ -468,14 +486,19 @@
     $("#compCol").innerHTML = state.meta.colecoes.map(c =>
       '<option value="' + c.id + '">' + esc(c.label) + '</option>').join("");
     $("#compCol").value = state.compCol;
-    state.yearB = maxYearFor(state.compCol);
+    state.yearB = state.anoComum;
     optAno($("#yearB"), state.yearB);
     $("#compCol").onchange = e => {
       state.compCol = e.target.value;
-      state.yearB = maxYearFor(state.compCol);
+      state.yearB = state.anoComum;
       $("#yearB").value = state.yearB;
       renderCompare();
     };
+    const notaComum = $("#commonYearNote");
+    if (notaComum) {
+      notaComum.textContent = "Último ano comum a todas as coleções: " +
+        state.anoComum + ". Os anos sem dado não entram nas médias.";
+    }
     $("#dimSel").value = state.dim;
     $("#dimSel").onchange = e => { state.dim = e.target.value; renderCompare(); };
     $("#pontoSel").onchange = e => { if (e.target.value) selectPoint(e.target.value, false); };
@@ -484,6 +507,18 @@
 
   const PALETA = ["#257de0", "#f47230", "#00b894", "#8e44ad", "#d35400",
                   "#16a085", "#b03060", "#6a3d9a", "#e07b00", "#1f8d49"];
+
+  const LULC_NOMES = {
+    1:"Floresta", 3:"Formação Florestal", 4:"Formação Savânica", 5:"Mangue",
+    6:"Floresta Alagável", 9:"Silvicultura", 11:"Campo Alagado e Área Pantanosa",
+    12:"Formação Campestre", 14:"Agropecuária", 15:"Pastagem", 18:"Agricultura",
+    19:"Lavoura Temporária", 20:"Cana", 21:"Mosaico de Usos", 23:"Praia, Duna e Areal",
+    24:"Área Urbanizada", 25:"Outras Áreas Não Vegetadas", 29:"Afloramento Rochoso",
+    30:"Mineração", 32:"Apicum", 33:"Rio, Lago e Oceano", 35:"Dendê",
+    36:"Lavoura Perene", 39:"Soja", 40:"Arroz", 41:"Outras Lavouras Temporárias",
+    46:"Café", 47:"Citrus", 48:"Outras Lavouras Perenes", 49:"Restinga Arbórea",
+    50:"Restinga Herbácea", 62:"Algodão (beta)", 75:"Usina Fotovoltaica (beta)"
+  };
 
   function setupCollections(){
     const opts = state.meta.colecoes.map(c =>
@@ -711,7 +746,7 @@
     cols.forEach((ci, i) => {
       cols.forEach((cj, j) => {
         if (i === j) return;
-        const m = metricCached(rows, ci.id, cj.id, "all");
+        const m = metricCached(rows, ci.id, cj.id, state.pairYear);
         if (m.n < 2) return;
         rmse.push([j, i, m.rmse]);
         bias.push([j, i, m.bias]);
@@ -744,21 +779,22 @@
       };
       chart.setOption(opt, true);
     };
-    heat(state.charts.matrixRmse, "RMSE entre coleções (t/ha)", rmse, maxR, false);
-    heat(state.charts.matrixBias, "Viés B − A (t/ha)", bias, maxB, true);
+    const sufAno = state.pairYear === "all" ? "todos os anos" : String(state.pairYear);
+    heat(state.charts.matrixRmse, "RMSE entre coleções · " + sufAno, rmse, maxR, false);
+    heat(state.charts.matrixBias, "Viés B − A · " + sufAno, bias, maxB, true);
   }
 
   function renderPairTable(rows, cols){
     const pairs = [];
     for (let i = 0; i < cols.length; i++) {
       for (let j = i + 1; j < cols.length; j++) {
-        const m = metricCached(rows, cols[i].id, cols[j].id, "all");
+        const m = metricCached(rows, cols[i].id, cols[j].id, state.pairYear);
         if (m.n < 2) continue;
         pairs.push({a:cols[i].label, b:cols[j].label, ...m});
       }
     }
     pairs.sort((x, y) => (x.rmse || 1e9) - (y.rmse || 1e9));
-    const head = '<thead><tr><th>Par</th><th class="num">n</th><th class="num">Viés B−A</th>' +
+    const head = '<thead><tr><th>Par · ' + (state.pairYear === "all" ? "todos os anos" : state.pairYear) + '</th><th class="num">n</th><th class="num">Viés B−A</th>' +
       '<th class="num">MAE</th><th class="num">RMSE</th><th class="num">r</th>' +
       '<th class="num">inclinação</th></tr></thead>';
     const body = pairs.map(p =>
@@ -793,7 +829,8 @@
     return state.pontos.filter(p =>
       (f.cat === "all" || p.cats.includes(f.cat)) &&
       (f.uf === "all" || p.uf === f.uf) &&
-      (f.bioma === "all" || p.bioma === f.bioma));
+      (f.bioma === "all" || p.bioma === f.bioma) &&
+      (f.lulc === "all" || p.lulc === +f.lulc));
   }
 
   function applyFilters(){
@@ -948,7 +985,7 @@
         '<div class="kv"><span class="k">Ano da divergência</span><span class="v">' + (p.div_year || "—") + '</span></div>' +
         '<div class="kv"><span class="k">Ano do salto</span><span class="v">' + (p.jump_year || "—") + '</span></div>' +
         '<div class="kv"><span class="k">Coleção do salto</span><span class="v">' + esc(p.jump_col || "—") + '</span></div>' +
-        '<div class="kv"><span class="k">LULC no ano</span><span class="v">' + (p.lulc == null ? "—" : p.lulc) + '</span></div>' +
+        '<div class="kv"><span class="k">LULC (ano da anomalia/2024)</span><span class="v">' + (p.lulc == null ? "—" : p.lulc + " — " + (LULC_NOMES[p.lulc] || ("Classe " + p.lulc))) + '</span></div>' +
       '</div>' +
       '<p class="note" style="margin-top:10px">Covariáveis estáticas</p>' +
       '<div class="profile-grid">' + cov + '</div>';
@@ -1036,7 +1073,7 @@
       '<tr data-pid="' + esc(p.pid) + '"' + (p.pid === state.selPid ? ' class="sel"' : '') + '>' +
       '<td><b>' + esc(p.pid) + '</b></td><td>' + esc(p.uf || "—") + '</td><td>' + esc(p.bioma || "—") + '</td>' +
       '<td class="num">' + fmt(p.score,1) + '</td><td class="num">' + fmt(p.max_div,1) + '</td>' +
-      '<td class="num">' + fmt(p.max_jump,1) + '</td><td class="num">' + (p.lulc == null ? "—" : p.lulc) + '</td>' +
+      '<td>' + (p.lulc == null ? "—" : p.lulc + " — " + esc(LULC_NOMES[p.lulc] || ("Classe " + p.lulc))) + '</td>' +
       '<td>' + esc(catNames(p)) + '</td></tr>').join("");
     $("#pointsTable").innerHTML = head + '<tbody>' + body + '</tbody>';
     $("#pointsTable").querySelectorAll("tbody tr").forEach(tr => {
@@ -1046,10 +1083,10 @@
 
   function baixarCsv(){
     const rows = state.rows;
-    const head = ["pid","lon","lat","uf","bioma","score","max_div","max_jump",
+    const head = ["pid","lon","lat","uf","bioma","lulc","lulc_nome","score","max_div","max_jump",
       "div_year","jump_year","jump_col","lulc","categorias"];
     const lines = [head.join(",")].concat(rows.map(p => [
-      p.pid, p.lon, p.lat, p.uf, p.bioma, p.score, p.max_div, p.max_jump,
+      p.pid, p.lon, p.lat, p.uf, p.bioma, p.lulc == null ? "" : p.lulc, (LULC_NOMES[p.lulc] || ""), p.score, p.max_div, p.max_jump,
       p.div_year == null ? "" : p.div_year, p.jump_year == null ? "" : p.jump_year,
       p.jump_col, p.lulc == null ? "" : p.lulc, '"' + catNames(p) + '"'
     ].join(",")));
