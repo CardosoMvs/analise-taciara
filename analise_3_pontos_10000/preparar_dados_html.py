@@ -48,6 +48,7 @@ LULC_COLECOES = [
     ("LULC71", "LULC Col1 (7.1)", 1985, 2021),
     ("LULC9", "LULC Col2/2.1 (9)", 1985, 2023),
     ("LULC101", "LULC Col3 (10.1)", 1985, 2024),
+    ("LULC11", "LULC C4b (11)", 1985, 2025),
 ]
 
 COV = [

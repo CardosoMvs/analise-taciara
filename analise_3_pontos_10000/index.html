@@ -268,9 +268,11 @@
             <p class="note" style="margin:0 0 4px">Uso por coleção (classe MapBiomas)</p>
             <div class="chart series" id="lulcChart"></div>
             <div class="chips" id="lulcLegend"></div>
-            <p class="note">Cada linha termina no fim do período da coleção. C4b não tem LULC própria nesta amostra.</p>
+            <p class="note">Cada linha termina no fim do período da coleção. C4b usa a LULC da coleção 11.</p>
           </div>
         </div>
+        <p class="note" style="margin:8px 0 4px">Linhas verticais no gráfico de carbono = mudança de uso (LULC 11).</p>
+        <div class="table-wrap" style="max-height:220px"><table id="eventos"></table></div>
       </section>
 
       <section class="card span2">
@@ -587,6 +589,10 @@
     36:"Lavoura Perene", 39:"Soja", 40:"Arroz", 41:"Outras Lavouras Temporárias",
     46:"Café", 47:"Citrus", 48:"Outras Lavouras Perenes", 49:"Restinga Arbórea",
     50:"Restinga Herbácea", 62:"Algodão (beta)", 75:"Usina Fotovoltaica (beta)"
+  };
+
+  const LULC_LINHA_CORES = {
+    LULC71:"#8e44ad", LULC9:"#d35400", LULC101:"#257de0", LULC11:"#00b894"
   };
 
   const LULC_CORES = {
@@ -1169,7 +1175,7 @@
       ...baseOpt(),
       title:{text:"Viés médio vs consenso por ano", left:10, top:2,
         textStyle:{color:t.text, fontSize:12}},
-      grid:{left:48, right:18, top:38, bottom:34},
+      grid:{left:48, right:130, top:38, bottom:34},
       tooltip:{trigger:"axis", backgroundColor:t.area, borderColor:t.bd,
         textStyle:{color:t.text, fontSize:12},
         valueFormatter:v => v == null ? "sem dado" : fmt1(v) + " t/ha"},
@@ -1418,6 +1424,7 @@
       ? p.pid + " · " + (p.uf || "—") + " · " + (p.bioma || "—")
       : "Selecione um ponto no mapa ou na tabela.";
     renderLulc(p);
+    renderEventos(p);
     if (!p || !cols.length) {
       chart.setOption({...baseOpt(), title:{text:"Sem ponto ou coleção selecionada", left:"center", top:"45%",
         textStyle:{color:theme().sub, fontSize:12}}}, true);
@@ -1429,14 +1436,22 @@
       symbolSize:4, lineStyle:{width:2, color:c.cor}, itemStyle:{color:c.cor},
       data:p.series[c.id] || []
     }));
+    const ev = lulcChanges(p);
+    if (ev.length && series.length) {
+      series[0].markLine = {
+        silent:true, symbol:"none", label:{show:false},
+        lineStyle:{color:"#9aa4ad", type:"dotted", width:1},
+        data:ev.map(e => ({xAxis:String(e.year)}))
+      };
+    }
     chart.setOption({
       ...baseOpt(),
-      grid:{left:48, right:18, top:38, bottom:34},
+      grid:{left:48, right:130, top:38, bottom:34},
       tooltip:{trigger:"axis", backgroundColor:t.area, borderColor:t.bd,
         textStyle:{color:t.text, fontSize:12},
         valueFormatter:v => v == null ? "sem dado" : fmt1(v) + " t/ha"},
       legend:{top:4, textStyle:{color:t.sub}},
-      xAxis:{type:"category", data:state.meta.anos, axisLabel:{color:t.sub, fontSize:10},
+      xAxis:{type:"category", data:state.meta.anos, axisLabel:{color:t.sub, fontSize:9, interval:4},
         axisLine:{lineStyle:{color:t.grid}}, axisTick:{show:false}},
       yAxis:{type:"value", name:"t/ha", nameTextStyle:{color:t.sub, fontSize:10},
         axisLabel:{color:t.sub, fontSize:10}, splitLine:{lineStyle:{color:t.grid}}},
@@ -1457,50 +1472,97 @@
     const cols = (state.meta.lulc_colecoes || [
       {id:"LULC71", label:"LULC Col1 (7.1)"},
       {id:"LULC9", label:"LULC Col2/2.1 (9)"},
-      {id:"LULC101", label:"LULC Col3 (10.1)"}
+      {id:"LULC101", label:"LULC Col3 (10.1)"},
+      {id:"LULC11", label:"LULC C4b (11)"}
     ]).filter(c => p.lulc_series[c.id]);
     const anos = state.meta.anos;
-    const data = [];
-    const usados = new Set();
-    cols.forEach((c, yi) => {
-      anos.forEach((y, xi) => {
-        const v = p.lulc_series[c.id][xi];
-        if (v == null) return;
-        data.push({value:[xi, yi, v],
-          itemStyle:{color:LULC_CORES[v] || "#9aa4ad",
-                     borderColor:t.area, borderWidth:0.7}});
-        usados.add(v);
-      });
-    });
-    if (!data.length) {
+    const classes = new Set();
+    cols.forEach(c => p.lulc_series[c.id].forEach(v => {
+      if (v != null) classes.add(v);
+    }));
+    if (!classes.size) {
       emptyChart(chart, "Sem dados de uso para este ponto");
       if (leg) leg.innerHTML = "";
       return;
     }
+    const ord = [...classes].sort((a, b) => a - b);
+    const series = cols.map(c => ({
+      name:c.label, type:"line", step:"end", connectNulls:false,
+      showSymbol:false, lineStyle:{width:2.2,
+        color:LULC_LINHA_CORES[c.id] || "#666"},
+      itemStyle:{color:LULC_LINHA_CORES[c.id] || "#666"},
+      data:p.lulc_series[c.id].map(v => v == null ? null : ord.indexOf(v))
+    }));
     chart.setOption({
       ...baseOpt(),
-      grid:{left:118, right:12, top:8, bottom:30},
-      tooltip:{backgroundColor:t.area, borderColor:t.bd,
+      grid:{left:48, right:130, top:38, bottom:34},
+      tooltip:{trigger:"axis", backgroundColor:t.area, borderColor:t.bd,
         textStyle:{color:t.text, fontSize:11},
-        formatter:q => {
-          const c = cols[q.value[1]];
-          return "<b>" + esc(c.label) + "</b> · " + anos[q.value[0]] +
-            "<br>" + q.value[2] + " — " +
-            esc(LULC_NOMES[q.value[2]] || ("Classe " + q.value[2]));
+        formatter:ps => {
+          const y = ps[0].dataIndex;
+          return "<b>" + anos[y] + "</b><br>" + ps.map(q => {
+            const v = q.value;
+            if (v == null) return "";
+            const code = ord[v];
+            return esc(q.seriesName) + ": " + code + " — " +
+              esc(LULC_NOMES[code] || ("Classe " + code));
+          }).filter(Boolean).join("<br>");
         }},
+      legend:{top:2, right:8, textStyle:{color:t.sub, fontSize:9}},
       xAxis:{type:"category", data:anos,
-        axisLabel:{color:t.sub, fontSize:8, interval:4},
+        axisLabel:{color:t.sub, fontSize:9, interval:4},
         axisLine:{lineStyle:{color:t.grid}}, axisTick:{show:false}},
-      yAxis:{type:"category", data:cols.map(c => c.label),
-        axisLabel:{color:t.sub, fontSize:9},
-        axisLine:{lineStyle:{color:t.grid}}, splitArea:{show:false}},
-      series:[{type:"heatmap", data,
-        emphasis:{itemStyle:{borderColor:t.text, borderWidth:1}}}]
+      yAxis:{type:"category", data:ord.map(v => v + " — " + (LULC_NOMES[v] || ("Classe " + v))),
+        position:"right", axisLabel:{color:t.sub, fontSize:7.5, width:120, overflow:"truncate"},
+        axisLine:{lineStyle:{color:t.grid}}, splitLine:{show:false}},
+      series:series
     }, true);
-    leg.innerHTML = [...usados].sort((a, b) => a - b).map(v =>
-      '<span class="chip" title="' + esc(LULC_NOMES[v] || ("Classe " + v)) + '">' +
-      '<span class="swatch" style="background:' + (LULC_CORES[v] || "#9aa4ad") + '"></span>' +
-      ' ' + v + ' — ' + esc(LULC_NOMES[v] || ("Classe " + v)) + '</span>').join("");
+    if (leg) leg.innerHTML = "";
+  }
+
+  function lulcChanges(p){
+    if (!p || !p.lulc_series) return [];
+    const id = p.lulc_series.LULC11 ? "LULC11" :
+      (p.lulc_series.LULC101 ? "LULC101" : null);
+    if (!id) return [];
+    const arr = p.lulc_series[id];
+    const out = [];
+    for (let i = 1; i < arr.length; i++) {
+      if (arr[i] != null && arr[i - 1] != null && arr[i] !== arr[i - 1]) {
+        out.push({year:state.meta.anos[i], from:arr[i - 1], to:arr[i], id});
+      }
+    }
+    return out;
+  }
+
+  function deltaAt(p, col, year){
+    const i = state.yearIndex.get(year);
+    if (!i || !p.series[col]) return null;
+    const a = p.series[col][i], b = p.series[col][i - 1];
+    return (a == null || b == null) ? null : a - b;
+  }
+
+  function renderEventos(p){
+    const box = $("#eventos");
+    if (!box) return;
+    const ev = lulcChanges(p);
+    if (!p || !ev.length) {
+      box.innerHTML = '<div class="empty" style="padding:10px">Sem mudança de uso para este ponto.</div>';
+      return;
+    }
+    const head = '<thead><tr><th>Ano</th><th>Transição de uso</th>' +
+      '<th class="num">Δ Col3</th><th class="num">Δ C4b</th></tr></thead>';
+    const body = ev.map(e => {
+      const d3 = deltaAt(p, "Col3", e.year);
+      const d4 = deltaAt(p, "C4b", e.year);
+      const f = (v) => v == null ? "—" : (v > 0 ? "+" : "") + fmt1(v);
+      return '<tr><td>' + e.year + '</td><td>' +
+        e.from + " " + esc(LULC_NOMES[e.from] || "") + " → " +
+        e.to + " " + esc(LULC_NOMES[e.to] || "") + '</td>' +
+        '<td class="num">' + f(d3) + '</td>' +
+        '<td class="num">' + f(d4) + '</td></tr>';
+    }).join("");
+    box.innerHTML = head + '<tbody>' + body + '</tbody>';
   }
 
   function renderProfile(){

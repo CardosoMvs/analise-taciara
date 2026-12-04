@@ -16,6 +16,9 @@ var lulc9 = ee.Image(
 var lulc101 = ee.Image(
   'projects/mapbiomas-public/assets/brazil/lulc/collection10_1/' +
   'mapbiomas_brazil_collection10_1_coverage_v1');
+var lulc11 = ee.Image(
+  'projects/mapbiomas-public/assets/brazil/lulc/collection11/' +
+  'mapbiomas_brazil_collection11_coverage_v3');
 
 function exportaLulc(img, prefixo, anoIni, anoFim, sufixo) {
   var anos = [];
@@ -47,3 +50,4 @@ function exportaLulc(img, prefixo, anoIni, anoFim, sufixo) {
 exportaLulc(lulc71, 'LULC71', 1985, 2021, 'col1');
 exportaLulc(lulc9, 'LULC9', 1985, 2023, 'col2_21');
 exportaLulc(lulc101, 'LULC101', 1985, 2024, 'col3');
+exportaLulc(lulc11, 'LULC11', 1985, 2025, 'col11');
