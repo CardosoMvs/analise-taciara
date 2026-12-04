@@ -264,7 +264,7 @@
             <div class="checks" id="serieColChecks"
                  style="flex-direction:row;flex-wrap:wrap;gap:10px 16px"></div></div>
         </div>
-        <div class="grid" style="gap:14px;grid-template-columns:1.25fr 1fr">
+        <div class="grid" style="gap:10px;grid-template-columns:1fr 1.25fr">
           <div>
             <p class="note" style="margin:0 0 4px">Carbono (t/ha)</p>
             <div class="chart series" id="seriesChart"></div>
@@ -1478,7 +1478,7 @@
     }
     chart.setOption({
       ...baseOpt(),
-      grid:{left:56, right:170, top:48, bottom:42},
+      grid:{left:56, right:24, top:48, bottom:42},
       tooltip:{trigger:"axis", backgroundColor:t.area, borderColor:t.bd,
         textStyle:{color:t.text, fontSize:13},
         valueFormatter:v => v == null ? "sem dado" : fmt1(v) + " t/ha"},
@@ -1544,7 +1544,7 @@
     });
     chart.setOption({
       ...baseOpt(),
-      grid:{left:48, right:160, top:14, bottom:42},
+      grid:{left:170, right:20, top:20, bottom:42},
       tooltip:{backgroundColor:t.area, borderColor:t.bd,
         textStyle:{color:t.text, fontSize:12},
         formatter:q => {
@@ -1557,8 +1557,8 @@
       xAxis:{type:"category", data:anos,
         axisLabel:{color:t.sub, fontSize:10.5, interval:4},
         axisLine:{lineStyle:{color:t.grid}}, axisTick:{show:false}},
-      yAxis:{type:"category", data:cols.map(c => c.label), position:"right",
-        axisLabel:{fontSize:11, width:150, overflow:"truncate", rich,
+      yAxis:{type:"category", data:cols.map(c => c.label),
+        axisLabel:{fontSize:12.5, width:160, overflow:"truncate", rich,
           formatter:v => {
             const i = cols.findIndex(c => c.label === v);
             return "{r" + i + "|■}{s" + i + "| " + v + "}";
@@ -1568,11 +1568,18 @@
         emphasis:{itemStyle:{borderColor:t.text, borderWidth:1}}}]
     }, true);
     if (leg) {
-      leg.innerHTML = ord.map(v =>
-        '<span class="chip" style="font-size:12px;padding:3px 8px;margin:2px 3px 2px 0">' +
-        '<span class="swatch" style="background:' + (LULC_CORES[v] || "#9aa4ad") +
-        ';width:11px;height:11px"></span> ' + v + ' — ' +
-        esc(LULC_NOMES[v] || ("Classe " + v)) + '</span>').join("");
+      leg.innerHTML = ord.map(v => {
+        const cor = LULC_CORES[v] || "#9aa4ad";
+        const rgb = cor.replace("#", "");
+        const r = parseInt(rgb.substring(0,2), 16) || 0;
+        const g = parseInt(rgb.substring(2,4), 16) || 0;
+        const b = parseInt(rgb.substring(4,6), 16) || 0;
+        const claro = (0.299*r + 0.587*g + 0.114*b) > 150;
+        return '<span class="chip" style="font-size:12.5px;padding:5px 10px;margin:3px 4px 3px 0;' +
+          'background:' + cor + ';border-color:' + cor + ';color:' +
+          (claro ? "#191919" : "#ffffff") + '">' +
+          v + ' — ' + esc(LULC_NOMES[v] || ("Classe " + v)) + '</span>';
+      }).join("");
     }
   }
 
