@@ -68,6 +68,17 @@ for _, r in df.iterrows():
 with io.open(ORIG, "r", encoding="utf-8") as f:
     base = f.read()
 
+# asset de textura atualizado (o _image antigo não existe mais)
+tex_antigo = ("var col3_texture = ee.Image('projects/mapbiomas-brazil/assets/"
+              "SOIL/_PRODUCTS_C4/mapbiomas_soil_collection4_psd_textural_group_image');")
+tex_novo = ("var col3_texture = ee.ImageCollection('projects/mapbiomas-brazil/assets/"
+            "SOIL/RESULTS/collection4/psd/final/"
+            "mapbiomas_soil_collection4_textural_group_final').mosaic();")
+if tex_antigo in base:
+    base = base.replace(tex_antigo, tex_novo)
+else:
+    print("AVISO: col3_texture antigo não encontrado no script.js")
+
 abre = "Map.onClick(function(coords) {"
 if abre not in base:
     raise SystemExit("Map.onClick original não encontrado no script.js original.")

@@ -400,7 +400,7 @@ print('COVARIÁVEIS USADAS (C4b):', selectedCovariates_c4b.sort());
 // ======================================================
 var col3_carbon = ee.Image('projects/mapbiomas-public/assets/brazil/soil/collection3/mapbiomas_brazil_collection3_soil_carbon_v1');
 var lulc = ee.Image('projects/mapbiomas-public/assets/brazil/lulc/collection11/mapbiomas_brazil_collection11_coverage_v3');
-var col3_texture = ee.Image('projects/mapbiomas-brazil/assets/SOIL/_PRODUCTS_C4/mapbiomas_soil_collection4_psd_textural_group_image');
+var col3_texture = ee.ImageCollection('projects/mapbiomas-brazil/assets/SOIL/RESULTS/collection4/psd/final/mapbiomas_soil_collection4_textural_group_final').mosaic();
 var sand_mask = ee.Image('projects/mapbiomas-brazil/assets/SOIL/COVARIATES/MB_2026_SANDMASK_C11');
 // ======================================================
 
@@ -10689,12 +10689,14 @@ var textura = static_image.select([
   'sand_000_030cm', 'silt_000_030cm', 'clay_000_030cm'
 ]).addBands(col3_texture.select('textural_group_000_030cm'));
 
-var txtClass = ee.Image(
-  'projects/mapbiomas-brazil/assets/SOIL/_PRODUCTS_C4/mapbiomas_soil_collection4_psd_textural_class_image_final'
-).select('textural_class_000_030cm');
-var txtSub = ee.Image(
-  'projects/mapbiomas-brazil/assets/SOIL/_PRODUCTS_C4/mapbiomas_soil_collection4_psd_textural_subgroup_image'
-).select('textural_subgroup_000_030cm');
+var txtClass = ee.ImageCollection(
+  'projects/mapbiomas-brazil/assets/SOIL/RESULTS/collection4/psd/final/' +
+  'mapbiomas_soil_collection4_textural_class_final'
+).mosaic().select('textural_class_000_030cm');
+var txtSub = ee.ImageCollection(
+  'projects/mapbiomas-brazil/assets/SOIL/RESULTS/collection4/psd/final/' +
+  'mapbiomas_soil_collection4_textural_subgroup_final'
+).mosaic().select('textural_subgroup_000_030cm');
 
 var desejadas = [
   'elevation', 'slope', 'cti', 'spi', 'eastness', 'northness',
@@ -10757,49 +10759,6 @@ dynYears.forEach(function(y) {
 });
 sel.forEach(function(b) {
   if (selectors.indexOf(b) < 0) { selectors.push(b); }
-});
-
-// ---------------------------------------------------------------------------
-// Export separado com TODAS as covariáveis dinâmicas (16 bandas x anos)
-// ---------------------------------------------------------------------------
-var dispDyn = dynamic_images.first().bandNames().getInfo();
-var dynSel = covariates_names_dynamic.filter(function(b) {
-  return dispDyn.indexOf(b) >= 0;
-});
-print('Dinâmicas encontradas:', dynSel);
-print('Dinâmicas ausentes:',
-      covariates_names_dynamic.filter(function(b) {
-        return dispDyn.indexOf(b) < 0;
-      }));
-
-var dynAllBands = [];
-dynYears.forEach(function(y) {
-  var im = dynamic_images.filter(ee.Filter.eq('year', y)).first();
-  dynSel.forEach(function(b) {
-    dynAllBands.push(im.select(b).rename(b + '_' + y));
-  });
-});
-var dynStack = ee.Image.cat(dynAllBands);
-var amostrasDyn = dynStack.reduceRegions({
-  collection: pontos,
-  reducer: ee.Reducer.first(),
-  scale: 30,
-  tileScale: 16
-});
-var selectorsDyn = ['pid', 'lon', 'lat'];
-dynYears.forEach(function(y) {
-  dynSel.forEach(function(b) {
-    selectorsDyn.push(b + '_' + y);
-  });
-});
-
-Export.table.toDrive({
-  collection: amostrasDyn,
-  description: 'pontos_aleatorios_10000_dinamicas',
-  folder: 'mapbiomas_solo',
-  fileNamePrefix: 'pontos_aleatorios_10000_dinamicas',
-  fileFormat: 'CSV',
-  selectors: selectorsDyn
 });
 
 Export.table.toDrive({

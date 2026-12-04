@@ -400,7 +400,7 @@ print('COVARIÁVEIS USADAS (C4b):', selectedCovariates_c4b.sort());
 // ======================================================
 var col3_carbon = ee.Image('projects/mapbiomas-public/assets/brazil/soil/collection3/mapbiomas_brazil_collection3_soil_carbon_v1');
 var lulc = ee.Image('projects/mapbiomas-public/assets/brazil/lulc/collection11/mapbiomas_brazil_collection11_coverage_v3');
-var col3_texture = ee.Image('projects/mapbiomas-brazil/assets/SOIL/_PRODUCTS_C4/mapbiomas_soil_collection4_psd_textural_group_image');
+var col3_texture = ee.ImageCollection('projects/mapbiomas-brazil/assets/SOIL/RESULTS/collection4/psd/final/mapbiomas_soil_collection4_textural_group_final').mosaic();
 var sand_mask = ee.Image('projects/mapbiomas-brazil/assets/SOIL/COVARIATES/MB_2026_SANDMASK_C11');
 // ======================================================
 

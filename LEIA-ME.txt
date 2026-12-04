@@ -1,5 +1,5 @@
 ANÁLISE DE CARBONO NO SOLO 0–30 cm
-Organização em duas análises
+Organização em três análises
 ============================================================
 
 analise_1_pontos_comparacao/
@@ -72,26 +72,8 @@ analise_2_pontos_aleatorios/
   - asset GEE dos 3.000 pontos:
     projects/cardosomvs/assets/pontos_aleatorios_3000_analise2
     (3.000 features; criado por criar_asset_pontos.py)
-  - amostra de 10.000 pontos (sorteio 2026):
-    pontos_aleatorios_10000.csv (10.000 dentro do Brasil),
-    script_aleatorios_10000.js (extração no Code Editor),
-    asset projects/cardosomvs/assets/pontos_aleatorios_10000.
-    O script extrai Col1 (1985–2021), Col2 (1985–2023),
-    Col2.1 (1985–2023, se o asset estiver acessível), Col3
-    (1985–2024), C4a/C4b (1985–2025), LULC, NDVI/EVI2
-    (1985–2025) e as covariáveis estáticas, e exporta
-    pontos_aleatorios_10000_series.csv para o Drive
-    (pasta mapbiomas_solo).
-    Um segundo export grava
-    pontos_aleatorios_10000_dinamicas.csv com todas as
-    covariáveis dinâmicas do módulo (16 bandas por ano,
-    1985–2025), para juntar por pid.
-    Col2 usa collection2/mapbiomas_soil_collection2_soc_t_ha_000_030cm
-    (bandas prediction_1985–2023).
-    Col2.1 usa o caminho collection2_1/mapbiomas_brazil_collection21_soil_carbon_v3;
-    se não estiver acessível, o script avisa e omite as colunas Col21_.
-    Scripts: gerar_pontos_10000.py, gerar_script_10000.py,
-    criar_asset_10000.py.
+  - a amostra de 10.000 pontos foi separada em
+    analise_3_pontos_10000/ (HTML + dados + scripts).
   - dashboard GEE (recomendado, usa o asset):
     script_dashboard_analise2_asset.js (~31 KB)
   - dashboard GEE (pontos embutidos):
@@ -107,6 +89,33 @@ analise_2_pontos_aleatorios/
     síntese, recomendações/limitações e arquivos)
   - zeros: 21 no total (A 11, B 10). Ficam fora dos demais gráficos,
     têm slide de séries próprio e estão em pontos_zerados_3000.csv.
+
+analise_3_pontos_10000/
+  10.000 pontos aleatórios no Brasil (sorteio 2026), com
+  Col1, Col2, Col2.1, Col3 e C4b, LULC de cada coleção,
+  covariáveis estáticas e dinâmicas, e o explorador HTML.
+  - index.html: explorador (mapa, filtros, séries, perfil,
+    comparação de anos e comparação entre coleções com
+    dispersão, Bland–Altman, RMSE, viés e tabela de pares).
+  - data/pontos.json, data/brasil.geojson
+  - data/pontos_aleatorios_10000_series.csv (10.000 x 1.099)
+  - data/anomalias_10000.csv
+  - dados_brutos/: CSVs originais exportados do GEE.
+  - scripts GEE:
+    script_col_antigas_10000.js (Col1/Col2/Col2.1),
+    script_col3_10000.js, script_c4b_10000.js,
+    script_estaticas_10000.js (5 grupos temáticos),
+    script_dinamicas_10000.js (3 blocos de anos),
+    script_lulc_10000.js (LULC 7.1, 9 e 10.1 por coleção).
+  - Python:
+    preparar_dados_html.py, preparar_brasil_geojson.py,
+    juntar_series_10000.py, analisar_10000.py,
+    gerar_pontos_10000.py, gerar_script_10000.py,
+    gerar_script_10000_split.py, gerar_script_c4b_10000.py.
+  - asset dos pontos:
+    projects/cardosomvs/assets/pontos_aleatorios_10000.
+  - Para rodar local: python -m http.server 8000
+    e abrir /analise_3_pontos_10000/.
 
 comum/
   BR_Municipios_2025/

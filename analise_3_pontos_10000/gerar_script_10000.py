@@ -18,7 +18,7 @@ import sys
 import pandas as pd
 
 BASE = "../analise_1_pontos_comparacao/script_pontos_0_30.js"
-PTS = sys.argv[1] if len(sys.argv) > 1 else "pontos_aleatorios_10000.csv"
+PTS = sys.argv[1] if len(sys.argv) > 1 else "data/pontos_aleatorios_10000.csv"
 OUT = sys.argv[2] if len(sys.argv) > 2 else "script_aleatorios_10000.js"
 PREFIX = sys.argv[3] if len(sys.argv) > 3 else "pontos_aleatorios_10000"
 
@@ -124,12 +124,14 @@ var textura = static_image.select([
   'sand_000_030cm', 'silt_000_030cm', 'clay_000_030cm'
 ]).addBands(col3_texture.select('textural_group_000_030cm'));
 
-var txtClass = ee.Image(
-  'projects/mapbiomas-brazil/assets/SOIL/_PRODUCTS_C4/mapbiomas_soil_collection4_psd_textural_class_image_final'
-).select('textural_class_000_030cm');
-var txtSub = ee.Image(
-  'projects/mapbiomas-brazil/assets/SOIL/_PRODUCTS_C4/mapbiomas_soil_collection4_psd_textural_subgroup_image'
-).select('textural_subgroup_000_030cm');
+var txtClass = ee.ImageCollection(
+  'projects/mapbiomas-brazil/assets/SOIL/RESULTS/collection4/psd/final/' +
+  'mapbiomas_soil_collection4_textural_class_final'
+).mosaic().select('textural_class_000_030cm');
+var txtSub = ee.ImageCollection(
+  'projects/mapbiomas-brazil/assets/SOIL/RESULTS/collection4/psd/final/' +
+  'mapbiomas_soil_collection4_textural_subgroup_final'
+).mosaic().select('textural_subgroup_000_030cm');
 
 var desejadas = [
   'elevation', 'slope', 'cti', 'spi', 'eastness', 'northness',
@@ -194,49 +196,6 @@ sel.forEach(function(b) {
   if (selectors.indexOf(b) < 0) { selectors.push(b); }
 });
 
-// ---------------------------------------------------------------------------
-// Export separado com TODAS as covariáveis dinâmicas (16 bandas x anos)
-// ---------------------------------------------------------------------------
-var dispDyn = dynamic_images.first().bandNames().getInfo();
-var dynSel = covariates_names_dynamic.filter(function(b) {
-  return dispDyn.indexOf(b) >= 0;
-});
-print('Dinâmicas encontradas:', dynSel);
-print('Dinâmicas ausentes:',
-      covariates_names_dynamic.filter(function(b) {
-        return dispDyn.indexOf(b) < 0;
-      }));
-
-var dynAllBands = [];
-dynYears.forEach(function(y) {
-  var im = dynamic_images.filter(ee.Filter.eq('year', y)).first();
-  dynSel.forEach(function(b) {
-    dynAllBands.push(im.select(b).rename(b + '_' + y));
-  });
-});
-var dynStack = ee.Image.cat(dynAllBands);
-var amostrasDyn = dynStack.reduceRegions({
-  collection: pontos,
-  reducer: ee.Reducer.first(),
-  scale: 30,
-  tileScale: 16
-});
-var selectorsDyn = ['pid', 'lon', 'lat'];
-dynYears.forEach(function(y) {
-  dynSel.forEach(function(b) {
-    selectorsDyn.push(b + '_' + y);
-  });
-});
-
-Export.table.toDrive({
-  collection: amostrasDyn,
-  description: 'pontos_aleatorios_10000_dinamicas',
-  folder: 'mapbiomas_solo',
-  fileNamePrefix: 'pontos_aleatorios_10000_dinamicas',
-  fileFormat: 'CSV',
-  selectors: selectorsDyn
-});
-
 Export.table.toDrive({
   collection: amostras,
   description: 'pontos_aleatorios_10000_series',
@@ -251,6 +210,16 @@ Export.table.toDrive({
 with io.open(OUT, "r", encoding="utf-8") as f:
     conteudo = f.read()
 conteudo = conteudo.replace("pontos_aleatorios_1500", PREFIX)
+
+antigo = ("var col3_texture = ee.Image('projects/mapbiomas-brazil/assets/"
+          "SOIL/_PRODUCTS_C4/mapbiomas_soil_collection4_psd_textural_group_image');")
+novo = ("var col3_texture = ee.ImageCollection('projects/mapbiomas-brazil/assets/"
+        "SOIL/RESULTS/collection4/psd/final/"
+        "mapbiomas_soil_collection4_textural_group_final').mosaic();")
+if antigo not in conteudo:
+    print("AVISO: linha antiga de col3_texture não encontrada")
+conteudo = conteudo.replace(antigo, novo)
+
 with io.open(OUT, "w", encoding="utf-8") as f:
     f.write(conteudo)
 

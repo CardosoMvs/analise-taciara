@@ -4,7 +4,7 @@ import pandas as pd
 import ee
 
 ASSET = "projects/cardosomvs/assets/pontos_aleatorios_10000"
-CSV = "pontos_aleatorios_10000.csv"
+CSV = "data/pontos_aleatorios_10000.csv"
 
 ee.Initialize(project="cardosomvs")
 df = pd.read_csv(CSV, encoding="utf-8-sig")

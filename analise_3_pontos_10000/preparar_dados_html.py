@@ -17,9 +17,9 @@ import pandas as pd
 import geopandas as gpd
 
 SERIES = sys.argv[1] if len(sys.argv) > 1 else \
-    "analise_2_pontos_aleatorios/pontos_aleatorios_3000_series.csv"
+    "data/pontos_aleatorios_10000_series.csv"
 ANOM = sys.argv[2] if len(sys.argv) > 2 else \
-    "analise_2_pontos_aleatorios/anomalias_3000_enriquecido.csv"
+    "data/anomalias_10000.csv"
 OUT = sys.argv[3] if len(sys.argv) > 3 else "data/pontos.json"
 
 YEARS = list(range(1985, 2026))
@@ -95,14 +95,14 @@ def spatial_field(shp, field):
 try:
     if d["uf"].isna().any() or (d["uf"].fillna("").astype(str).str.strip() == "").any():
         d["uf"] = d["uf"].fillna(d["pid"].map(spatial_field(
-            "comum/BR_Municipios_2025/BR_Municipios_2025.shp", "SIGLA_UF")))
+            "../comum/BR_Municipios_2025/BR_Municipios_2025.shp", "SIGLA_UF")))
 except Exception as e:
     print("Aviso UF:", e)
 
 try:
     if d["bioma"].isna().any() or (d["bioma"].fillna("").astype(str).str.strip() == "").any():
         d["bioma"] = d["bioma"].fillna(d["pid"].map(spatial_field(
-            "comum/2025_Biomas-e-Sistema-Costeiro-Marinho-do-Brasil-1-250000_shp/"
+            "../comum/2025_Biomas-e-Sistema-Costeiro-Marinho-do-Brasil-1-250000_shp/"
             "lml_bioma_e250k_v20250911_A.shp", "NM_BIOMA")))
 except Exception as e:
     print("Aviso bioma:", e)
@@ -115,10 +115,10 @@ def pidset(path):
         return set()
 
 N11 = {
-    "n11sus": pidset("analise_2_pontos_aleatorios/top20_suspeitos_nao11.csv"),
-    "n11div": pidset("analise_2_pontos_aleatorios/top20_divergencias_nao11.csv"),
-    "n11jump": pidset("analise_2_pontos_aleatorios/top20_saltos_nao11.csv"),
-    "n11l11": pidset("analise_2_pontos_aleatorios/top20_lulc11_nao11.csv"),
+    "n11sus": pidset("../analise_2_pontos_aleatorios/top20_suspeitos_nao11.csv"),
+    "n11div": pidset("../analise_2_pontos_aleatorios/top20_divergencias_nao11.csv"),
+    "n11jump": pidset("../analise_2_pontos_aleatorios/top20_saltos_nao11.csv"),
+    "n11l11": pidset("../analise_2_pontos_aleatorios/top20_lulc11_nao11.csv"),
 }
 
 # coleções presentes

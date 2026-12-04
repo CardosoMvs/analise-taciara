@@ -12,7 +12,7 @@ import shapely
 N = 10000
 SEED = 2026
 SHP = "../comum/BR_Municipios_2025/BR_Municipios_2025.shp"
-OUT = "pontos_aleatorios_10000.csv"
+OUT = "data/pontos_aleatorios_10000.csv"
 
 gdf = gpd.read_file(SHP)
 brasil = gdf.geometry.union_all()

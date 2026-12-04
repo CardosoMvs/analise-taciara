@@ -3,7 +3,7 @@ import json
 import geopandas as gpd
 from shapely.geometry import mapping
 
-SHP = "comum/BR_Municipios_2025/BR_Municipios_2025.shp"
+SHP = "../comum/BR_Municipios_2025/BR_Municipios_2025.shp"
 OUT = "data/brasil.geojson"
 
 gdf = gpd.read_file(SHP)
