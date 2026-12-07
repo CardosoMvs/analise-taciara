@@ -94,8 +94,13 @@ analise_3_pontos_10000/
   10.000 pontos aleatórios no Brasil (sorteio 2026), com
   Col1, Col2, Col2.1, Col3 e C4b, LULC de cada coleção,
   covariáveis estáticas e dinâmicas, e o explorador HTML.
-  - index.html: explorador (mapa com cor/tamanho configuráveis,
-    filtros, perfil, série de carbono ao lado do uso por coleção
+  - index.html: explorador com duas visões na barra da esquerda:
+    Geral (mapa de todos os pontos + composição da amostra por
+    recorte/uso com tabela de cruzamento + boxplot mínimo/quartis/
+    mediana/máximo/média por coleção + comparações) e Ponto (série de COS
+    ao lado do uso, perfil, covariáveis e transições de uso).
+    Mapa com cor/tamanho configuráveis, filtros, perfil,
+    série de COS ao lado do uso por coleção
     (LULC 7.1, 9, 10.1 e 11), marcadores de mudança de uso e
     tabela de transição × Δcarbono no ponto, comparação de anos,
     comparação entre coleções com dispersão, Bland–Altman,
